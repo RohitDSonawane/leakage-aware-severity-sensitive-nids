@@ -1,4 +1,4 @@
-# Leakage-Aware & Severity-Sensitive Network Intrusion Detection System (NIDS)
+# Leakage-Aware & Severity-Sensitive Network Intrusion Detection System 
 
 An empirical research framework and benchmarking pipeline for Network Intrusion Detection Systems on the **CICIDS2017** benchmark dataset, incorporating structural data-hygiene remediation, leakage-isolated feature selection, and severity-weighted evaluation.
 
