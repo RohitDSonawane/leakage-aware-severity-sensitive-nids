@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "pandas_version": "3.0.5",
+    "numpy_version": "2.5.2",
+    "pyarrow_version": "25.0.1",
+    "platform": "Windows-11-10.0.26220-SP0",
+    "script_name": "stage_a1_inspect.py",
+    "spec_version": "Stage-A-v3"
+  },
+  "raw_file_checksums": {
+    "Monday-WorkingHours.pcap_ISCX.csv": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+    "Tuesday-WorkingHours.pcap_ISCX.csv": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+    "Wednesday-workingHours.pcap_ISCX.csv": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b",
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee"
+  },
+  "files_summary": {
+    "expected_count": 8,
+    "total_rows": 2830743,
+    "per_file": {
+      "Monday-WorkingHours.pcap_ISCX.csv": {
+        "rows": 529918,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      },
+      "Tuesday-WorkingHours.pcap_ISCX.csv": {
+        "rows": 445909,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      },
+      "Wednesday-workingHours.pcap_ISCX.csv": {
+        "rows": 692703,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      },
+      "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+        "rows": 170366,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      },
+      "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+        "rows": 288602,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      },
+      "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+        "rows": 191033,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      },
+      "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+        "rows": 286467,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      },
+      "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+        "rows": 225745,
+        "columns": 79,
+        "raw_columns_sample": [
+          " Destination Port",
+          " Flow Duration",
+          " Total Fwd Packets",
+          " Total Backward Packets",
+          "Total Length of Fwd Packets"
+        ],
+        "dtypes": {
+          " Destination Port": "int64",
+          " Flow Duration": "int64",
+          " Total Fwd Packets": "int64",
+          " Total Backward Packets": "int64",
+          "Total Length of Fwd Packets": "int64"
+        }
+      }
+    }
+  },
+  "labels": {
+    "global_counts": {
+      "BENIGN": 2273097,
+      "FTP-Patator": 7938,
+      "SSH-Patator": 5897,
+      "DoS Hulk": 231073,
+      "DoS GoldenEye": 10293,
+      "DoS slowloris": 5796,
+      "DoS Slowhttptest": 5499,
+      "Heartbleed": 11,
+      "Web Attack \ufffd Brute Force": 1507,
+      "Web Attack \ufffd XSS": 652,
+      "Web Attack \ufffd Sql Injection": 21,
+      "Infiltration": 36,
+      "Bot": 1966,
+      "PortScan": 158930,
+      "DDoS": 128027
+    },
+    "per_file_counts": {
+      "Monday-WorkingHours.pcap_ISCX.csv": {
+        "BENIGN": 529918
+      },
+      "Tuesday-WorkingHours.pcap_ISCX.csv": {
+        "BENIGN": 432074,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      },
+      "Wednesday-workingHours.pcap_ISCX.csv": {
+        "BENIGN": 440031,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "Heartbleed": 11
+      },
+      "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+        "BENIGN": 168186,
+        "Web Attack \ufffd Brute Force": 1507,
+        "Web Attack \ufffd XSS": 652,
+        "Web Attack \ufffd Sql Injection": 21
+      },
+      "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      },
+      "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+        "BENIGN": 189067,
+        "Bot": 1966
+      },
+      "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+        "PortScan": 158930,
+        "BENIGN": 127537
+      },
+      "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+        "DDoS": 128027,
+        "BENIGN": 97718
+      }
+    },
+    "byte_corruption_details": {
+      "Web Attack \ufffd Brute Force": {
+        "raw_bytes_hex": "5765622041747461636b20efbfbd20427275746520466f726365",
+        "has_replacement_char": true
+      },
+      "Web Attack \ufffd XSS": {
+        "raw_bytes_hex": "5765622041747461636b20efbfbd20585353",
+        "has_replacement_char": true
+      },
+      "Web Attack \ufffd Sql Injection": {
+        "raw_bytes_hex": "5765622041747461636b20efbfbd2053716c20496e6a656374696f6e",
+        "has_replacement_char": true
+      }
+    }
+  },
+  "missing_and_infinite_values": {
+    "total_affected_rows": 2867,
+    "per_column": {
+      "Flow Bytes/s": {
+        "nan": 1358,
+        "posinf": 1509,
+        "neginf": 0,
+        "total": 2867
+      },
+      "Flow Packets/s": {
+        "nan": 0,
+        "posinf": 2867,
+        "neginf": 0,
+        "total": 2867
+      }
+    },
+    "by_label": {
+      "BENIGN": 1777,
+      "FTP-Patator": 3,
+      "DoS Hulk": 949,
+      "Bot": 10,
+      "PortScan": 126,
+      "DDoS": 2
+    }
+  },
+  "negative_values": {
+    "group1_columns": {
+      "Fwd Header Length": {
+        "count": 35,
+        "min": -32212234632.0,
+        "max": -11.0,
+        "by_label": {
+          "BENIGN": 35
+        },
+        "top_negative_values": {
+          "-32212234632.0": 1,
+          "-9663668122.0": 1,
+          "-6442447920.0": 2,
+          "-4831831506.0": 1,
+          "-2147482640.0": 1,
+          "-1929349973.0": 1,
+          "-1073741320.0": 3,
+          "-1073741218.0": 1,
+          "-1073740992.0": 1,
+          "-1006623756.0": 1
+        },
+        "power_of_two_check": {
+          "nearest_n": 35,
+          "nearest_2_power": 34359738368,
+          "absolute_difference": 2147503736,
+          "relative_difference_pct": 6.2500584637746215
+        }
+      },
+      "Bwd Header Length": {
+        "count": 22,
+        "min": -1073741320.0,
+        "max": -83885011.0,
+        "by_label": {
+          "BENIGN": 22
+        },
+        "top_negative_values": {
+          "-1073741320.0": 3,
+          "-1073741218.0": 1,
+          "-1073740992.0": 1,
+          "-167770490.0": 2,
+          "-167770470.0": 1,
+          "-167770400.0": 1,
+          "-83885221.0": 1,
+          "-83885181.0": 2,
+          "-83885145.0": 1,
+          "-83885137.0": 1
+        },
+        "power_of_two_check": {
+          "nearest_n": 30,
+          "nearest_2_power": 1073741824,
+          "absolute_difference": 504,
+          "relative_difference_pct": 4.693865776062012e-05
+        }
+      },
+      "min_seg_size_forward": {
+        "count": 35,
+        "min": -536870661.0,
+        "max": -1.0,
+        "by_label": {
+          "BENIGN": 35
+        },
+        "top_negative_values": {
+          "-536870661.0": 2,
+          "-536870660.0": 9,
+          "-83885313.0": 23,
+          "-1.0": 1
+        },
+        "power_of_two_check": {
+          "nearest_n": 29,
+          "nearest_2_power": 536870912,
+          "absolute_difference": 251,
+          "relative_difference_pct": 4.675239324569702e-05
+        }
+      }
+    },
+    "group2_columns": {
+      "Flow Duration": {
+        "count": 115,
+        "min": -13.0,
+        "max": -1.0,
+        "by_label": {
+          "BENIGN": 115
+        },
+        "top_negative_values": {
+          "-13.0": 1,
+          "-12.0": 2,
+          "-4.0": 1,
+          "-2.0": 2,
+          "-1.0": 109
+        }
+      },
+      "Flow IAT Mean": {
+        "count": 115,
+        "min": -13.0,
+        "max": -1.0,
+        "by_label": {
+          "BENIGN": 115
+        },
+        "top_negative_values": {
+          "-13.0": 1,
+          "-12.0": 2,
+          "-4.0": 1,
+          "-2.0": 2,
+          "-1.0": 109
+        }
+      },
+      "Flow IAT Max": {
+        "count": 115,
+        "min": -13.0,
+        "max": -1.0,
+        "by_label": {
+          "BENIGN": 115
+        },
+        "top_negative_values": {
+          "-13.0": 1,
+          "-12.0": 2,
+          "-4.0": 1,
+          "-2.0": 2,
+          "-1.0": 109
+        }
+      },
+      "Flow IAT Min": {
+        "count": 2891,
+        "min": -14.0,
+        "max": -1.0,
+        "by_label": {
+          "BENIGN": 2697,
+          "FTP-Patator": 4,
+          "SSH-Patator": 2,
+          "DoS Hulk": 159,
+          "DoS GoldenEye": 5,
+          "Heartbleed": 4,
+          "Infiltration": 1,
+          "DDoS": 19
+        },
+        "top_negative_values": {
+          "-14.0": 2,
+          "-13.0": 12,
+          "-12.0": 32,
+          "-11.0": 12,
+          "-10.0": 4,
+          "-8.0": 1,
+          "-6.0": 2,
+          "-5.0": 11,
+          "-4.0": 17,
+          "-3.0": 17
+        }
+      },
+      "Fwd IAT Min": {
+        "count": 17,
+        "min": -12.0,
+        "max": -1.0,
+        "by_label": {
+          "DoS Hulk": 8,
+          "DoS GoldenEye": 3,
+          "DDoS": 6
+        },
+        "top_negative_values": {
+          "-12.0": 1,
+          "-8.0": 1,
+          "-1.0": 15
+        }
+      },
+      "Flow Bytes/s": {
+        "count": 85,
+        "min": -261000000.0,
+        "max": -461538.4615,
+        "by_label": {
+          "BENIGN": 85
+        },
+        "top_negative_values": {
+          "-261000000.0": 1,
+          "-193000000.0": 1,
+          "-12000000.0": 50,
+          "-8000000.0": 13,
+          "-6000000.0": 16,
+          "-4000000.0": 1,
+          "-1000000.0": 1,
+          "-666666.6667": 1,
+          "-461538.4615": 1
+        }
+      },
+      "Flow Packets/s": {
+        "count": 115,
+        "min": -2000000.0,
+        "max": -153846.1538,
+        "by_label": {
+          "BENIGN": 115
+        },
+        "top_negative_values": {
+          "-2000000.0": 109,
+          "-1000000.0": 2,
+          "-500000.0": 1,
+          "-166666.6667": 2,
+          "-153846.1538": 1
+        }
+      }
+    },
+    "group2_scope_notice": "Group 2 negative values are documented and quantified here, but are NOT removed by any current Stage-A rule per Section 7a."
+  },
+  "sentinel_values": {
+    "Init_Win_bytes_forward": {
+      "count": 1001189,
+      "pct_of_dataset": 35.368417408433054,
+      "by_label": {
+        "BENIGN": 1001182,
+        "PortScan": 7
+      }
+    },
+    "Init_Win_bytes_backward": {
+      "count": 1441552,
+      "pct_of_dataset": 50.92486318962901,
+      "by_label": {
+        "BENIGN": 1318981,
+        "FTP-Patator": 1494,
+        "SSH-Patator": 12,
+        "DoS Hulk": 67060,
+        "DoS Slowhttptest": 3172,
+        "DoS GoldenEye": 2579,
+        "DoS slowloris": 1642,
+        "Web Attack \ufffd XSS": 17,
+        "Infiltration": 3,
+        "PortScan": 64,
+        "DDoS": 46528
+      }
+    }
+  },
+  "duplicate_rows": {
+    "within_file": {
+      "Monday-WorkingHours.pcap_ISCX.csv": {
+        "total_rows": 529918,
+        "duplicate_rows": 26935,
+        "duplicate_pct": 5.082861876743195
+      },
+      "Tuesday-WorkingHours.pcap_ISCX.csv": {
+        "total_rows": 445909,
+        "duplicate_rows": 24065,
+        "duplicate_pct": 5.396841059498687
+      },
+      "Wednesday-workingHours.pcap_ISCX.csv": {
+        "total_rows": 692703,
+        "duplicate_rows": 81909,
+        "duplicate_pct": 11.824548182987513
+      },
+      "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+        "total_rows": 170366,
+        "duplicate_rows": 6066,
+        "duplicate_pct": 3.560569597220103
+      },
+      "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+        "total_rows": 288602,
+        "duplicate_rows": 35630,
+        "duplicate_pct": 12.345721789869787
+      },
+      "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+        "total_rows": 191033,
+        "duplicate_rows": 6888,
+        "duplicate_pct": 3.605659755120843
+      },
+      "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+        "total_rows": 286467,
+        "duplicate_rows": 72353,
+        "duplicate_pct": 25.25701040608517
+      },
+      "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+        "total_rows": 225745,
+        "duplicate_rows": 2633,
+        "duplicate_pct": 1.1663602737602161
+      }
+    },
+    "total_duplicate_rows_global": 308381,
+    "total_unique_rows_global": 2522362,
+    "incremental_cross_file_duplicates": 51902,
+    "by_label": {
+      "BENIGN": 176613,
+      "FTP-Patator": 2005,
+      "SSH-Patator": 2678,
+      "DoS slowloris": 411,
+      "DoS Slowhttptest": 271,
+      "DoS Hulk": 58224,
+      "DoS GoldenEye": 7,
+      "Web Attack \ufffd Brute Force": 37,
+      "Bot": 13,
+      "PortScan": 68111,
+      "DDoS": 11
+    },
+    "hash_method": "64-bit row hash via pandas.util.hash_pandas_object (birthday bound collision p ~ 10^-7)"
+  },
+  "constant_features": {
+    "exact_constant_columns": {
+      "Bwd Avg Bulk Rate": 0.0,
+      "Bwd Avg Bytes/Bulk": 0.0,
+      "Bwd Avg Packets/Bulk": 0.0,
+      "Bwd PSH Flags": 0.0,
+      "Bwd URG Flags": 0.0,
+      "Fwd Avg Bulk Rate": 0.0,
+      "Fwd Avg Bytes/Bulk": 0.0,
+      "Fwd Avg Packets/Bulk": 0.0
+    },
+    "exact_count": 8
+  },
+  "duplicate_features": {
+    "fwd_header_length_positions": [
+      34,
+      55
+    ],
+    "fwd_header_length_identical_rows": 2830743,
+    "fwd_header_length_total_valid": 2830743,
+    "fwd_header_length_match_pct": 100.0,
+    "candidate_pairs": [
+      {
+        "col_a": "Total Fwd Packets",
+        "col_b": "Subflow Fwd Packets",
+        "valid_rows": 2830743,
+        "equal_rows": 2830743,
+        "match_pct": 100.0,
+        "is_100_pct": true
+      },
+      {
+        "col_a": "Total Backward Packets",
+        "col_b": "Subflow Bwd Packets",
+        "valid_rows": 2830743,
+        "equal_rows": 2830743,
+        "match_pct": 100.0,
+        "is_100_pct": true
+      },
+      {
+        "col_a": "Fwd Packet Length Mean",
+        "col_b": "Avg Fwd Segment Size",
+        "valid_rows": 2830743,
+        "equal_rows": 2830742,
+        "match_pct": 99.9999646735857,
+        "is_100_pct": false
+      },
+      {
+        "col_a": "Total Length of Fwd Packets",
+        "col_b": "Subflow Fwd Bytes",
+        "valid_rows": 2830743,
+        "equal_rows": 2830742,
+        "match_pct": 99.9999646735857,
+        "is_100_pct": false
+      },
+      {
+        "col_a": "Bwd Packet Length Mean",
+        "col_b": "Avg Bwd Segment Size",
+        "valid_rows": 2830743,
+        "equal_rows": 2830681,
+        "match_pct": 99.99780976231328,
+        "is_100_pct": false
+      },
+      {
+        "col_a": "Total Length of Bwd Packets",
+        "col_b": "Subflow Bwd Bytes",
+        "valid_rows": 2830743,
+        "equal_rows": 2830597,
+        "match_pct": 99.99484234351193,
+        "is_100_pct": false
+      }
+    ]
+  },
+  "unclassified_issues": []
+}

@@ -1,0 +1,200 @@
+{
+  "metadata": {
+    "python_version": "3.12.10",
+    "pandas_version": "3.0.5",
+    "numpy_version": "2.5.2",
+    "pyarrow_version": "25.0.1",
+    "platform": "Windows-11-10.0.26220-SP0",
+    "script_name": "stage_a3_validate.py",
+    "spec_version": "Stage-A-v3"
+  },
+  "contract_checks": {
+    "Missing/infinite": "PASS",
+    "Extreme anomalies (Group 1)": "PASS",
+    "Group 2 negatives preserved in surviving rows": "PASS",
+    "Duplicate rows": "PASS",
+    "Constant features": "PASS",
+    "Duplicate feature": "PASS",
+    "Labels valid": "PASS",
+    "TCP -1 sentinels preserved": "PASS",
+    "__source_file__ present & populated": "PASS",
+    "Row order preserved": "PASS",
+    "Column order preserved": "PASS",
+    "Raw files untouched (SHA-256)": "PASS",
+    "No class fully eliminated": "PASS",
+    "Arithmetic reconciliation (4.4a)": "PASS"
+  },
+  "per_class_impact": [
+    {
+      "class": "BENIGN",
+      "raw_count": 2273097,
+      "cleaned_count": 2095022,
+      "removed_count": 178075,
+      "removed_pct": 7.8340255607217815
+    },
+    {
+      "class": "DoS Hulk",
+      "raw_count": 231073,
+      "cleaned_count": 172846,
+      "removed_count": 58227,
+      "removed_pct": 25.198530334569597
+    },
+    {
+      "class": "PortScan",
+      "raw_count": 158930,
+      "cleaned_count": 90694,
+      "removed_count": 68236,
+      "removed_pct": 42.934625306738816
+    },
+    {
+      "class": "DDoS",
+      "raw_count": 128027,
+      "cleaned_count": 128014,
+      "removed_count": 13,
+      "removed_pct": 0.010154108117818897
+    },
+    {
+      "class": "DoS GoldenEye",
+      "raw_count": 10293,
+      "cleaned_count": 10286,
+      "removed_count": 7,
+      "removed_pct": 0.06800738365879724
+    },
+    {
+      "class": "FTP-Patator",
+      "raw_count": 7938,
+      "cleaned_count": 5931,
+      "removed_count": 2007,
+      "removed_pct": 25.283446712018144
+    },
+    {
+      "class": "SSH-Patator",
+      "raw_count": 5897,
+      "cleaned_count": 3219,
+      "removed_count": 2678,
+      "removed_pct": 45.41292182465661
+    },
+    {
+      "class": "DoS slowloris",
+      "raw_count": 5796,
+      "cleaned_count": 5385,
+      "removed_count": 411,
+      "removed_pct": 7.091097308488613
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "raw_count": 5499,
+      "cleaned_count": 5228,
+      "removed_count": 271,
+      "removed_pct": 4.928168757955992
+    },
+    {
+      "class": "Bot",
+      "raw_count": 1966,
+      "cleaned_count": 1948,
+      "removed_count": 18,
+      "removed_pct": 0.9155645981688708
+    },
+    {
+      "class": "Web Attack \u2013 Brute Force",
+      "raw_count": 1507,
+      "cleaned_count": 1470,
+      "removed_count": 37,
+      "removed_pct": 2.45520902455209
+    },
+    {
+      "class": "Web Attack \u2013 XSS",
+      "raw_count": 652,
+      "cleaned_count": 652,
+      "removed_count": 0,
+      "removed_pct": 0.0
+    },
+    {
+      "class": "Infiltration",
+      "raw_count": 36,
+      "cleaned_count": 36,
+      "removed_count": 0,
+      "removed_pct": 0.0
+    },
+    {
+      "class": "Web Attack \u2013 Sql Injection",
+      "raw_count": 21,
+      "cleaned_count": 21,
+      "removed_count": 0,
+      "removed_pct": 0.0
+    },
+    {
+      "class": "Heartbleed",
+      "raw_count": 11,
+      "cleaned_count": 11,
+      "removed_count": 0,
+      "removed_pct": 0.0
+    }
+  ],
+  "rare_classes_flagged": [],
+  "raw_sha256_recheck": {
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "sha256_baseline": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+      "sha256_recheck": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+      "match": true
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "sha256_baseline": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+      "sha256_recheck": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+      "match": true
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "sha256_baseline": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a",
+      "sha256_recheck": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a",
+      "match": true
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "sha256_baseline": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d",
+      "sha256_recheck": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d",
+      "match": true
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "sha256_baseline": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5",
+      "sha256_recheck": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5",
+      "match": true
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "sha256_baseline": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000",
+      "sha256_recheck": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000",
+      "match": true
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "sha256_baseline": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b",
+      "sha256_recheck": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b",
+      "match": true
+    },
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "sha256_baseline": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee",
+      "sha256_recheck": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee",
+      "match": true
+    }
+  },
+  "dataset_summary": {
+    "raw_rows": 2830743,
+    "cleaned_rows": 2520763,
+    "total_removed_rows": 309980,
+    "global_removal_pct": 10.950481905280698,
+    "raw_numeric_features": 78,
+    "cleaned_numeric_features": 69,
+    "total_columns": 71,
+    "classes_count": 15
+  },
+  "group2_negatives_audit": {
+    "Flow Duration": 107,
+    "Flow IAT Mean": 107,
+    "Flow IAT Max": 107,
+    "Flow IAT Min": 2880,
+    "Fwd IAT Min": 17,
+    "Flow Bytes/s": 78,
+    "Flow Packets/s": 107
+  },
+  "sentinel_values_audit": {
+    "Init_Win_bytes_forward": 910977,
+    "Init_Win_bytes_backward": 1215590
+  }
+}

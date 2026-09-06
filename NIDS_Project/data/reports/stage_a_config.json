@@ -1,0 +1,49 @@
+{
+  "spec_version": "Stage-A-v3",
+  "expected_files": [
+    "Monday-WorkingHours.pcap_ISCX.csv",
+    "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday-workingHours.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+  ],
+  "expected_classes": [
+    "BENIGN",
+    "DoS Hulk",
+    "PortScan",
+    "DDoS",
+    "DoS GoldenEye",
+    "FTP-Patator",
+    "SSH-Patator",
+    "DoS slowloris",
+    "DoS Slowhttptest",
+    "Bot",
+    "Web Attack – Brute Force",
+    "Web Attack – XSS",
+    "Infiltration",
+    "Web Attack – Sql Injection",
+    "Heartbleed"
+  ],
+  "group1_negative_value_columns": [
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "min_seg_size_forward"
+  ],
+  "group2_negative_value_columns": [
+    "Flow Duration",
+    "Flow IAT Mean",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Min",
+    "Flow Bytes/s",
+    "Flow Packets/s"
+  ],
+  "sentinel_columns_preserved": [
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward"
+  ],
+  "output_format": "parquet"
+}

@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "python_version": "3.12.10",
+    "pandas_version": "3.0.5",
+    "numpy_version": "2.5.2",
+    "pyarrow_version": "25.0.1",
+    "platform": "Windows-11-10.0.26220-SP0",
+    "script_name": "stage_a2_clean.py",
+    "spec_version": "Stage-A-v3"
+  },
+  "summary": {
+    "original_rows_N0": 2830743,
+    "removed_invalid_labels_N1": 0,
+    "removed_missing_infinite_N2": 2867,
+    "removed_negative_anomalies_N3": 35,
+    "removed_duplicate_rows_N4": 307078,
+    "final_cleaned_rows": 2520763,
+    "original_numeric_features": 78,
+    "removed_constant_features_N5": 8,
+    "removed_duplicate_features_N6": 1,
+    "final_numeric_features": 69,
+    "arithmetic_reconciliation": {
+      "row_check": "PASS",
+      "feature_check": "PASS"
+    }
+  },
+  "rule3_missing_inf_breakdown": {
+    "Flow Bytes/s": {
+      "nan": 1358,
+      "posinf": 1509,
+      "neginf": 0,
+      "rows_affected": 2867
+    },
+    "Flow Packets/s": {
+      "nan": 0,
+      "posinf": 2867,
+      "neginf": 0,
+      "rows_affected": 2867
+    }
+  },
+  "rule4_negative_anomalies_breakdown": {
+    "Fwd Header Length": {
+      "negative_rows": 35,
+      "min": -32212234632.0,
+      "max": -11.0
+    },
+    "Fwd Header Length.1": {
+      "negative_rows": 35,
+      "min": -32212234632.0,
+      "max": -11.0
+    },
+    "Bwd Header Length": {
+      "negative_rows": 22,
+      "min": -1073741320.0,
+      "max": -83885011.0
+    },
+    "min_seg_size_forward": {
+      "negative_rows": 35,
+      "min": -536870661.0,
+      "max": -1.0
+    }
+  },
+  "rule7_constant_features_removed": {
+    "Bwd PSH Flags": 0.0,
+    "Bwd URG Flags": 0.0,
+    "Fwd Avg Bytes/Bulk": 0.0,
+    "Fwd Avg Packets/Bulk": 0.0,
+    "Fwd Avg Bulk Rate": 0.0,
+    "Bwd Avg Bytes/Bulk": 0.0,
+    "Bwd Avg Packets/Bulk": 0.0,
+    "Bwd Avg Bulk Rate": 0.0
+  },
+  "rule8_duplicate_feature_removed": {
+    "Fwd Header Length.1": {
+      "identical_to": "Fwd Header Length",
+      "match_pct": 100.0
+    }
+  },
+  "rule5_sentinel_preserved": {
+    "Init_Win_bytes_forward": 910977,
+    "Init_Win_bytes_backward": 1215590
+  },
+  "group2_scope_notice": "Group 2 negative values in 7 timing/rate columns were deliberately left untouched per Section 7a of the specification.",
+  "unclassified_issues": []
+}
