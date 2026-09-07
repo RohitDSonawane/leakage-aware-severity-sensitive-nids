@@ -19,10 +19,10 @@
     "early_stopping_patience": 10
   },
   "reconciled_runtime_projections": {
-    "t_fold_seconds": 0.4836,
-    "t_eval_5fold_seconds": 2.418,
-    "unit_duration_minutes": 36.27,
-    "total_15_runs_hours": 9.07
+    "t_fold_seconds": 0.3727,
+    "t_eval_5fold_seconds": 1.8635,
+    "unit_duration_minutes": 27.95,
+    "total_15_runs_hours": 6.99
   },
   "cv_folds_target": 5,
   "sample_seed": 42
