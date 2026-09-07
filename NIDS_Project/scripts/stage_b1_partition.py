@@ -378,7 +378,7 @@ def generate_partition_report(
         fst = fold_stats[f"fold_{f}"]
         hb_count = fst["class_counts"].get("Heartbleed", 0)
         inf_count = fst["class_counts"].get("Infiltration", 0)
-        sql_count = fst["class_counts"].get("Web Attack - Sql Injection", 0)
+        sql_count = fst["class_counts"].get("Web Attack – Sql Injection", 0)
         rare_summary = f"HB: {hb_count}, Inf: {inf_count}, SQL: {sql_count}"
         md.append(f"| Fold {f} | {fst['val_row_count']:,} | {fst['val_group_count']:,} | {fst['val_classes_count']}/15 | {rare_summary} |")
     md.append("\n---\n")

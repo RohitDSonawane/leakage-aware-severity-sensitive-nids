@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "total_rows": 2520763,
+    "total_groups": 2520763,
+    "seed": 42,
+    "cv_folds": 5,
+    "decision_gate_rationale": "All 15 classes have >= 5 distinct groups in the training partition (minimum: 'Heartbleed' with 8 groups). Locking 5-fold CV."
+  },
+  "partition_statistics": {
+    "train": {
+      "row_count": 1764535,
+      "row_pct": 70.0,
+      "group_count": 1764535,
+      "class_counts": {
+        "BENIGN": 1466516,
+        "DoS Hulk": 120992,
+        "DDoS": 89610,
+        "PortScan": 63486,
+        "DoS GoldenEye": 7200,
+        "FTP-Patator": 4152,
+        "DoS slowloris": 3769,
+        "DoS Slowhttptest": 3660,
+        "SSH-Patator": 2253,
+        "Bot": 1364,
+        "Web Attack – Brute Force": 1029,
+        "Web Attack – XSS": 456,
+        "Infiltration": 25,
+        "Web Attack – Sql Injection": 15,
+        "Heartbleed": 8
+      },
+      "file_counts": {
+        "Wednesday-workingHours.pcap_ISCX.csv": 421421,
+        "Monday-WorkingHours.pcap_ISCX.csv": 351753,
+        "Tuesday-WorkingHours.pcap_ISCX.csv": 295626,
+        "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": 169460,
+        "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": 152308,
+        "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": 143508,
+        "Friday-WorkingHours-Morning.pcap_ISCX.csv": 120932,
+        "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": 109527
+      }
+    },
+    "val": {
+      "row_count": 378116,
+      "row_pct": 15.0,
+      "group_count": 378116,
+      "class_counts": {
+        "BENIGN": 314253,
+        "DoS Hulk": 25927,
+        "DDoS": 19202,
+        "PortScan": 13604,
+        "DoS GoldenEye": 1543,
+        "FTP-Patator": 890,
+        "DoS slowloris": 808,
+        "DoS Slowhttptest": 784,
+        "SSH-Patator": 483,
+        "Bot": 292,
+        "Web Attack – Brute Force": 221,
+        "Web Attack – XSS": 98,
+        "Infiltration": 6,
+        "Web Attack – Sql Injection": 3,
+        "Heartbleed": 2
+      },
+      "file_counts": {
+        "Wednesday-workingHours.pcap_ISCX.csv": 90523,
+        "Monday-WorkingHours.pcap_ISCX.csv": 75311,
+        "Tuesday-WorkingHours.pcap_ISCX.csv": 63064,
+        "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": 36461,
+        "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": 32604,
+        "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": 30878,
+        "Friday-WorkingHours-Morning.pcap_ISCX.csv": 25980,
+        "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": 23295
+      }
+    },
+    "test": {
+      "row_count": 378112,
+      "row_pct": 15.0,
+      "group_count": 378112,
+      "class_counts": {
+        "BENIGN": 314253,
+        "DoS Hulk": 25927,
+        "DDoS": 19202,
+        "PortScan": 13604,
+        "DoS GoldenEye": 1543,
+        "FTP-Patator": 889,
+        "DoS slowloris": 808,
+        "DoS Slowhttptest": 784,
+        "SSH-Patator": 483,
+        "Bot": 292,
+        "Web Attack – Brute Force": 220,
+        "Web Attack – XSS": 98,
+        "Infiltration": 5,
+        "Web Attack – Sql Injection": 3,
+        "Heartbleed": 1
+      },
+      "file_counts": {
+        "Wednesday-workingHours.pcap_ISCX.csv": 90333,
+        "Monday-WorkingHours.pcap_ISCX.csv": 75563,
+        "Tuesday-WorkingHours.pcap_ISCX.csv": 62875,
+        "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": 36364,
+        "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": 32829,
+        "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": 30780,
+        "Friday-WorkingHours-Morning.pcap_ISCX.csv": 26041,
+        "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": 23327
+      }
+    }
+  },
+  "fold_statistics": {
+    "fold_0": {
+      "val_row_count": 352907,
+      "val_group_count": 352907,
+      "val_classes_count": 15,
+      "class_counts": {
+        "BENIGN": 293303,
+        "DoS Hulk": 24198,
+        "DDoS": 17922,
+        "PortScan": 12697,
+        "DoS GoldenEye": 1440,
+        "FTP-Patator": 831,
+        "DoS slowloris": 754,
+        "DoS Slowhttptest": 732,
+        "SSH-Patator": 450,
+        "Bot": 273,
+        "Web Attack – Brute Force": 205,
+        "Web Attack – XSS": 92,
+        "Infiltration": 5,
+        "Web Attack – Sql Injection": 3,
+        "Heartbleed": 2
+      }
+    },
+    "fold_1": {
+      "val_row_count": 352907,
+      "val_group_count": 352907,
+      "val_classes_count": 15,
+      "class_counts": {
+        "BENIGN": 293302,
+        "DoS Hulk": 24199,
+        "DDoS": 17922,
+        "PortScan": 12697,
+        "DoS GoldenEye": 1440,
+        "FTP-Patator": 831,
+        "DoS slowloris": 754,
+        "DoS Slowhttptest": 732,
+        "SSH-Patator": 451,
+        "Bot": 272,
+        "Web Attack – Brute Force": 206,
+        "Web Attack – XSS": 91,
+        "Infiltration": 5,
+        "Web Attack – Sql Injection": 3,
+        "Heartbleed": 2
+      }
+    },
+    "fold_2": {
+      "val_row_count": 352907,
+      "val_group_count": 352907,
+      "val_classes_count": 15,
+      "class_counts": {
+        "BENIGN": 293304,
+        "DoS Hulk": 24198,
+        "DDoS": 17922,
+        "PortScan": 12697,
+        "DoS GoldenEye": 1440,
+        "FTP-Patator": 830,
+        "DoS slowloris": 754,
+        "DoS Slowhttptest": 732,
+        "SSH-Patator": 451,
+        "Bot": 273,
+        "Web Attack – Brute Force": 206,
+        "Web Attack – XSS": 91,
+        "Infiltration": 5,
+        "Web Attack – Sql Injection": 3,
+        "Heartbleed": 1
+      }
+    },
+    "fold_3": {
+      "val_row_count": 352907,
+      "val_group_count": 352907,
+      "val_classes_count": 15,
+      "class_counts": {
+        "BENIGN": 293303,
+        "DoS Hulk": 24199,
+        "DDoS": 17922,
+        "PortScan": 12697,
+        "DoS GoldenEye": 1440,
+        "FTP-Patator": 830,
+        "DoS slowloris": 754,
+        "DoS Slowhttptest": 732,
+        "SSH-Patator": 451,
+        "Bot": 273,
+        "Web Attack – Brute Force": 206,
+        "Web Attack – XSS": 91,
+        "Infiltration": 5,
+        "Web Attack – Sql Injection": 3,
+        "Heartbleed": 1
+      }
+    },
+    "fold_4": {
+      "val_row_count": 352907,
+      "val_group_count": 352907,
+      "val_classes_count": 15,
+      "class_counts": {
+        "BENIGN": 293304,
+        "DoS Hulk": 24198,
+        "DDoS": 17922,
+        "PortScan": 12698,
+        "DoS GoldenEye": 1440,
+        "FTP-Patator": 830,
+        "DoS slowloris": 753,
+        "DoS Slowhttptest": 732,
+        "SSH-Patator": 450,
+        "Bot": 273,
+        "Web Attack – Brute Force": 206,
+        "Web Attack – XSS": 91,
+        "Infiltration": 5,
+        "Web Attack – Sql Injection": 3,
+        "Heartbleed": 2
+      }
+    }
+  },
+  "class_group_counts_train": {
+    "BENIGN": 1466516,
+    "Bot": 1364,
+    "DDoS": 89610,
+    "DoS GoldenEye": 7200,
+    "DoS Hulk": 120992,
+    "DoS Slowhttptest": 3660,
+    "DoS slowloris": 3769,
+    "FTP-Patator": 4152,
+    "Heartbleed": 8,
+    "Infiltration": 25,
+    "PortScan": 63486,
+    "SSH-Patator": 2253,
+    "Web Attack – Brute Force": 1029,
+    "Web Attack – Sql Injection": 15,
+    "Web Attack – XSS": 456
+  }
+}
