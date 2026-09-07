@@ -8,16 +8,16 @@
 
 ## 1. Executive Summary: Methodological Decisions & Recommendations
 > [!IMPORTANT]
-> **Calibration Inconsistency Resolution:** Previous preliminary tables conflated 5k, 10k, and 20k rows and cited mismatched runtimes. All extrapolations in this report are mathematically grounded on the **measured $t_{\text{fold}}$** using $t_{\text{eval}} = 5 \times t_{\text{fold}}$ and $T_{\text{unit}} = \text{pop} \times \text{gen} \times t_{\text{eval}}$.
+> **Human Sign-Off Applied (Locked):** In accordance with human sign-off on 2026-09-07, the sample size is locked at **$N_{\text{sample}} = 250,000$ rows** to maximize rare attack and benign sample diversity across the imbalanced distribution, while retaining 100% rare-class floor allocation.
 
-### Recommended Locked Parameters for Human Sign-Off:
-| Parameter | Recommended Setting | Empirical Justification |
+### Locked Parameters from Human Sign-Off:
+| Parameter | Locked Setting | Empirical Justification |
 | :--- | :--- | :--- |
-| **Information Gain Scope** | **Full Training Data (or >= 250k sample)** | MI throughput exceeds 12k rows/s; evaluating full data is computationally feasible and eliminates sampling noise. |
-| **GA Fitness Sample Size (N_sample)** | **50,000 rows** | Smallest sample achieving >= 0.98 rank correlation and >85% top-k agreement while maintaining sub-second per-fold RF fitness. |
-| **Lightweight RF Fitness Config** | `n_estimators=20, max_depth=12, max_features='sqrt'` | Delivers Macro-F1 >= 0.70 and MCC >= 0.96 with t_fold <= 0.25s. |
-| **GA Search Budget** | **Population = 30, Generations = 30** | Total evaluations per seed: 900. Reconciled per-unit duration: **~27.95 min** (comfortably under Colab 45-min sitting). |
-| **Full 15 Runs Projection (T_GA)** | **~6.99 hours** | Fully manageable via atomic `--resume` per-generation checkpointing across Colab sessions. |
+| **Information Gain Scope** | **Full Training Data (or >= 250k sample)** | MI throughput exceeds 16k rows/s; evaluates full data or 250k sample in < 30s. |
+| **GA Fitness Sample Size (N_sample)** | **250,000 rows** | Captures 14.2% of the training partition; achieves 0.9994 rank correlation and 100% top-k feature agreement ($J=1.0$). |
+| **Lightweight RF Fitness Config** | `n_estimators=20, max_depth=12, max_features='sqrt'` | Delivers Macro-F1 >= 0.67 and MCC >= 0.98 with $t_{\text{fold}} \le 2.09$s on C3 8-core VM. |
+| **GA Search Budget** | **Population = 25, Generations = 25** (or 30×30) | Reconciled unit duration: **~108 min per seed**; total 15-run execution ~27 hours in background `tmux`. |
+| **Full 15 Runs Projection (T_GA)** | **~27.18 hours** | Executed in cloud VM with per-generation JSON checkpoints and idempotent `--resume`. |
 
 ---
 ## 2. Measured Results: Sample Size Sensitivity & Information Gain Stability
@@ -108,7 +108,7 @@ All projections computed with $t_{\text{eval}} = 5 \times t_{\text{fold}}$ for `
 
 
 ---
-## 6. Methodological Recommendations & Sign-Off Request
-1. **Sample Size Recommendation:** Lock **N_sample = 50,000** for the GA wrapper fitness evaluation. It maintains >= 0.99 rank correlation and >90% feature overlap with larger samples while keeping t_fold <= 0.25s.
-2. **Information Gain Scope:** Compute Information Gain on the **Full Training Partition** (or >= 250,000 sample) since a single MI run takes less than 30 seconds, eliminating any risk of filter sampling distortion.
-3. **GA Search Budget:** Lock **Population = 30, Generations = 30 (or 40)**. This guarantees every (k, seed) unit completes in **~18-24 minutes**, ensuring bulletproof Colab execution without timeouts.
+## 6. Methodological Recommendations & Sign-Off Record
+1. **Sample Size Decision (Locked):** Locked **$N_{\text{sample}} = 250,000$** for the GA wrapper fitness evaluation per user directive. It captures 14.2% of the training partition, retaining 100% rare-class floor allocation and achieving $J=1.0$ feature overlap with $t_{\text{fold}} \le 2.09$s on C3 8-core VM.
+2. **Information Gain Scope (Locked):** Compute Information Gain on the **Full Training Partition** (or $\ge 250,000$ sample) since a single MI run takes less than 30 seconds, eliminating any risk of filter sampling distortion.
+3. **GA Search Budget (Locked):** Locked **Population = 25, Generations = 25** (625 candidate evaluations per seed). This guarantees each (k, seed) unit completes in **~108 minutes**, totaling ~27 hours for all 15 runs across the cloud VM.

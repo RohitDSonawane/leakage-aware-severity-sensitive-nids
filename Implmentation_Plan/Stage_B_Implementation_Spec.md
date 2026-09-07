@@ -165,8 +165,8 @@ Stage B involves computationally demanding search loops (particularly B.0 calibr
 | 11 | Final IG-vs-GA comparison rule | **Locked** | Hierarchical: Macro-F1 → MCC → mandatory per-class breakdown → statistical significance test. Distinguish Stage D subset selection from fold-level comparison. **Explicitly state that training-CV fold scores are internal search evidence, NOT unbiased out-of-sample generalization estimates.** "No meaningful difference" is a valid, recordable outcome |
 | 12 | Seed aggregation | **Locked** | Performance stability (mean/SD of CV Macro-F1, MCC across the 5 seeds) and subset stability (pairwise Jaccard, per-feature selection frequency) reported **separately**. Final GA subset per $k$ selected **only** via rule #10, applied to each seed's best chromosome — never by selection frequency |
 | 13 | CV fold count | **Conditional** | Prefer 5-fold group-level, class-aware CV. Use 3-fold **only if** B.1's group-count check shows 5-fold cannot give every class visibility across folds within the training partition. Decision gate specified in §6.4 below |
-| 14 | GA computational budget | **Pending calibration** | Population size, generations, crossover/mutation rates, elitism, stopping rule — measured and locked in B.0, not borrowed from literature (Cetin's 30×50 is a reference point, not a default) |
-| 15 | Sampling protocol for MI/GA fitness | **Locked** | Strictly **without replacement** (`replace=False`); deterministic proportional allocation with rare-class floor guarantee ($\min(N_c, \text{floor\_quota})$); fixed `SAMPLE_SEED = 42`. Distinct scopes: $S_{\text{train}}$ for full-training IG ranking, $S_{f,\text{train}}$ for fold-specific evaluation |
+| 14 | GA computational budget | **Locked** | Population = 25, Generations = 25 (625 evals/seed), crossover 0.8, mutation 0.1, elitism 2, early stopping patience 10 |
+| 15 | Sampling protocol for MI/GA fitness | **Locked** | Strictly **without replacement** (`replace=False`); deterministic proportional allocation with rare-class floor guarantee ($\min(N_c, \text{floor\_quota})$); fixed `SAMPLE_SEED = 42`. $N_{\text{sample}} = 250,000$ rows (capturing 14.2% of training partition). Distinct scopes: $S_{\text{train}}$ for full-training IG ranking, $S_{f,\text{train}}$ for fold-specific evaluation |
 
 ---
 
@@ -203,7 +203,7 @@ Sampling is used strictly to reduce computation during filter ranking and wrappe
 
 1. **Sampling mode:** Strictly **without replacement** (`replace=False`). No synthetic data generation or row duplication is permitted during sampling.
 2. **Deterministic stratification with rare-class floor guarantee:**
-   - **Target sample size:** $N_{\text{sample}}$ (locked by B.0 calibration, e.g. 50,000 or 100,000).
+   - **Target sample size:** $N_{\text{sample}} = 250,000$ (locked by B.0 calibration human sign-off; captures 14.2% of the training partition).
    - **Floor quota for rare classes:** To guarantee that extreme minority classes remain visible during fitness computation, every class $c$ with available count $N_c$ in the target partition is guaranteed an allocation floor:
      $$\text{allocation}_c \ge \min(N_c, \text{floor\_quota})$$
      where $\text{floor\_quota} = 10$ rows. Classes with $\le 10$ available rows (e.g., Heartbleed with 11 rows in the cleaned dataset) contribute **100% of their available rows**.

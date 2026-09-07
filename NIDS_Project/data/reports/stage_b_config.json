@@ -1,28 +1,29 @@
 {
   "spec_version": "Stage-B-v2-reconciled",
-  "status": "pending_human_sign_off",
+  "status": "locked_by_human_sign_off",
   "candidate_feature_count": 69,
   "target_classes_count": 15,
   "information_gain_scope": "full_training_partition_or_250k",
-  "locked_sample_size_ga_fitness": 50000,
+  "locked_sample_size_ga_fitness": 250000,
   "locked_rf_fitness_config": {
     "n_estimators": 20,
     "max_depth": 12,
     "max_features": "sqrt"
   },
   "locked_ga_budget": {
-    "population_size": 30,
-    "generations": 30,
+    "population_size": 25,
+    "generations": 25,
     "crossover_rate": 0.8,
     "mutation_rate": 0.1,
     "elitism_count": 2,
     "early_stopping_patience": 10
   },
   "reconciled_runtime_projections": {
-    "t_fold_seconds": 0.3727,
-    "t_eval_5fold_seconds": 1.8635,
-    "unit_duration_minutes": 27.95,
-    "total_15_runs_hours": 6.99
+    "t_fold_seconds": 2.0877,
+    "t_eval_5fold_seconds": 10.4385,
+    "evaluations_per_seed": 625,
+    "unit_duration_minutes": 108.73,
+    "total_15_runs_hours": 27.18
   },
   "cv_folds_target": 5,
   "sample_seed": 42
