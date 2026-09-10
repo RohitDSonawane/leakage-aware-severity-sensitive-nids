@@ -318,8 +318,13 @@ def restore_rng_state(rng_data: Dict[str, Any]) -> None:
     Restores deterministic state for both Python random and NumPy RNG.
     """
     if "python_random_state" in rng_data:
-        py_state = tuple(rng_data["python_random_state"])
-        random.setstate(py_state)
+        raw_py = rng_data["python_random_state"]
+        # In Python, random.getstate() returns (version, state_tuple, gauss_next)
+        # JSON serialized state_tuple as a list, which random.setstate expects as a tuple
+        version = int(raw_py[0])
+        state_vector = tuple(raw_py[1]) if isinstance(raw_py[1], list) else raw_py[1]
+        gauss_next = raw_py[2]
+        random.setstate((version, state_vector, gauss_next))
 
     if "numpy_random_state" in rng_data:
         raw_np = rng_data["numpy_random_state"]
