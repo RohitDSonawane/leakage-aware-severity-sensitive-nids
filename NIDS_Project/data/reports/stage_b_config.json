@@ -26,5 +26,7 @@
     "total_15_runs_hours": 27.18
   },
   "cv_folds_target": 5,
-  "sample_seed": 42
+  "sample_seed": 42,
+  "cv_folds_locked": 5,
+  "cv_decision_rationale": "All 15 classes have >= 5 distinct groups in the training partition (minimum: 'Heartbleed' with 8 groups). Locking 5-fold CV."
 }

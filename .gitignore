@@ -18,6 +18,18 @@ Toward_a_Leakage_Aware_and_Severity_Sensitive_Evaluation_Framework_for_Network_I
 *.pcap
 *.pcap_ISCX.csv
 
+# GA and Model Checkpoints (intermediate search dumps)
+**/checkpoints/*
+!**/checkpoints/.gitkeep
+
+# Logs and Scratch
+logs/
+**/logs/
+scratch/
+**/scratch/
+*.tmp
+*.temp
+
 # Large Archives
 *.zip
 *.tar.gz

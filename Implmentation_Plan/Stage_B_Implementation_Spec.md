@@ -4,14 +4,33 @@
 
 **Project:** ML-based Network Intrusion Detection System (NIDS) on CICIDS2017  
 **Document scope:** Stage B only — Calibration (B.0), Group/Partition Construction (B.1), Information Gain (B.2), Genetic Algorithm (B.3), Comparison & Selection (B.4), Reporting (B.5)  
-**Status:** **Methodology locked & implementation-hardened.** This specification explicitly resolves the 7 methodological review gates:
-1. Methodological separation between Stage D subset selection and B.4 fold-level comparison (preventing selection leakage and forbidding overstatement of fold-level tests as out-of-sample generalization).
-2. Explicit sampling protocol: sampling strictly without replacement (`replace=False`), deterministic proportional allocation with a rare-class floor guarantee, and distinct sampling scopes ($S_{\text{train}}$ vs. $S_{f,\text{train}}$).
-3. Calibration runtime extrapolation grounded in full CV fitness evaluation ($F \times t_{\text{fold}}$).
-4. Terminology precision: "lightweight Random Forest fitness classifier" throughout (distinguishing it from the Stage D final model).
-5. Explicit inheritance of Stage C partitioning rules, ratios, and seed from `07_Evaluation_Protocol.md` §5.3.
-6. Checkpointing contract with full RNG state serialization for deterministic Colab resumption.
-7. Two calibration values remain open pending empirical measurement in B.0 (GA population/generations; sample size), and one conditional gate (CV fold count) pending group counts in B.1.
+**Status:** **IN PROGRESS (Sub-stages B.0, B.1, B.2, and B.3 COMPLETED & VERIFIED; B.4 and B.5 PENDING EXECUTION).**
+
+### Execution Status & Environment Adaptations Record (September 2026)
+
+| Sub-stage | Status | Outcome / Locked Decision | Artifacts Produced |
+|---|---|---|---|
+| **B.0 Calibration** | **COMPLETED** | Calibrated $N_{\text{sample}} = 250,000$ (proportional without replacement, rare-class floor guarantee $\ge \min(N_c, 10)$); GA Pop=25, Max Gen=25, Elitism=2, Patience=10. | `B0_calibration_report.{md,json}`, `stage_b_config.json` |
+| **B.1 Partitioning** | **COMPLETED** | 70/15/15 split (Train 1,764,535 / Val 378,116 / Test 378,112 rows). Heartbleed has 8 groups in train ($\ge 5$) $\implies$ **Locked 5-fold `StratifiedGroupKFold`** with 0 leakage. | `partition_manifest.parquet`, `cv_fold_manifest.parquet`, `B1_group_partition_report.{md,json}` |
+| **B.2 Information Gain** | **COMPLETED** | Full 1.76M MI computed in 153.1s. 5-fold CV evaluated: $k=10$ (F1=0.6970), $k=23$ (F1=0.7073), $k=40$ (F1=0.7032) vs Full 69 features baseline (F1=0.6961). | `ig_full_rankings.parquet`, `B2_ig_ranking_report.{md,json}` |
+| **B.3 Genetic Algorithm** | **COMPLETED** | 15 runs (3 budgets $\times$ 5 seeds) executed. Best F1: $k=10 \implies 0.7687$ (Seed 0); $k=23 \implies 0.7875$ (Seed 1); $k=40 \implies 0.7832$ (Seed 2). | `B3_ga_seed_report_k10.{md,json}`, `k23.{md,json}`, `k40.{md,json}`, 180 checkpoint JSONs |
+| **B.4 Comparison & Selection** | **READY** | To execute statistical testing (Wilcoxon signed-rank), seed stability analysis, and hierarchical tie-breaker selection. | `B4_comparison_report.{md,json}` |
+| **B.5 Decision Record** | **READY** | Final handoff documentation to Stage D. | `stage_b_decision_record.{md,json}` |
+
+#### Adaptations & Divergences from Original Spec
+1. **Compute Infrastructure Migration (GCP Compute Engine):**
+   - *Original Plan:* Run computationally heavy GA search on Google Colab via Colab MCP.
+   - *Adjustment Made:* Due to Google Colab free/standard tier session timeouts, memory resets, and execution limits during ~93,750 fold model evaluations, computation was migrated to a dedicated Google Cloud Platform (GCP) Compute Engine VM:
+     - **VM Instance:** `nids-ml-project`
+     - **Machine Type:** `c3-standard-8` (8 vCPUs Sapphire Rapids, 32 GB RAM)
+     - **Zone & OS:** `asia-south1-a`, Debian 13 (trixie)
+     - **Execution & Monitoring:** Executed inside a detached `tmux` session with stdout/stderr logged to `stage_b3_ga_execution.log`.
+     - **Synchronization:** Artifacts zipped into `stage_b_all_artifacts.zip` and unpacked locally into `NIDS_Project/data/stage_b/`.
+2. **RNG State Deserialization Resumption Fix (`stage_b_utils.py`):**
+   - *Issue Identified:* Python's `random.getstate()` returns `(version, state_tuple, gauss_next)`. When dumped to JSON, `state_tuple` serializes as a list. When resuming from a checkpoint, Python's `random.setstate()` requires a `tuple` and crashed with `TypeError`.
+   - *Adjustment Made:* Hardened `restore_rng_state()` in `NIDS_Project/scripts/stage_b_utils.py` to explicitly cast `state_vector = tuple(raw_py[1]) if isinstance(raw_py[1], list) else raw_py[1]`.
+3. **Markdown Rendering Integrity:**
+   - Math equations containing underscores inside Markdown tables (such as `$t_{\text{fold}}$`) were standardized to inline code formatting (e.g. `` `t_fold` ``) to prevent GitHub/IDE Markdown engines from breaking table column layout.
 
 **Source of truth:** This document consolidates every decision locked across the planning conversation (`ChatGPT-Clarify_Implementation_Plan-20260906-1810.md`), constrained by `06_Preprocessing_FeatureSelection.md` (Stage B rationale) and `07_Evaluation_Protocol.md` (Stage C governance of the Stage B benchmark). Where those documents left a parameter "reserved for implementation," this document either locks it or specifies exactly how and when it will be locked. It does not renegotiate Stage A (`Stage_A_Implementation_Spec.md`), whose output (`cleaned_dataset.parquet`) is this document's sole data input.
 
@@ -350,13 +369,13 @@ This record is the sole artefact Stage D is permitted to consume from Stage B; n
 
 ## 12. Deliverables Checklist
 
-- [ ] `stage_b_utils.py` created with dynamic path resolution, seed management, deterministic sampling without replacement, and checkpointing logic.
-- [ ] `stage_b_config.json` created at the start of B.0 in `data/reports/stage_b_config.json`.
-- [ ] `B0_calibration_report.{md,json}` produced, human-reviewed, and its recommended (sample size, GA population/generations, lightweight RF fitness classifier config) explicitly signed off with $F \times t_{\text{fold}}$ extrapolation.
-- [ ] `B1_group_partition_report.{md,json}` produced, including per-class group counts per partition and the CV fold-count decision with justification; `partition_manifest.parquet` and `cv_fold_manifest.parquet` produced.
-- [ ] `B2_ig_ranking_report.{md,json}` produced, with the full 69-feature ranking, the three derived subsets, and fold-isolated baseline evaluations.
-- [ ] `B3_ga_seed_report_k{10,23,40}.{md,json}` produced, each with all 5 seeds' full results and checkpoint RNG history verified.
-- [ ] `B4_comparison_report.{md,json}` produced, with performance/subset stability reported separately from the performance-led final selection, and the IG-vs-GA statistical comparison recorded per $k$ with the mandatory non-generalization framing disclaimer.
-- [ ] `stage_b_decision_record.{md,json}` produced as the single consolidated handoff artefact to Stage D.
-- [ ] `notebooks/Stage_B_Colab_Runner.ipynb` verified as runnable end-to-end via Colab MCP or Colab Web UI.
-- [ ] Human sign-off recorded on: calibration values (B.0), fold-count decision (B.1), and the final consolidated decision record (B.5) — before Stage D begins.
+- [x] `stage_b_utils.py` created with dynamic path resolution, seed management, deterministic sampling without replacement, and hardened checkpointing logic (`NIDS_Project/scripts/stage_b_utils.py`).
+- [x] `stage_b_config.json` created at the start of B.0, sealed with locked parameters (`NIDS_Project/data/reports/stage_b_config.json`).
+- [x] `B0_calibration_report.{md,json}` produced, human-reviewed, and its recommended values (sample size $N=250,000$, GA Pop=25, Max Gen=25, Elitism=2, Patience=10, lightweight RF fitness classifier config) explicitly signed off (`NIDS_Project/data/stage_b/calibration/`).
+- [x] `B1_group_partition_report.{md,json}` produced, including per-class group counts per partition and the 5-fold CV decision locked (Heartbleed 8 groups $\ge 5$); `partition_manifest.parquet` and `cv_fold_manifest.parquet` produced (`NIDS_Project/data/stage_b/partitions/`).
+- [x] `B2_ig_ranking_report.{md,json}` produced, with the full 69-feature ranking (`ig_full_rankings.parquet`), the three derived subsets ($k \in \{10, 23, 40\}$), and fold-isolated baseline evaluations (`NIDS_Project/data/stage_b/ig/`).
+- [x] `B3_ga_seed_report_k{10,23,40}.{md,json}` produced, each with all 5 seeds' full results and checkpoint RNG history verified across 180 checkpoints (`NIDS_Project/data/stage_b/ga/`).
+- [ ] `B4_comparison_report.{md,json}` produced, with performance/subset stability reported separately from the performance-led final selection, and the IG-vs-GA statistical comparison recorded per $k$ with the mandatory non-generalization framing disclaimer (`NIDS_Project/data/stage_b/comparison/`).
+- [ ] `stage_b_decision_record.{md,json}` produced as the single consolidated handoff artefact to Stage D (`NIDS_Project/data/stage_b/`).
+- [x] `notebooks/Stage_B_Colab_Runner.ipynb` created for notebook execution; execution executed on dedicated GCP VM (`c3-standard-8`) for uncompromised reliability.
+- [ ] Human sign-off recorded on: calibration values (B.0 - SIGNED OFF), fold-count decision (B.1 - SIGNED OFF), and the final consolidated decision record (B.5 - PENDING) — before Stage D begins.

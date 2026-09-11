@@ -1,0 +1,1234 @@
+{
+  "k": 23,
+  "mean_macro_f1": 0.78939,
+  "std_macro_f1": 0.00731,
+  "mean_mcc": 0.98926,
+  "std_mcc": 0.00171,
+  "winning_seed_index": 4,
+  "winning_macro_f1": 0.79933,
+  "winning_mcc": 0.99222,
+  "winning_selected_features": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Backward Packets",
+    "Bwd Packet Length Mean",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Min",
+    "Fwd URG Flags",
+    "Bwd Header Length",
+    "Max Packet Length",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "SYN Flag Count",
+    "PSH Flag Count",
+    "URG Flag Count",
+    "ECE Flag Count",
+    "Avg Bwd Segment Size",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "Active Mean"
+  ],
+  "seed_results": [
+    {
+      "k": 23,
+      "seed_idx": 0,
+      "actual_seed": 100,
+      "best_macro_f1": 0.7869,
+      "best_mcc": 0.98949,
+      "best_worst_recall": 0.0,
+      "fold_macro_f1s": [
+        0.81047,
+        0.77509,
+        0.80134,
+        0.77256,
+        0.77502
+      ],
+      "selected_features": [
+        "Destination Port",
+        "Flow Duration",
+        "Total Length of Bwd Packets",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Max",
+        "Min Packet Length",
+        "Packet Length Std",
+        "PSH Flag Count",
+        "URG Flag Count",
+        "Down/Up Ratio",
+        "Avg Bwd Segment Size",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "min_seg_size_forward",
+        "Active Max",
+        "Idle Max"
+      ],
+      "total_generations": 25,
+      "early_stopped": false,
+      "fitness_history": [
+        {
+          "generation": 0,
+          "best_f1": 0.75178,
+          "best_mcc": 0.9884,
+          "mean_f1": 0.7096,
+          "std_f1": 0.02107,
+          "elapsed_sec": 451.11
+        },
+        {
+          "generation": 1,
+          "best_f1": 0.76604,
+          "best_mcc": 0.98996,
+          "mean_f1": 0.72187,
+          "std_f1": 0.01996,
+          "elapsed_sec": 416.17
+        },
+        {
+          "generation": 2,
+          "best_f1": 0.76604,
+          "best_mcc": 0.98996,
+          "mean_f1": 0.73198,
+          "std_f1": 0.01766,
+          "elapsed_sec": 414.54
+        },
+        {
+          "generation": 3,
+          "best_f1": 0.76604,
+          "best_mcc": 0.98996,
+          "mean_f1": 0.73996,
+          "std_f1": 0.01886,
+          "elapsed_sec": 420.98
+        },
+        {
+          "generation": 4,
+          "best_f1": 0.76604,
+          "best_mcc": 0.98996,
+          "mean_f1": 0.7475,
+          "std_f1": 0.01849,
+          "elapsed_sec": 410.0
+        },
+        {
+          "generation": 5,
+          "best_f1": 0.7688,
+          "best_mcc": 0.98793,
+          "mean_f1": 0.75679,
+          "std_f1": 0.01374,
+          "elapsed_sec": 389.93
+        },
+        {
+          "generation": 6,
+          "best_f1": 0.77671,
+          "best_mcc": 0.9885,
+          "mean_f1": 0.76318,
+          "std_f1": 0.01035,
+          "elapsed_sec": 387.78
+        },
+        {
+          "generation": 7,
+          "best_f1": 0.77671,
+          "best_mcc": 0.9885,
+          "mean_f1": 0.75333,
+          "std_f1": 0.01594,
+          "elapsed_sec": 389.69
+        },
+        {
+          "generation": 8,
+          "best_f1": 0.77671,
+          "best_mcc": 0.9885,
+          "mean_f1": 0.7553,
+          "std_f1": 0.0144,
+          "elapsed_sec": 391.32
+        },
+        {
+          "generation": 9,
+          "best_f1": 0.78281,
+          "best_mcc": 0.98765,
+          "mean_f1": 0.75859,
+          "std_f1": 0.01809,
+          "elapsed_sec": 393.61
+        },
+        {
+          "generation": 10,
+          "best_f1": 0.78378,
+          "best_mcc": 0.98943,
+          "mean_f1": 0.75944,
+          "std_f1": 0.0169,
+          "elapsed_sec": 394.49
+        },
+        {
+          "generation": 11,
+          "best_f1": 0.78378,
+          "best_mcc": 0.98943,
+          "mean_f1": 0.75561,
+          "std_f1": 0.01938,
+          "elapsed_sec": 400.45
+        },
+        {
+          "generation": 12,
+          "best_f1": 0.78378,
+          "best_mcc": 0.98943,
+          "mean_f1": 0.75661,
+          "std_f1": 0.01677,
+          "elapsed_sec": 403.17
+        },
+        {
+          "generation": 13,
+          "best_f1": 0.78378,
+          "best_mcc": 0.98943,
+          "mean_f1": 0.76561,
+          "std_f1": 0.01777,
+          "elapsed_sec": 408.06
+        },
+        {
+          "generation": 14,
+          "best_f1": 0.78387,
+          "best_mcc": 0.98979,
+          "mean_f1": 0.7706,
+          "std_f1": 0.02359,
+          "elapsed_sec": 414.03
+        },
+        {
+          "generation": 15,
+          "best_f1": 0.78387,
+          "best_mcc": 0.98979,
+          "mean_f1": 0.78282,
+          "std_f1": 0.00475,
+          "elapsed_sec": 417.28
+        },
+        {
+          "generation": 16,
+          "best_f1": 0.78387,
+          "best_mcc": 0.98979,
+          "mean_f1": 0.77878,
+          "std_f1": 0.01354,
+          "elapsed_sec": 419.86
+        },
+        {
+          "generation": 17,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.77425,
+          "std_f1": 0.01679,
+          "elapsed_sec": 421.33
+        },
+        {
+          "generation": 18,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.77674,
+          "std_f1": 0.01132,
+          "elapsed_sec": 422.83
+        },
+        {
+          "generation": 19,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.77842,
+          "std_f1": 0.01027,
+          "elapsed_sec": 422.27
+        },
+        {
+          "generation": 20,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.77828,
+          "std_f1": 0.01027,
+          "elapsed_sec": 422.37
+        },
+        {
+          "generation": 21,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.77837,
+          "std_f1": 0.01106,
+          "elapsed_sec": 422.17
+        },
+        {
+          "generation": 22,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.77922,
+          "std_f1": 0.01083,
+          "elapsed_sec": 425.04
+        },
+        {
+          "generation": 23,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.77626,
+          "std_f1": 0.01556,
+          "elapsed_sec": 421.84
+        },
+        {
+          "generation": 24,
+          "best_f1": 0.7869,
+          "best_mcc": 0.98949,
+          "mean_f1": 0.78216,
+          "std_f1": 0.01249,
+          "elapsed_sec": 422.06
+        }
+      ]
+    },
+    {
+      "k": 23,
+      "seed_idx": 1,
+      "actual_seed": 101,
+      "best_macro_f1": 0.78751,
+      "best_mcc": 0.98944,
+      "best_worst_recall": 0.0,
+      "fold_macro_f1s": [
+        0.79325,
+        0.77658,
+        0.79045,
+        0.79061,
+        0.78667
+      ],
+      "selected_features": [
+        "Flow Duration",
+        "Total Backward Packets",
+        "Total Length of Bwd Packets",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Mean",
+        "Fwd Header Length",
+        "Max Packet Length",
+        "Packet Length Variance",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "Average Packet Size",
+        "Avg Bwd Segment Size",
+        "Init_Win_bytes_forward"
+      ],
+      "total_generations": 25,
+      "early_stopped": false,
+      "fitness_history": [
+        {
+          "generation": 0,
+          "best_f1": 0.7502,
+          "best_mcc": 0.98975,
+          "mean_f1": 0.70212,
+          "std_f1": 0.01968,
+          "elapsed_sec": 447.82
+        },
+        {
+          "generation": 1,
+          "best_f1": 0.7502,
+          "best_mcc": 0.98975,
+          "mean_f1": 0.72011,
+          "std_f1": 0.01845,
+          "elapsed_sec": 417.71
+        },
+        {
+          "generation": 2,
+          "best_f1": 0.7502,
+          "best_mcc": 0.98975,
+          "mean_f1": 0.72477,
+          "std_f1": 0.01678,
+          "elapsed_sec": 419.79
+        },
+        {
+          "generation": 3,
+          "best_f1": 0.76881,
+          "best_mcc": 0.98882,
+          "mean_f1": 0.73001,
+          "std_f1": 0.02042,
+          "elapsed_sec": 421.35
+        },
+        {
+          "generation": 4,
+          "best_f1": 0.76881,
+          "best_mcc": 0.98882,
+          "mean_f1": 0.74155,
+          "std_f1": 0.01457,
+          "elapsed_sec": 420.79
+        },
+        {
+          "generation": 5,
+          "best_f1": 0.77095,
+          "best_mcc": 0.9893,
+          "mean_f1": 0.74842,
+          "std_f1": 0.01317,
+          "elapsed_sec": 429.01
+        },
+        {
+          "generation": 6,
+          "best_f1": 0.77095,
+          "best_mcc": 0.9893,
+          "mean_f1": 0.7418,
+          "std_f1": 0.02024,
+          "elapsed_sec": 428.82
+        },
+        {
+          "generation": 7,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.74974,
+          "std_f1": 0.02113,
+          "elapsed_sec": 429.05
+        },
+        {
+          "generation": 8,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.76692,
+          "std_f1": 0.0169,
+          "elapsed_sec": 433.59
+        },
+        {
+          "generation": 9,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.76622,
+          "std_f1": 0.02171,
+          "elapsed_sec": 436.01
+        },
+        {
+          "generation": 10,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.77366,
+          "std_f1": 0.02091,
+          "elapsed_sec": 438.21
+        },
+        {
+          "generation": 11,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.77837,
+          "std_f1": 0.01181,
+          "elapsed_sec": 441.1
+        },
+        {
+          "generation": 12,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.78486,
+          "std_f1": 0.0054,
+          "elapsed_sec": 441.84
+        },
+        {
+          "generation": 13,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.78443,
+          "std_f1": 0.00672,
+          "elapsed_sec": 442.18
+        },
+        {
+          "generation": 14,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.78575,
+          "std_f1": 0.00504,
+          "elapsed_sec": 441.47
+        },
+        {
+          "generation": 15,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.78114,
+          "std_f1": 0.01753,
+          "elapsed_sec": 441.57
+        },
+        {
+          "generation": 16,
+          "best_f1": 0.78678,
+          "best_mcc": 0.98957,
+          "mean_f1": 0.78528,
+          "std_f1": 0.00525,
+          "elapsed_sec": 441.93
+        },
+        {
+          "generation": 17,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.78618,
+          "std_f1": 0.0031,
+          "elapsed_sec": 441.52
+        },
+        {
+          "generation": 18,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.77957,
+          "std_f1": 0.01606,
+          "elapsed_sec": 448.4
+        },
+        {
+          "generation": 19,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.78515,
+          "std_f1": 0.00592,
+          "elapsed_sec": 449.43
+        },
+        {
+          "generation": 20,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.78208,
+          "std_f1": 0.01221,
+          "elapsed_sec": 448.75
+        },
+        {
+          "generation": 21,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.78256,
+          "std_f1": 0.00881,
+          "elapsed_sec": 448.37
+        },
+        {
+          "generation": 22,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.78429,
+          "std_f1": 0.00851,
+          "elapsed_sec": 449.65
+        },
+        {
+          "generation": 23,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.78659,
+          "std_f1": 0.00451,
+          "elapsed_sec": 449.57
+        },
+        {
+          "generation": 24,
+          "best_f1": 0.78751,
+          "best_mcc": 0.98944,
+          "mean_f1": 0.78751,
+          "std_f1": 0.0,
+          "elapsed_sec": 449.92
+        }
+      ]
+    },
+    {
+      "k": 23,
+      "seed_idx": 2,
+      "actual_seed": 102,
+      "best_macro_f1": 0.79505,
+      "best_mcc": 0.98737,
+      "best_worst_recall": 0.0,
+      "fold_macro_f1s": [
+        0.80355,
+        0.78554,
+        0.80196,
+        0.78544,
+        0.79873
+      ],
+      "selected_features": [
+        "Total Length of Bwd Packets",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Fwd PSH Flags",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "PSH Flag Count",
+        "URG Flag Count",
+        "Down/Up Ratio",
+        "Avg Bwd Segment Size",
+        "Subflow Bwd Packets",
+        "Init_Win_bytes_forward",
+        "Init_Win_bytes_backward",
+        "Idle Mean",
+        "Idle Min"
+      ],
+      "total_generations": 25,
+      "early_stopped": false,
+      "fitness_history": [
+        {
+          "generation": 0,
+          "best_f1": 0.75478,
+          "best_mcc": 0.98393,
+          "mean_f1": 0.71137,
+          "std_f1": 0.02309,
+          "elapsed_sec": 459.36
+        },
+        {
+          "generation": 1,
+          "best_f1": 0.75478,
+          "best_mcc": 0.98393,
+          "mean_f1": 0.72414,
+          "std_f1": 0.01795,
+          "elapsed_sec": 420.81
+        },
+        {
+          "generation": 2,
+          "best_f1": 0.75771,
+          "best_mcc": 0.98752,
+          "mean_f1": 0.73318,
+          "std_f1": 0.02075,
+          "elapsed_sec": 416.17
+        },
+        {
+          "generation": 3,
+          "best_f1": 0.77418,
+          "best_mcc": 0.98956,
+          "mean_f1": 0.74354,
+          "std_f1": 0.0169,
+          "elapsed_sec": 420.48
+        },
+        {
+          "generation": 4,
+          "best_f1": 0.77418,
+          "best_mcc": 0.98956,
+          "mean_f1": 0.74911,
+          "std_f1": 0.01614,
+          "elapsed_sec": 431.08
+        },
+        {
+          "generation": 5,
+          "best_f1": 0.77835,
+          "best_mcc": 0.98674,
+          "mean_f1": 0.75927,
+          "std_f1": 0.01773,
+          "elapsed_sec": 427.58
+        },
+        {
+          "generation": 6,
+          "best_f1": 0.77835,
+          "best_mcc": 0.98674,
+          "mean_f1": 0.76022,
+          "std_f1": 0.0147,
+          "elapsed_sec": 425.37
+        },
+        {
+          "generation": 7,
+          "best_f1": 0.78656,
+          "best_mcc": 0.98995,
+          "mean_f1": 0.76584,
+          "std_f1": 0.01555,
+          "elapsed_sec": 424.56
+        },
+        {
+          "generation": 8,
+          "best_f1": 0.7878,
+          "best_mcc": 0.98614,
+          "mean_f1": 0.76803,
+          "std_f1": 0.01389,
+          "elapsed_sec": 424.41
+        },
+        {
+          "generation": 9,
+          "best_f1": 0.7878,
+          "best_mcc": 0.98614,
+          "mean_f1": 0.77365,
+          "std_f1": 0.01323,
+          "elapsed_sec": 430.65
+        },
+        {
+          "generation": 10,
+          "best_f1": 0.79267,
+          "best_mcc": 0.9848,
+          "mean_f1": 0.77415,
+          "std_f1": 0.01394,
+          "elapsed_sec": 426.39
+        },
+        {
+          "generation": 11,
+          "best_f1": 0.79267,
+          "best_mcc": 0.9848,
+          "mean_f1": 0.77826,
+          "std_f1": 0.01115,
+          "elapsed_sec": 422.94
+        },
+        {
+          "generation": 12,
+          "best_f1": 0.79267,
+          "best_mcc": 0.9848,
+          "mean_f1": 0.77834,
+          "std_f1": 0.01122,
+          "elapsed_sec": 421.76
+        },
+        {
+          "generation": 13,
+          "best_f1": 0.79267,
+          "best_mcc": 0.9848,
+          "mean_f1": 0.77952,
+          "std_f1": 0.01027,
+          "elapsed_sec": 420.93
+        },
+        {
+          "generation": 14,
+          "best_f1": 0.79267,
+          "best_mcc": 0.9848,
+          "mean_f1": 0.78204,
+          "std_f1": 0.01324,
+          "elapsed_sec": 421.46
+        },
+        {
+          "generation": 15,
+          "best_f1": 0.79267,
+          "best_mcc": 0.9848,
+          "mean_f1": 0.78481,
+          "std_f1": 0.01008,
+          "elapsed_sec": 419.75
+        },
+        {
+          "generation": 16,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.78633,
+          "std_f1": 0.0131,
+          "elapsed_sec": 421.22
+        },
+        {
+          "generation": 17,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.78685,
+          "std_f1": 0.01108,
+          "elapsed_sec": 419.56
+        },
+        {
+          "generation": 18,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.79054,
+          "std_f1": 0.00716,
+          "elapsed_sec": 420.21
+        },
+        {
+          "generation": 19,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.78207,
+          "std_f1": 0.01742,
+          "elapsed_sec": 420.82
+        },
+        {
+          "generation": 20,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.7884,
+          "std_f1": 0.00996,
+          "elapsed_sec": 422.05
+        },
+        {
+          "generation": 21,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.78136,
+          "std_f1": 0.01795,
+          "elapsed_sec": 419.49
+        },
+        {
+          "generation": 22,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.78928,
+          "std_f1": 0.01173,
+          "elapsed_sec": 417.69
+        },
+        {
+          "generation": 23,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.79173,
+          "std_f1": 0.00914,
+          "elapsed_sec": 417.07
+        },
+        {
+          "generation": 24,
+          "best_f1": 0.79505,
+          "best_mcc": 0.98737,
+          "mean_f1": 0.79079,
+          "std_f1": 0.00978,
+          "elapsed_sec": 416.24
+        }
+      ]
+    },
+    {
+      "k": 23,
+      "seed_idx": 3,
+      "actual_seed": 103,
+      "best_macro_f1": 0.77814,
+      "best_mcc": 0.9878,
+      "best_worst_recall": 0.0,
+      "fold_macro_f1s": [
+        0.796,
+        0.78646,
+        0.75711,
+        0.76513,
+        0.78599
+      ],
+      "selected_features": [
+        "Flow Duration",
+        "Total Backward Packets",
+        "Total Length of Bwd Packets",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Mean",
+        "Flow IAT Mean",
+        "Fwd IAT Total",
+        "Fwd IAT Std",
+        "Fwd IAT Min",
+        "Bwd IAT Min",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "Packet Length Mean",
+        "Packet Length Variance",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "ECE Flag Count",
+        "Avg Bwd Segment Size",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "min_seg_size_forward",
+        "Active Max"
+      ],
+      "total_generations": 15,
+      "early_stopped": true,
+      "fitness_history": [
+        {
+          "generation": 0,
+          "best_f1": 0.74973,
+          "best_mcc": 0.98741,
+          "mean_f1": 0.70443,
+          "std_f1": 0.02018,
+          "elapsed_sec": 455.84
+        },
+        {
+          "generation": 1,
+          "best_f1": 0.74973,
+          "best_mcc": 0.98741,
+          "mean_f1": 0.71856,
+          "std_f1": 0.01978,
+          "elapsed_sec": 416.29
+        },
+        {
+          "generation": 2,
+          "best_f1": 0.75566,
+          "best_mcc": 0.98728,
+          "mean_f1": 0.73149,
+          "std_f1": 0.01565,
+          "elapsed_sec": 417.38
+        },
+        {
+          "generation": 3,
+          "best_f1": 0.76353,
+          "best_mcc": 0.98778,
+          "mean_f1": 0.74454,
+          "std_f1": 0.01507,
+          "elapsed_sec": 412.79
+        },
+        {
+          "generation": 4,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.7514,
+          "std_f1": 0.01158,
+          "elapsed_sec": 412.32
+        },
+        {
+          "generation": 5,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.75593,
+          "std_f1": 0.01409,
+          "elapsed_sec": 416.09
+        },
+        {
+          "generation": 6,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.76004,
+          "std_f1": 0.01141,
+          "elapsed_sec": 417.28
+        },
+        {
+          "generation": 7,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.76627,
+          "std_f1": 0.01008,
+          "elapsed_sec": 418.22
+        },
+        {
+          "generation": 8,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.76203,
+          "std_f1": 0.01588,
+          "elapsed_sec": 417.5
+        },
+        {
+          "generation": 9,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.77271,
+          "std_f1": 0.00771,
+          "elapsed_sec": 421.91
+        },
+        {
+          "generation": 10,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.77174,
+          "std_f1": 0.01269,
+          "elapsed_sec": 426.3
+        },
+        {
+          "generation": 11,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.77644,
+          "std_f1": 0.00497,
+          "elapsed_sec": 420.04
+        },
+        {
+          "generation": 12,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.77555,
+          "std_f1": 0.00894,
+          "elapsed_sec": 419.51
+        },
+        {
+          "generation": 13,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.77743,
+          "std_f1": 0.00347,
+          "elapsed_sec": 418.97
+        },
+        {
+          "generation": 14,
+          "best_f1": 0.77814,
+          "best_mcc": 0.9878,
+          "mean_f1": 0.77774,
+          "std_f1": 0.00147,
+          "elapsed_sec": 418.59
+        }
+      ]
+    },
+    {
+      "k": 23,
+      "seed_idx": 4,
+      "actual_seed": 104,
+      "best_macro_f1": 0.79933,
+      "best_mcc": 0.99222,
+      "best_worst_recall": 0.0,
+      "fold_macro_f1s": [
+        0.8,
+        0.80099,
+        0.80844,
+        0.78828,
+        0.79892
+      ],
+      "selected_features": [
+        "Destination Port",
+        "Flow Duration",
+        "Total Backward Packets",
+        "Bwd Packet Length Mean",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Min",
+        "Fwd URG Flags",
+        "Bwd Header Length",
+        "Max Packet Length",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "SYN Flag Count",
+        "PSH Flag Count",
+        "URG Flag Count",
+        "ECE Flag Count",
+        "Avg Bwd Segment Size",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "Init_Win_bytes_forward",
+        "Init_Win_bytes_backward",
+        "Active Mean"
+      ],
+      "total_generations": 25,
+      "early_stopped": true,
+      "fitness_history": [
+        {
+          "generation": 0,
+          "best_f1": 0.74762,
+          "best_mcc": 0.98851,
+          "mean_f1": 0.70556,
+          "std_f1": 0.02075,
+          "elapsed_sec": 452.96
+        },
+        {
+          "generation": 1,
+          "best_f1": 0.74762,
+          "best_mcc": 0.98851,
+          "mean_f1": 0.71609,
+          "std_f1": 0.01278,
+          "elapsed_sec": 413.96
+        },
+        {
+          "generation": 2,
+          "best_f1": 0.75961,
+          "best_mcc": 0.98849,
+          "mean_f1": 0.72761,
+          "std_f1": 0.01474,
+          "elapsed_sec": 409.42
+        },
+        {
+          "generation": 3,
+          "best_f1": 0.76018,
+          "best_mcc": 0.98767,
+          "mean_f1": 0.73868,
+          "std_f1": 0.01176,
+          "elapsed_sec": 413.99
+        },
+        {
+          "generation": 4,
+          "best_f1": 0.76018,
+          "best_mcc": 0.98767,
+          "mean_f1": 0.72912,
+          "std_f1": 0.02541,
+          "elapsed_sec": 407.05
+        },
+        {
+          "generation": 5,
+          "best_f1": 0.76439,
+          "best_mcc": 0.98874,
+          "mean_f1": 0.736,
+          "std_f1": 0.02187,
+          "elapsed_sec": 411.9
+        },
+        {
+          "generation": 6,
+          "best_f1": 0.77489,
+          "best_mcc": 0.98935,
+          "mean_f1": 0.74471,
+          "std_f1": 0.02011,
+          "elapsed_sec": 422.03
+        },
+        {
+          "generation": 7,
+          "best_f1": 0.77489,
+          "best_mcc": 0.98935,
+          "mean_f1": 0.74249,
+          "std_f1": 0.01816,
+          "elapsed_sec": 420.21
+        },
+        {
+          "generation": 8,
+          "best_f1": 0.77522,
+          "best_mcc": 0.99043,
+          "mean_f1": 0.75054,
+          "std_f1": 0.02461,
+          "elapsed_sec": 423.12
+        },
+        {
+          "generation": 9,
+          "best_f1": 0.78178,
+          "best_mcc": 0.99007,
+          "mean_f1": 0.75367,
+          "std_f1": 0.01938,
+          "elapsed_sec": 411.81
+        },
+        {
+          "generation": 10,
+          "best_f1": 0.78777,
+          "best_mcc": 0.98914,
+          "mean_f1": 0.75835,
+          "std_f1": 0.01782,
+          "elapsed_sec": 414.24
+        },
+        {
+          "generation": 11,
+          "best_f1": 0.78777,
+          "best_mcc": 0.98914,
+          "mean_f1": 0.75937,
+          "std_f1": 0.01434,
+          "elapsed_sec": 411.95
+        },
+        {
+          "generation": 12,
+          "best_f1": 0.78777,
+          "best_mcc": 0.98914,
+          "mean_f1": 0.76206,
+          "std_f1": 0.01476,
+          "elapsed_sec": 415.01
+        },
+        {
+          "generation": 13,
+          "best_f1": 0.78777,
+          "best_mcc": 0.98914,
+          "mean_f1": 0.76605,
+          "std_f1": 0.01823,
+          "elapsed_sec": 413.26
+        },
+        {
+          "generation": 14,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.77692,
+          "std_f1": 0.01488,
+          "elapsed_sec": 414.94
+        },
+        {
+          "generation": 15,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.784,
+          "std_f1": 0.00843,
+          "elapsed_sec": 410.06
+        },
+        {
+          "generation": 16,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.78672,
+          "std_f1": 0.00835,
+          "elapsed_sec": 411.48
+        },
+        {
+          "generation": 17,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.78192,
+          "std_f1": 0.01287,
+          "elapsed_sec": 410.28
+        },
+        {
+          "generation": 18,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.78689,
+          "std_f1": 0.01025,
+          "elapsed_sec": 407.55
+        },
+        {
+          "generation": 19,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.78784,
+          "std_f1": 0.01467,
+          "elapsed_sec": 405.61
+        },
+        {
+          "generation": 20,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.79646,
+          "std_f1": 0.00829,
+          "elapsed_sec": 407.9
+        },
+        {
+          "generation": 21,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.7972,
+          "std_f1": 0.00628,
+          "elapsed_sec": 408.45
+        },
+        {
+          "generation": 22,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.79602,
+          "std_f1": 0.00853,
+          "elapsed_sec": 404.97
+        },
+        {
+          "generation": 23,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.79599,
+          "std_f1": 0.01135,
+          "elapsed_sec": 405.97
+        },
+        {
+          "generation": 24,
+          "best_f1": 0.79933,
+          "best_mcc": 0.99222,
+          "mean_f1": 0.79558,
+          "std_f1": 0.00912,
+          "elapsed_sec": 406.2
+        }
+      ]
+    }
+  ],
+  "feature_selection_frequency": {
+    "Destination Port": 2,
+    "Flow Duration": 4,
+    "Total Length of Bwd Packets": 4,
+    "Fwd Packet Length Std": 3,
+    "Bwd Packet Length Max": 3,
+    "Bwd Packet Length Min": 2,
+    "Bwd Packet Length Std": 2,
+    "Flow Bytes/s": 1,
+    "Flow IAT Mean": 2,
+    "Fwd IAT Std": 4,
+    "Fwd IAT Min": 5,
+    "Bwd IAT Max": 1,
+    "Min Packet Length": 1,
+    "Packet Length Std": 3,
+    "PSH Flag Count": 5,
+    "URG Flag Count": 3,
+    "Down/Up Ratio": 2,
+    "Avg Bwd Segment Size": 5,
+    "Subflow Bwd Packets": 4,
+    "Subflow Bwd Bytes": 2,
+    "min_seg_size_forward": 2,
+    "Active Max": 2,
+    "Idle Max": 1,
+    "Total Backward Packets": 3,
+    "Fwd Packet Length Min": 1,
+    "Fwd Packet Length Mean": 1,
+    "Bwd Packet Length Mean": 4,
+    "Flow IAT Std": 1,
+    "Flow IAT Max": 1,
+    "Flow IAT Min": 2,
+    "Fwd IAT Total": 3,
+    "Fwd IAT Mean": 1,
+    "Bwd IAT Mean": 1,
+    "Fwd Header Length": 2,
+    "Max Packet Length": 2,
+    "Packet Length Variance": 4,
+    "RST Flag Count": 2,
+    "Average Packet Size": 1,
+    "Init_Win_bytes_forward": 3,
+    "Fwd IAT Max": 1,
+    "Fwd PSH Flags": 1,
+    "Fwd Packets/s": 1,
+    "Bwd Packets/s": 1,
+    "Init_Win_bytes_backward": 2,
+    "Idle Mean": 1,
+    "Idle Min": 1,
+    "Bwd IAT Min": 1,
+    "Bwd Header Length": 2,
+    "Packet Length Mean": 1,
+    "ECE Flag Count": 2,
+    "Subflow Fwd Packets": 1,
+    "Subflow Fwd Bytes": 2,
+    "Fwd URG Flags": 1,
+    "SYN Flag Count": 1,
+    "Active Mean": 1
+  }
+}
