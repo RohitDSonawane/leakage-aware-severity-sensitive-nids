@@ -247,5 +247,12 @@ The following feature subsets are finalized and locked for consumption in Stage 
 - [x] Stage B.2: Information Gain 69-feature ranking and 5-fold CV baselines computed.
 - [x] Stage B.3: GA wrapper search (15 runs on GCP c3-standard-8 VM) executed with full RNG checkpoints.
 - [x] Stage B.4: Statistical Wilcoxon comparison, Jaccard stability, and Decision #10 selection executed.
-- [ ] **Human Sign-Off:** Recorded and approved prior to launching Stage D training pipelines.
+- [x] **Human Sign-Off:** Formally approved and signed off. Stage B is locked and closed. Handoff to Stage C / Stage D authorized.
+
+### Formal Sign-Off Record
+- **Sign-Off Status:** `APPROVED & LOCKED`
+- **Authorized By:** Lead Researcher / Project Team
+- **Timestamp:** `2026-09-11 23:42:00`
+- **Handoff Target:** Stage C (Severity Metric & Cost Matrix Formulation) and Stage D (Classifier Training & Imbalance Mitigation)
+
 

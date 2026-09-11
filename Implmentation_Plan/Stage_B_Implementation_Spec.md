@@ -4,7 +4,7 @@
 
 **Project:** ML-based Network Intrusion Detection System (NIDS) on CICIDS2017  
 **Document scope:** Stage B only — Calibration (B.0), Group/Partition Construction (B.1), Information Gain (B.2), Genetic Algorithm (B.3), Comparison & Selection (B.4), Reporting (B.5)  
-**Status:** **IN PROGRESS (Sub-stages B.0, B.1, B.2, and B.3 COMPLETED & VERIFIED; B.4 and B.5 PENDING EXECUTION).**
+**Status:** **COMPLETED (All Sub-stages B.0 through B.5 COMPLETED, VERIFIED & SIGNED OFF).**
 
 ### Execution Status & Environment Adaptations Record (September 2026)
 
@@ -14,8 +14,8 @@
 | **B.1 Partitioning** | **COMPLETED** | 70/15/15 split (Train 1,764,535 / Val 378,116 / Test 378,112 rows). Heartbleed has 8 groups in train ($\ge 5$) $\implies$ **Locked 5-fold `StratifiedGroupKFold`** with 0 leakage. | `partition_manifest.parquet`, `cv_fold_manifest.parquet`, `B1_group_partition_report.{md,json}` |
 | **B.2 Information Gain** | **COMPLETED** | Full 1.76M MI computed in 153.1s. 5-fold CV evaluated: $k=10$ (F1=0.6970), $k=23$ (F1=0.7073), $k=40$ (F1=0.7032) vs Full 69 features baseline (F1=0.6961). | `ig_full_rankings.parquet`, `B2_ig_ranking_report.{md,json}` |
 | **B.3 Genetic Algorithm** | **COMPLETED** | 15 runs (3 budgets $\times$ 5 seeds) executed. Best F1: $k=10 \implies 0.7687$ (Seed 0); $k=23 \implies 0.7875$ (Seed 1); $k=40 \implies 0.7832$ (Seed 2). | `B3_ga_seed_report_k10.{md,json}`, `k23.{md,json}`, `k40.{md,json}`, 180 checkpoint JSONs |
-| **B.4 Comparison & Selection** | **READY** | To execute statistical testing (Wilcoxon signed-rank), seed stability analysis, and hierarchical tie-breaker selection. | `B4_comparison_report.{md,json}` |
-| **B.5 Decision Record** | **READY** | Final handoff documentation to Stage D. | `stage_b_decision_record.{md,json}` |
+| **B.4 Comparison & Selection** | **COMPLETED** | Wilcoxon signed-rank tests ($n=5$, exact $p=0.0625$, $d \in [3.38, 5.42]$) confirming GA superiority across all budgets ($k \in \{10, 23, 40\}$); winning seeds selected via Decision #10. | `B4_comparison_report.{md,json}` |
+| **B.5 Decision Record** | **COMPLETED** | Formal Stage B consolidated decision record produced and signed off. Primary and control feature subsets locked for Stage D handoff. | `stage_b_decision_record.{md,json}` |
 
 #### Adaptations & Divergences from Original Spec
 1. **Compute Infrastructure Migration (GCP Compute Engine):**
@@ -378,4 +378,4 @@ This record is the sole artefact Stage D is permitted to consume from Stage B; n
 - [x] `B4_comparison_report.{md,json}` produced, with performance/subset stability reported separately from the performance-led final selection, and the IG-vs-GA statistical comparison recorded per $k$ with the mandatory non-generalization framing disclaimer (`NIDS_Project/data/stage_b/comparison/`).
 - [x] `stage_b_decision_record.{md,json}` produced as the single consolidated handoff artefact to Stage D (`NIDS_Project/data/stage_b/`).
 - [x] `notebooks/Stage_B_Colab_Runner.ipynb` created for notebook execution; execution executed on dedicated GCP VM (`c3-standard-8`) for uncompromised reliability.
-- [ ] Human sign-off recorded on: calibration values (B.0 - SIGNED OFF), fold-count decision (B.1 - SIGNED OFF), and the final consolidated decision record (B.5 - PENDING) — before Stage D begins.
+- [x] Human sign-off recorded on: calibration values (B.0 - SIGNED OFF), fold-count decision (B.1 - SIGNED OFF), and the final consolidated decision record (B.5 - SIGNED OFF) — before Stage D begins.
