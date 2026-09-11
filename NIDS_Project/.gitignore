@@ -1,0 +1,28 @@
+# ==============================================================================
+# NIDS_Project Specific Git Exclusions
+# ==============================================================================
+
+# Checkpoints (GA intermediate dumps)
+data/stage_b/ga/checkpoints/*.json
+data/stage_b/ga/checkpoints/*
+!data/stage_b/ga/checkpoints/.gitkeep
+**/checkpoints/*.json
+**/checkpoints/*
+!**/checkpoints/.gitkeep
+
+# Large Data & Datasets
+data/raw/
+data/cleaned/
+data/stage_b/*.parquet
+data/stage_b/*.csv
+*.parquet
+*.csv
+
+# Python environment and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+logs/
+scratch/
