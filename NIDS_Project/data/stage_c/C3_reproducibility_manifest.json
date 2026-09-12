@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "execution_timestamp": "2026-09-12 21:46:08",
+    "stage": "C.3",
+    "status": "COMPLETED & SEALED",
+    "elapsed_seconds": 0.57,
+    "governing_seeds": {
+      "partition_seed": 42,
+      "cv_stratified_seed": 42,
+      "stage_b_sampling_seed": 42
+    }
+  },
+  "environment_metadata": {
+    "os_name": "nt",
+    "platform": "Windows-11-10.0.26220-SP0",
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "python_executable": "D:\\ENGR\\NIDS\\NIDS_Project\\.venv\\Scripts\\python.exe",
+    "packages": {
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.1",
+      "scikit_learn": "1.9.0",
+      "scipy": "1.18.1"
+    }
+  },
+  "cryptographic_baseline": [
+    {
+      "relative_path": "data/cleaned/cleaned_dataset.parquet",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\data\\cleaned\\cleaned_dataset.parquet",
+      "size_bytes": 320259825,
+      "sha256": "ebddba31ad909ee41117254132409c3671f42b925c0af03bc7d142f17a887ac1"
+    },
+    {
+      "relative_path": "data/stage_b/partitions/partition_manifest.parquet",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\data\\stage_b\\partitions\\partition_manifest.parquet",
+      "size_bytes": 22560787,
+      "sha256": "31ee9a86e3722496d818fdce0d8b5e7948de96f2fa87b6855aa16c59551e79a9"
+    },
+    {
+      "relative_path": "data/stage_b/partitions/cv_fold_manifest.parquet",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\data\\stage_b\\partitions\\cv_fold_manifest.parquet",
+      "size_bytes": 15957980,
+      "sha256": "5d90d180d8857782faeeedd02ac366633acd254eee15bc309e602f046932310f"
+    },
+    {
+      "relative_path": "data/stage_b/stage_b_decision_record.json",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\data\\stage_b\\stage_b_decision_record.json",
+      "size_bytes": 7194,
+      "sha256": "3831710436411aa244f8dce315a935c962b3a2487040a6161b89fe89d6e450f6"
+    },
+    {
+      "relative_path": "scripts/stage_b_utils.py",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\scripts\\stage_b_utils.py",
+      "size_bytes": 14130,
+      "sha256": "d3908260837459807442cf6fb60a310a3379e134522d96438d47e85765c97217"
+    },
+    {
+      "relative_path": "scripts/stage_c_utils.py",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\scripts\\stage_c_utils.py",
+      "size_bytes": 12100,
+      "sha256": "8823037ccf27cd3ac6f140543e68402d1746d02627fd96bc5a717c667f5d42c7"
+    },
+    {
+      "relative_path": "scripts/stage_c1_partition_audit.py",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\scripts\\stage_c1_partition_audit.py",
+      "size_bytes": 17733,
+      "sha256": "36f41dff01365e10c23a689b079492ea077c3059a0a386aab898860a6fe08723"
+    },
+    {
+      "relative_path": "scripts/stage_c2_leakage_limitation.py",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\scripts\\stage_c2_leakage_limitation.py",
+      "size_bytes": 13711,
+      "sha256": "a0cc154338be54ec869b82ef9f7986b2494707a607d3c3f5ad77f00273b67184"
+    },
+    {
+      "relative_path": "scripts/stage_c4_boundary_governance.py",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\scripts\\stage_c4_boundary_governance.py",
+      "size_bytes": 9825,
+      "sha256": "91c4eabc01eaf88e7132ea4435290175a2ec4921073f7dbfc97155efcd480d1f"
+    },
+    {
+      "relative_path": "scripts/stage_c5_handoff_package.py",
+      "absolute_path": "D:\\ENGR\\NIDS\\NIDS_Project\\scripts\\stage_c5_handoff_package.py",
+      "size_bytes": 18372,
+      "sha256": "b4d8941dac9dc69f848f11f1256537c4593942559b449ecb7849e788f848856e"
+    }
+  ],
+  "integrity_verification": {
+    "total_artifacts_verified": 10,
+    "all_verified": true,
+    "status": "VERIFIED_BITWISE_IDENTITY"
+  }
+}

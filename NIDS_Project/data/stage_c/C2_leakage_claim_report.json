@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "execution_timestamp": "2026-09-12 21:50:43",
+    "stage": "C.2",
+    "status": "COMPLETED & SEALED",
+    "elapsed_seconds": 0.42
+  },
+  "leakage_claim_boundary": {
+    "empirical_group_metrics": {
+      "total_rows": 2520763,
+      "distinct_groups": 2520763,
+      "mean_group_size": 1.0,
+      "min_group_size": 1,
+      "max_group_size": 1,
+      "std_group_size": 0.0,
+      "is_singleton_grouping": true
+    },
+    "root_cause_analysis": {
+      "dataset": "CICIDS2017 (ISCX official CSV distribution)",
+      "missing_flow_identifiers": [
+        "Source IP address (src_ip)",
+        "Destination IP address (dst_ip)",
+        "Source Port (src_port)",
+        "Transport Protocol (protocol)",
+        "Microsecond/Millisecond Timestamp (timestamp)",
+        "Explicit Flow Identifier"
+      ],
+      "present_flow_features": [
+        "Destination Port (present as flow feature)"
+      ],
+      "structural_explanation": "The supplied CSV distribution does not retain source IP, destination IP, source port, timestamps, or an explicit flow identifier. 'Destination Port' is present as a flow feature, but the information required to reconstruct the complete network 5-tuple and reliably group flows into conversations is unavailable. Under Stage A's locked global-deduplication procedure (Rule 6), exactly 307,078 duplicate rows were removed (reconciled directly against the sealed Stage A.2 Cleaning Audit Report; 308,381 raw duplicates existed prior to missing/inf and anomaly removal). Because every surviving row in cleaned_dataset.parquet possesses a distinct combination of source session, label, and feature values, the composite grouping key generated exactly 2,520,763 unique groups from 2,520,763 rows."
+    },
+    "sealed_claims": [
+      {
+        "claim": "Zero Duplicate-Row Leakage",
+        "evidence": "Stage A removed all exact duplicate rows under Rule 6 (307,078 rows). Sub-stage C.1 verified 0 group overlap across Train, Val, and Test partitions. No identical feature vector crosses partition boundaries.",
+        "guarantee_level": "STRICT_MATHEMATICAL_CERTAINTY"
+      },
+      {
+        "claim": "Deterministic Partition Isolation",
+        "evidence": "Partitions (1,764,535 train, 378,116 val, 378,112 test) and 5-fold CV assignments are sealed in parquet manifests governed by seed 42. Partitions are strictly disjoint.",
+        "guarantee_level": "STRICT_MATHEMATICAL_CERTAINTY"
+      },
+      {
+        "claim": "Rare-Class-Preserving Stratification",
+        "evidence": "All 15 classes are represented in all three partitions and across all 5 CV folds. Extreme minority classes (Heartbleed: 8 train / 2 val / 1 test; Infiltration: 25 train / 6 val / 5 test) are guaranteed presence in every fold.",
+        "guarantee_level": "VERIFIED_EMPIRICAL_AUDIT"
+      },
+      {
+        "claim": "Day-of-Origin Monitoring & Anti-Collapse",
+        "evidence": "Capture-session representation was monitored across all 8 source files. Each daily file contributes ~70% to Train, ~15% to Val, and ~15% to Test, avoiding degenerate chronological splitting where entire attack classes would be completely absent from training data.",
+        "guarantee_level": "VERIFIED_EMPIRICAL_AUDIT"
+      }
+    ],
+    "documented_methodological_limitations": [
+      {
+        "limitation": "Absence of True Conversation-Level Grouping",
+        "description": "Without network 5-tuples (IP addresses and ports) or packet timestamps, individual flows cannot be unambiguously bound to specific host-to-host network conversations or attack campaigns. Therefore, while identical flow leakage is eliminated, temporal correlation or attack-tool burst leakage among non-identical flows may persist across partition boundaries.",
+        "literature_support": "Pekar & Jozsa (2024); Research Landscape Survey \u00a78."
+      },
+      {
+        "limitation": "Subtle Attack Burst Correlations",
+        "description": "Automated attack tools (such as DoS Hulk or PortScan scripts) produce rapid bursts of non-identical flows with similar statistical characteristics. Under row-level singleton assignment, different flows from the same attack execution window may reside in different partitions.",
+        "implication": "Reported generalization performance reflects generalisation to non-identical flows, but cannot be claimed as true out-of-session or conversation-isolated generalization."
+      }
+    ]
+  }
+}

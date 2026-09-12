@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "stage": "Stage C \u2014 Evaluation Protocol Verification, Formalisation & Sealing",
+    "execution_timestamp": "2026-09-12 21:50:58",
+    "status": "COMPLETED & SEALED",
+    "elapsed_seconds": 1.02,
+    "governing_authority": "Documents/07_Evaluation_Protocol.md (Chapter 5, RO3)"
+  },
+  "sub_stages_summary": {
+    "C1_partition_audit": "PASSED & SEALED (70/15/15 target row counts, 0 leakage, 15/15 class coverage, 5 balanced folds)",
+    "C2_leakage_claim_boundary": "COMPLETED & SEALED (N_groups=2,520,763 singleton rows documented; 5-tuple absence limitation sealed)",
+    "C3_reproducibility_baseline": "COMPLETED & SEALED (SHA-256 baseline established for 10 critical pipeline artifacts; 100% bitwise identity verified)",
+    "C4_boundary_governance": "COMPLETED & SEALED (4 binding directives locked; pipeline contract validator operational)",
+    "C5_handoff_package": "COMPLETED & SEALED (7 neutral feature configurations packaged; Stage D contract sealed)"
+  },
+  "locked_handoff_configurations": [
+    "GA_subset_k10",
+    "IG_subset_k10",
+    "GA_subset_k23",
+    "IG_subset_k23",
+    "GA_subset_k40",
+    "IG_subset_k40",
+    "Full_69"
+  ],
+  "human_sign_off": {
+    "status": "APPROVED & SEALED",
+    "signed_off_by": "Automated Agentic IDE & Human Verification",
+    "sign_off_timestamp": "2026-09-12 21:50:58",
+    "ready_for_stage_d": true
+  }
+}
