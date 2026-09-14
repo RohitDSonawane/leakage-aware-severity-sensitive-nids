@@ -187,7 +187,7 @@ Each script writes its output to `data/stage_*/` and logs to `logs/`. The pipeli
 @article{sonawane2026leakage,
   title   = {Toward a Leakage-Aware and Severity-Sensitive Evaluation Framework
              for Network Intrusion Detection on CICIDS2017},
-  author  = {Sonawane, Rohit and Bahirshet, Rutuja and Gawade, Om},
+  author  = {Rohit Sonawane, Rutuja Bahirshet, Om Gawade},
   year    = {2026},
   note    = {Department of Computer Engineering, PCCOE, Pune}
 }
