@@ -1,8 +1,8 @@
 # Sub-stage D.1 Report — Pipeline Setup, Governance & Runtime Calibration
 
 **Status:** COMPLETED & VERIFIED  
-**Execution Timestamp:** 2026-09-13 16:40:18  
-**Runtime:** 337.53s  
+**Execution Timestamp:** 2026-09-13 11:20:07  
+**Runtime:** 220.02s  
 **Governing Specification:** `Implmentation_Plan/Stage_D_Implementation_Spec.md` (§3)  
 
 ---
@@ -22,9 +22,9 @@
 
 | Candidate Model | Scaling Scheme | Fit Time (s) | Inference Time (s) | Latency (μs/flow) | Macro-F1 | MCC | Worst-Class Recall | Worst Class |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| `Decision_Tree` | Unscaled (Raw) | 16.64 | 0.06 | 0.16 | 0.8579 | 0.9943 | 0.2283 | `Web Attack – XSS` |
-| `Random_Forest` | Unscaled (Raw) | 44.44 | 1.26 | 3.57 | 0.8862 | 0.9950 | 0.2283 | `Web Attack – XSS` |
-| `Logistic_Regression` | RobustScaler | 255.78 | 0.04 | 0.10 | 0.0447 | -0.1706 | 0.0000 | `Bot` |
+| `Decision_Tree` | Unscaled (Raw) | 6.73 | 0.03 | 0.09 | 0.8579 | 0.9943 | 0.2283 | `Web Attack – XSS` |
+| `Random_Forest` | Unscaled (Raw) | 23.89 | 0.65 | 1.85 | 0.8862 | 0.9950 | 0.2283 | `Web Attack – XSS` |
+| `Logistic_Regression` | RobustScaler | 177.04 | 0.02 | 0.07 | 0.0447 | -0.1705 | 0.0000 | `Bot` |
 
 ---
 
@@ -32,8 +32,8 @@
 
 | Sub-stage | Decision Tree (35 fits) | Random Forest (35 fits) | Logistic Regression (35 fits) | Total Projected Runtime |
 |---|:---:|:---:|:---:|:---:|
-| **D.2 (Natural Baseline)** | ~21.4 min | ~0.95 hrs | ~5.47 hrs | **~6.78 hrs** |
-| **D.3 (Balanced Weights)** | ~21.4 min | ~0.95 hrs | ~5.47 hrs | **~6.78 hrs** |
+| **D.2 (Natural Baseline)** | ~8.6 min | ~0.51 hrs | ~3.79 hrs | **~4.44 hrs** |
+| **D.3 (Balanced Weights)** | ~8.6 min | ~0.51 hrs | ~3.79 hrs | **~4.44 hrs** |
 
 > [!NOTE]
 > Projections account for average feature dimension scaling (~30.7 features average across the 7 configurations vs 10 features in calibration). Multi-threading (`n_jobs=-1`) is utilized for Random Forest.

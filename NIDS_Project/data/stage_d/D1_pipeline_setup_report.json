@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "execution_timestamp": "2026-09-13 16:40:18",
+    "execution_timestamp": "2026-09-13 11:20:07",
     "stage": "D.1",
     "status": "COMPLETED & SEALED",
-    "elapsed_seconds": 337.53,
+    "elapsed_seconds": 220.02,
     "environment": {
-      "os_name": "nt",
-      "platform": "Windows-11-10.0.26220-SP0",
-      "cpu_count": 12,
-      "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
-      "python_executable": "D:\\ENGR\\NIDS\\NIDS_Project\\.venv\\Scripts\\python.exe",
+      "os_name": "posix",
+      "platform": "Linux-6.12.107+deb13-cloud-amd64-x86_64-with-glibc2.41",
+      "cpu_count": 8,
+      "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "python_executable": "/home/rajedipaksonawane245/NIDS/.venv/bin/python",
       "packages": {
-        "numpy": "2.5.2",
+        "numpy": "2.5.3",
         "pandas": "3.0.5",
         "scikit_learn": "1.9.0"
       }
@@ -32,10 +32,10 @@
     "Decision_Tree": {
       "model_name": "Decision_Tree",
       "scaled_features": false,
-      "prep_time_s": 0.278,
-      "fit_time_s": 16.643,
-      "inference_time_s": 0.057,
-      "latency_per_sample_us": 0.16,
+      "prep_time_s": 0.211,
+      "fit_time_s": 6.734,
+      "inference_time_s": 0.032,
+      "latency_per_sample_us": 0.09,
       "macro_f1": 0.85788,
       "mcc": 0.99429,
       "accuracy": 0.99828,
@@ -45,10 +45,10 @@
     "Random_Forest": {
       "model_name": "Random_Forest",
       "scaled_features": false,
-      "prep_time_s": 0.403,
-      "fit_time_s": 44.439,
-      "inference_time_s": 1.26,
-      "latency_per_sample_us": 3.57,
+      "prep_time_s": 0.23,
+      "fit_time_s": 23.885,
+      "inference_time_s": 0.652,
+      "latency_per_sample_us": 1.85,
       "macro_f1": 0.88618,
       "mcc": 0.99505,
       "accuracy": 0.99851,
@@ -58,22 +58,22 @@
     "Logistic_Regression": {
       "model_name": "Logistic_Regression",
       "scaled_features": true,
-      "prep_time_s": 0.703,
-      "fit_time_s": 255.775,
-      "inference_time_s": 0.036,
-      "latency_per_sample_us": 0.1,
+      "prep_time_s": 0.534,
+      "fit_time_s": 177.043,
+      "inference_time_s": 0.024,
+      "latency_per_sample_us": 0.07,
       "macro_f1": 0.04471,
-      "mcc": -0.17065,
-      "accuracy": 0.50242,
+      "mcc": -0.17049,
+      "accuracy": 0.50238,
       "worst_class_recall": 0.0,
       "worst_class_name": "Bot"
     }
   },
   "runtime_projections": {
-    "dt_fits_projected_hours": 0.36,
-    "rf_fits_projected_hours": 0.95,
-    "lr_fits_projected_hours": 5.47,
-    "total_d2_projected_hours": 6.78,
-    "total_d3_projected_hours": 6.78
+    "dt_fits_projected_hours": 0.14,
+    "rf_fits_projected_hours": 0.51,
+    "lr_fits_projected_hours": 3.79,
+    "total_d2_projected_hours": 4.44,
+    "total_d3_projected_hours": 4.44
   }
 }

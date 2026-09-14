@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "stage": "E.2",
+    "execution_timestamp": "2026-09-14 16:19:09",
+    "status": "COMPLETED & SEALED",
+    "elapsed_seconds": 0.562,
+    "environment": {
+      "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26220-SP0",
+      "numpy_version": "2.5.2",
+      "pandas_version": "3.0.5",
+      "timestamp": "2026-09-14 16:19:09"
+    }
+  },
+  "cost_formula": {
+    "description": "Two-term formula: Term1 (cross-tier W) + Term2 (same-tier wrong-class x1)",
+    "term1_cross_tier": 1224.0,
+    "term2_same_tier_wrong_class": 120.0
+  },
+  "total_misclassification_cost": 1344.0,
+  "normalised_cost_per_flow": 0.003555,
+  "n_test": 378112,
+  "per_tier_cost": {
+    "Reference": {
+      "cost": 1005.0,
+      "pct_of_total": 74.777
+    },
+    "Low": {
+      "cost": 13.0,
+      "pct_of_total": 0.967
+    },
+    "Moderate": {
+      "cost": 146.0,
+      "pct_of_total": 10.863
+    },
+    "High": {
+      "cost": 156.0,
+      "pct_of_total": 11.607
+    },
+    "Critical": {
+      "cost": 24.0,
+      "pct_of_total": 1.786
+    }
+  },
+  "baseline_cost_matrix_W": [
+    [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    [
+      3.0,
+      0.0,
+      2.0,
+      2.0,
+      3.0
+    ],
+    [
+      6.0,
+      3.0,
+      0.0,
+      2.0,
+      3.0
+    ],
+    [
+      12.0,
+      8.0,
+      4.0,
+      0.0,
+      3.0
+    ],
+    [
+      24.0,
+      16.0,
+      12.0,
+      6.0,
+      0.0
+    ]
+  ],
+  "top_error_cells": [
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "Bot",
+      "true_tier": "Reference",
+      "predicted_tier": "High",
+      "count": 137,
+      "w_value": 3.0,
+      "same_tier": false,
+      "cell_cost": 411.0,
+      "pct_of_total": 30.58
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "DoS Hulk",
+      "true_tier": "Reference",
+      "predicted_tier": "High",
+      "count": 114,
+      "w_value": 3.0,
+      "same_tier": false,
+      "cell_cost": 342.0,
+      "pct_of_total": 25.446
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "PortScan",
+      "true_tier": "Reference",
+      "predicted_tier": "Low",
+      "count": 142,
+      "w_value": 1.0,
+      "same_tier": false,
+      "cell_cost": 142.0,
+      "pct_of_total": 10.565
+    },
+    {
+      "true_class": "Bot",
+      "predicted_class": "BENIGN",
+      "true_tier": "High",
+      "predicted_tier": "Reference",
+      "count": 6,
+      "w_value": 12.0,
+      "same_tier": false,
+      "cell_cost": 72.0,
+      "pct_of_total": 5.357
+    },
+    {
+      "true_class": "Web Attack \u2013 XSS",
+      "predicted_class": "Web Attack \u2013 Brute Force",
+      "true_tier": "Moderate",
+      "predicted_tier": "Moderate",
+      "count": 54,
+      "w_value": 0.0,
+      "same_tier": true,
+      "cell_cost": 54.0,
+      "pct_of_total": 4.018
+    },
+    {
+      "true_class": "Web Attack \u2013 Brute Force",
+      "predicted_class": "Web Attack \u2013 XSS",
+      "true_tier": "Moderate",
+      "predicted_tier": "Moderate",
+      "count": 50,
+      "w_value": 0.0,
+      "same_tier": true,
+      "cell_cost": 50.0,
+      "pct_of_total": 3.72
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "DDoS",
+      "true_tier": "Reference",
+      "predicted_tier": "High",
+      "count": 9,
+      "w_value": 3.0,
+      "same_tier": false,
+      "cell_cost": 27.0,
+      "pct_of_total": 2.009
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "DoS Slowhttptest",
+      "true_tier": "Reference",
+      "predicted_tier": "High",
+      "count": 8,
+      "w_value": 3.0,
+      "same_tier": false,
+      "cell_cost": 24.0,
+      "pct_of_total": 1.786
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "DoS slowloris",
+      "true_tier": "Reference",
+      "predicted_tier": "High",
+      "count": 8,
+      "w_value": 3.0,
+      "same_tier": false,
+      "cell_cost": 24.0,
+      "pct_of_total": 1.786
+    },
+    {
+      "true_class": "DoS Hulk",
+      "predicted_class": "PortScan",
+      "true_tier": "High",
+      "predicted_tier": "Low",
+      "count": 3,
+      "w_value": 8.0,
+      "same_tier": false,
+      "cell_cost": 24.0,
+      "pct_of_total": 1.786
+    },
+    {
+      "true_class": "Infiltration",
+      "predicted_class": "BENIGN",
+      "true_tier": "Critical",
+      "predicted_tier": "Reference",
+      "count": 1,
+      "w_value": 24.0,
+      "same_tier": false,
+      "cell_cost": 24.0,
+      "pct_of_total": 1.786
+    },
+    {
+      "true_class": "Web Attack \u2013 XSS",
+      "predicted_class": "BENIGN",
+      "true_tier": "Moderate",
+      "predicted_tier": "Reference",
+      "count": 4,
+      "w_value": 6.0,
+      "same_tier": false,
+      "cell_cost": 24.0,
+      "pct_of_total": 1.786
+    },
+    {
+      "true_class": "Web Attack \u2013 Brute Force",
+      "predicted_class": "BENIGN",
+      "true_tier": "Moderate",
+      "predicted_tier": "Reference",
+      "count": 3,
+      "w_value": 6.0,
+      "same_tier": false,
+      "cell_cost": 18.0,
+      "pct_of_total": 1.339
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "Web Attack \u2013 XSS",
+      "true_tier": "Reference",
+      "predicted_tier": "Moderate",
+      "count": 7,
+      "w_value": 2.0,
+      "same_tier": false,
+      "cell_cost": 14.0,
+      "pct_of_total": 1.042
+    },
+    {
+      "true_class": "DoS Hulk",
+      "predicted_class": "BENIGN",
+      "true_tier": "High",
+      "predicted_tier": "Reference",
+      "count": 1,
+      "w_value": 12.0,
+      "same_tier": false,
+      "cell_cost": 12.0,
+      "pct_of_total": 0.893
+    },
+    {
+      "true_class": "DoS Slowhttptest",
+      "predicted_class": "BENIGN",
+      "true_tier": "High",
+      "predicted_tier": "Reference",
+      "count": 1,
+      "w_value": 12.0,
+      "same_tier": false,
+      "cell_cost": 12.0,
+      "pct_of_total": 0.893
+    },
+    {
+      "true_class": "DoS slowloris",
+      "predicted_class": "BENIGN",
+      "true_tier": "High",
+      "predicted_tier": "Reference",
+      "count": 1,
+      "w_value": 12.0,
+      "same_tier": false,
+      "cell_cost": 12.0,
+      "pct_of_total": 0.893
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "DoS GoldenEye",
+      "true_tier": "Reference",
+      "predicted_tier": "High",
+      "count": 3,
+      "w_value": 3.0,
+      "same_tier": false,
+      "cell_cost": 9.0,
+      "pct_of_total": 0.67
+    },
+    {
+      "true_class": "PortScan",
+      "predicted_class": "DoS Hulk",
+      "true_tier": "Low",
+      "predicted_tier": "High",
+      "count": 3,
+      "w_value": 2.0,
+      "same_tier": false,
+      "cell_cost": 6.0,
+      "pct_of_total": 0.446
+    },
+    {
+      "true_class": "BENIGN",
+      "predicted_class": "Heartbleed",
+      "true_tier": "Reference",
+      "predicted_tier": "Critical",
+      "count": 1,
+      "w_value": 4.0,
+      "same_tier": false,
+      "cell_cost": 4.0,
+      "pct_of_total": 0.298
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "stage": "E.1",
+    "execution_timestamp": "2026-09-14 16:14:50",
+    "status": "COMPLETED & SEALED",
+    "elapsed_seconds": 0.05,
+    "environment": {
+      "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26220-SP0",
+      "numpy_version": "2.5.2",
+      "pandas_version": "3.0.5",
+      "timestamp": "2026-09-14 16:14:50"
+    }
+  },
+  "taxonomy": {
+    "BENIGN": {
+      "tier_name": "Reference",
+      "tier_index": 0
+    },
+    "Bot": {
+      "tier_name": "High",
+      "tier_index": 3
+    },
+    "DDoS": {
+      "tier_name": "High",
+      "tier_index": 3
+    },
+    "DoS GoldenEye": {
+      "tier_name": "High",
+      "tier_index": 3
+    },
+    "DoS Hulk": {
+      "tier_name": "High",
+      "tier_index": 3
+    },
+    "DoS Slowhttptest": {
+      "tier_name": "High",
+      "tier_index": 3
+    },
+    "DoS slowloris": {
+      "tier_name": "High",
+      "tier_index": 3
+    },
+    "FTP-Patator": {
+      "tier_name": "Moderate",
+      "tier_index": 2
+    },
+    "Heartbleed": {
+      "tier_name": "Critical",
+      "tier_index": 4
+    },
+    "Infiltration": {
+      "tier_name": "Critical",
+      "tier_index": 4
+    },
+    "PortScan": {
+      "tier_name": "Low",
+      "tier_index": 1
+    },
+    "SSH-Patator": {
+      "tier_name": "Moderate",
+      "tier_index": 2
+    },
+    "Web Attack \u2013 Brute Force": {
+      "tier_name": "Moderate",
+      "tier_index": 2
+    },
+    "Web Attack \u2013 Sql Injection": {
+      "tier_name": "Moderate",
+      "tier_index": 2
+    },
+    "Web Attack \u2013 XSS": {
+      "tier_name": "Moderate",
+      "tier_index": 2
+    }
+  },
+  "tier_level_metrics": {
+    "Reference": {
+      "tier_index": 0,
+      "true_positive_count": 313820,
+      "total_true_flows": 314253,
+      "total_predicted_flows": 313838,
+      "recall": 0.998622,
+      "precision": 0.999943,
+      "fnr_to_benign": 0.0,
+      "predicted_as_benign_count": 0
+    },
+    "Low": {
+      "tier_index": 1,
+      "true_positive_count": 13598,
+      "total_true_flows": 13604,
+      "total_predicted_flows": 13743,
+      "recall": 0.999559,
+      "precision": 0.989449,
+      "fnr_to_benign": 7.4e-05,
+      "predicted_as_benign_count": 1
+    },
+    "Moderate": {
+      "tier_index": 2,
+      "true_positive_count": 1686,
+      "total_true_flows": 1693,
+      "total_predicted_flows": 1701,
+      "recall": 0.995865,
+      "precision": 0.991182,
+      "fnr_to_benign": 0.004135,
+      "predicted_as_benign_count": 7
+    },
+    "High": {
+      "tier_index": 3,
+      "true_positive_count": 48542,
+      "total_true_flows": 48556,
+      "total_predicted_flows": 48824,
+      "recall": 0.999712,
+      "precision": 0.994224,
+      "fnr_to_benign": 0.000185,
+      "predicted_as_benign_count": 9
+    },
+    "Critical": {
+      "tier_index": 4,
+      "true_positive_count": 5,
+      "total_true_flows": 6,
+      "total_predicted_flows": 6,
+      "recall": 0.833333,
+      "precision": 0.833333,
+      "fnr_to_benign": 0.166667,
+      "predicted_as_benign_count": 1
+    }
+  },
+  "per_class_metrics": {
+    "BENIGN": {
+      "tier": "Reference",
+      "tier_index": 0,
+      "support": 314253,
+      "true_positive": 313820,
+      "recall": 0.998622
+    },
+    "Bot": {
+      "tier": "High",
+      "tier_index": 3,
+      "support": 292,
+      "true_positive": 286,
+      "recall": 0.979452
+    },
+    "DDoS": {
+      "tier": "High",
+      "tier_index": 3,
+      "support": 19202,
+      "true_positive": 19198,
+      "recall": 0.999792
+    },
+    "DoS GoldenEye": {
+      "tier": "High",
+      "tier_index": 3,
+      "support": 1543,
+      "true_positive": 1540,
+      "recall": 0.998056
+    },
+    "DoS Hulk": {
+      "tier": "High",
+      "tier_index": 3,
+      "support": 25927,
+      "true_positive": 25923,
+      "recall": 0.999846
+    },
+    "DoS Slowhttptest": {
+      "tier": "High",
+      "tier_index": 3,
+      "support": 784,
+      "true_positive": 777,
+      "recall": 0.991071
+    },
+    "DoS slowloris": {
+      "tier": "High",
+      "tier_index": 3,
+      "support": 808,
+      "true_positive": 802,
+      "recall": 0.992574
+    },
+    "FTP-Patator": {
+      "tier": "Moderate",
+      "tier_index": 2,
+      "support": 889,
+      "true_positive": 889,
+      "recall": 1.0
+    },
+    "Heartbleed": {
+      "tier": "Critical",
+      "tier_index": 4,
+      "support": 1,
+      "true_positive": 1,
+      "recall": 1.0
+    },
+    "Infiltration": {
+      "tier": "Critical",
+      "tier_index": 4,
+      "support": 5,
+      "true_positive": 4,
+      "recall": 0.8
+    },
+    "PortScan": {
+      "tier": "Low",
+      "tier_index": 1,
+      "support": 13604,
+      "true_positive": 13598,
+      "recall": 0.999559
+    },
+    "SSH-Patator": {
+      "tier": "Moderate",
+      "tier_index": 2,
+      "support": 483,
+      "true_positive": 483,
+      "recall": 1.0
+    },
+    "Web Attack \u2013 Brute Force": {
+      "tier": "Moderate",
+      "tier_index": 2,
+      "support": 220,
+      "true_positive": 167,
+      "recall": 0.759091
+    },
+    "Web Attack \u2013 Sql Injection": {
+      "tier": "Moderate",
+      "tier_index": 2,
+      "support": 3,
+      "true_positive": 3,
+      "recall": 1.0
+    },
+    "Web Attack \u2013 XSS": {
+      "tier": "Moderate",
+      "tier_index": 2,
+      "support": 98,
+      "true_positive": 40,
+      "recall": 0.408163
+    }
+  },
+  "tier_confusion_matrix": {
+    "row_labels": [
+      "Reference(0)",
+      "Low(1)",
+      "Moderate(2)",
+      "High(3)",
+      "Critical(4)"
+    ],
+    "column_labels": [
+      "Reference(0)",
+      "Low(1)",
+      "Moderate(2)",
+      "High(3)",
+      "Critical(4)"
+    ],
+    "data": [
+      [
+        313820,
+        142,
+        11,
+        279,
+        1
+      ],
+      [
+        1,
+        13598,
+        2,
+        3,
+        0
+      ],
+      [
+        7,
+        0,
+        1686,
+        0,
+        0
+      ],
+      [
+        9,
+        3,
+        2,
+        48542,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        5
+      ]
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "stage": "E.4",
+    "execution_timestamp": "2026-09-14 16:19:39",
+    "status": "COMPLETED & SEALED",
+    "elapsed_seconds": 0.06,
+    "environment": {
+      "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26220-SP0",
+      "numpy_version": "2.5.2",
+      "pandas_version": "3.0.5",
+      "timestamp": "2026-09-14 16:19:39"
+    }
+  },
+  "scenario_results": {
+    "Baseline": {
+      "description": "Frozen baseline ordinal matrix (primary result).",
+      "is_stress_test": false,
+      "tau_override": false,
+      "total_cost": 1344.0,
+      "normalised_cost": 0.003555,
+      "per_tier_cost": {
+        "Reference": 1005.0,
+        "Low": 13.0,
+        "Moderate": 146.0,
+        "High": 156.0,
+        "Critical": 24.0
+      },
+      "tier_recalls": {
+        "Reference": 0.998622,
+        "Low": 0.999559,
+        "Moderate": 0.995865,
+        "High": 0.999712,
+        "Critical": 0.833333
+      },
+      "tier_fnr_to_benign": {
+        "Reference": 0.0,
+        "Low": 7.4e-05,
+        "Moderate": 0.004135,
+        "High": 0.000185,
+        "Critical": 0.166667
+      }
+    },
+    "Reduced_FN_Penalty": {
+      "description": "Secondary controls mitigate missed intrusions; reduced FN penalties.",
+      "is_stress_test": false,
+      "tau_override": false,
+      "total_cost": 1235.0,
+      "normalised_cost": 0.003266,
+      "per_tier_cost": {
+        "Reference": 1005.0,
+        "Low": 7.0,
+        "Moderate": 125.0,
+        "High": 86.0,
+        "Critical": 12.0
+      },
+      "tier_recalls": {
+        "Reference": 0.998622,
+        "Low": 0.999559,
+        "Moderate": 0.995865,
+        "High": 0.999712,
+        "Critical": 0.833333
+      },
+      "tier_fnr_to_benign": {
+        "Reference": 0.0,
+        "Low": 7.4e-05,
+        "Moderate": 0.004135,
+        "High": 0.000185,
+        "Critical": 0.166667
+      }
+    },
+    "Elevated_FN_Penalty": {
+      "description": "High-assurance/regulated environment; substantially elevated FN penalties.",
+      "is_stress_test": false,
+      "tau_override": false,
+      "total_cost": 1556.0,
+      "normalised_cost": 0.004115,
+      "per_tier_cost": {
+        "Reference": 1005.0,
+        "Low": 19.0,
+        "Moderate": 188.0,
+        "High": 296.0,
+        "Critical": 48.0
+      },
+      "tier_recalls": {
+        "Reference": 0.998622,
+        "Low": 0.999559,
+        "Moderate": 0.995865,
+        "High": 0.999712,
+        "Critical": 0.833333
+      },
+      "tier_fnr_to_benign": {
+        "Reference": 0.0,
+        "Low": 7.4e-05,
+        "Moderate": 0.004135,
+        "High": 0.000185,
+        "Critical": 0.166667
+      }
+    },
+    "High_FP_Alert_Fatigue": {
+      "description": "Resource-constrained SOC; FP penalty \u00d74 to model analyst alert fatigue.",
+      "is_stress_test": false,
+      "tau_override": false,
+      "total_cost": 4359.0,
+      "normalised_cost": 0.011528,
+      "per_tier_cost": {
+        "Reference": 4020.0,
+        "Low": 13.0,
+        "Moderate": 146.0,
+        "High": 156.0,
+        "Critical": 24.0
+      },
+      "tier_recalls": {
+        "Reference": 0.998622,
+        "Low": 0.999559,
+        "Moderate": 0.995865,
+        "High": 0.999712,
+        "Critical": 0.833333
+      },
+      "tier_fnr_to_benign": {
+        "Reference": 0.0,
+        "Low": 7.4e-05,
+        "Moderate": 0.004135,
+        "High": 0.000185,
+        "Critical": 0.166667
+      }
+    },
+    "Alt_Taxonomy_SQLi_Crit": {
+      "description": "[STRESS-TEST ONLY] Web Attack \u2013 Sql Injection promoted from Moderate to Critical tier. Primary taxonomy unchanged.",
+      "is_stress_test": true,
+      "tau_override": true,
+      "total_cost": 1344.0,
+      "normalised_cost": 0.003555,
+      "per_tier_cost": {
+        "Reference": 1005.0,
+        "Low": 13.0,
+        "Moderate": 146.0,
+        "High": 156.0,
+        "Critical": 24.0
+      },
+      "tier_recalls": {
+        "Reference": 0.998622,
+        "Low": 0.999559,
+        "Moderate": 0.995858,
+        "High": 0.999712,
+        "Critical": 0.888889
+      },
+      "tier_fnr_to_benign": {
+        "Reference": 0.0,
+        "Low": 7.4e-05,
+        "Moderate": 0.004142,
+        "High": 0.000185,
+        "Critical": 0.111111
+      }
+    }
+  },
+  "stability_analysis": {
+    "total_cost_ranking": [
+      [
+        "Reduced_FN_Penalty",
+        1235.0
+      ],
+      [
+        "Baseline",
+        1344.0
+      ],
+      [
+        "Elevated_FN_Penalty",
+        1556.0
+      ],
+      [
+        "High_FP_Alert_Fatigue",
+        4359.0
+      ]
+    ],
+    "cost_ratio_max_min": 3.53,
+    "stability_verdict": "MODERATE SENSITIVITY",
+    "critical_fnr_stable": true,
+    "scenario4_cost_delta": 0.0,
+    "scenario4_crit_recall_base": 0.833333,
+    "scenario4_crit_recall_alt": 0.888889
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "stage": "Stage D \u2014 Model Development and Comparative Evaluation",
+    "execution_timestamp": "2026-09-14 06:10:15",
+    "status": "COMPLETED & SEALED",
+    "governing_authority": "Documents/08_ModelDev_SeverityEvaluation.md (Chapter 6)"
+  },
+  "sub_stages_summary": {
+    "D1_pipeline_setup": "COMPLETED & SEALED (Scaling isolation verified; calibration benchmark logged)",
+    "D2_tier1_benchmark": "COMPLETED & SEALED (105 fold evaluations under natural class distribution)",
+    "D3_imbalance_benchmark": "COMPLETED & SEALED (105 fold evaluations under balanced weighting; Wilcoxon tests completed)",
+    "D4_tuning_selection": "COMPLETED & SEALED (Top 3 candidates tuned; single winning model selected via 5-tier hierarchy)",
+    "D5_test_evaluation": "COMPLETED & SEALED (1.76M train fit; single 378k quarantined test evaluation executed)"
+  },
+  "winning_frozen_pipeline": {
+    "model_name": "Random_Forest",
+    "feature_config_id": "GA_subset_k23",
+    "budget_k": 23,
+    "feature_names": [
+      "Destination Port",
+      "Flow Duration",
+      "Total Backward Packets",
+      "Bwd Packet Length Mean",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Min",
+      "Fwd URG Flags",
+      "Bwd Header Length",
+      "Max Packet Length",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "SYN Flag Count",
+      "PSH Flag Count",
+      "URG Flag Count",
+      "ECE Flag Count",
+      "Avg Bwd Segment Size",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "Active Mean"
+    ],
+    "class_weight": "balanced",
+    "hyperparameters": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_split": 5
+    },
+    "scaling_required": false,
+    "scaling_method": "None"
+  },
+  "test_performance": {
+    "macro_f1": 0.8984276477601439,
+    "mcc": 0.9949106822948227,
+    "worst_class_recall": 0.40816326530612246,
+    "worst_class_name": "Web Attack \u2013 XSS",
+    "accuracy": 0.9984634182464455,
+    "macro_precision": 0.8847588636847453,
+    "macro_recall": 0.9284150761576233,
+    "roc_auc_ovr": 0.9997813532222904,
+    "inference_latency_us": 2.13
+  },
+  "stage_e_handoff": {
+    "test_confusion_matrix_path": "/home/rajedipaksonawane245/NIDS/NIDS_Project/data/stage_d/test_confusion_matrix.parquet",
+    "matrix_dimensions": "15x15",
+    "classes": [
+      "BENIGN",
+      "Bot",
+      "DDoS",
+      "DoS GoldenEye",
+      "DoS Hulk",
+      "DoS Slowhttptest",
+      "DoS slowloris",
+      "FTP-Patator",
+      "Heartbleed",
+      "Infiltration",
+      "PortScan",
+      "SSH-Patator",
+      "Web Attack \u2013 Brute Force",
+      "Web Attack \u2013 Sql Injection",
+      "Web Attack \u2013 XSS"
+    ],
+    "policy": "Exact test confusion matrix handed off for 5x5 cost matrix and severity evaluation in Stage E."
+  },
+  "human_sign_off": {
+    "status": "APPROVED & SEALED",
+    "sign_off_timestamp": "2026-09-14 06:10:15",
+    "ready_for_stage_e": true
+  }
+}

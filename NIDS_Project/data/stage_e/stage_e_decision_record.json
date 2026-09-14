@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "stage": "Stage E \u2014 Severity-Aware Assessment & Cost-Matrix Evaluation",
+    "execution_timestamp": "2026-09-14 16:19:53",
+    "status": "COMPLETED & SEALED",
+    "total_elapsed_seconds": 0.017,
+    "governing_authority": "Documents/08_ModelDev_SeverityEvaluation.md (Chapter 6 \u00a76.8-6.9)",
+    "environment": {
+      "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26220-SP0",
+      "numpy_version": "2.5.2",
+      "pandas_version": "3.0.5",
+      "timestamp": "2026-09-14 16:19:53"
+    }
+  },
+  "sub_stages_summary": {
+    "E1_tier_recall": "COMPLETED & SEALED (0.05s)",
+    "E2_cost_matrix": "COMPLETED & SEALED (0.56s)",
+    "E3_dual_stream": "COMPLETED & SEALED (0.01s)",
+    "E4_sensitivity": "COMPLETED & SEALED (0.06s)",
+    "E5_decision_record": "COMPLETED & SEALED"
+  },
+  "winning_frozen_pipeline": {
+    "model_name": "Random_Forest",
+    "feature_config": "GA_subset_k23",
+    "source": "Inherited from Stage D Decision Record (unchanged)"
+  },
+  "taxonomy": {
+    "primary_taxonomy": {
+      "Reference": [
+        "BENIGN"
+      ],
+      "Low": [
+        "PortScan"
+      ],
+      "Moderate": [
+        "FTP-Patator",
+        "SSH-Patator",
+        "Web Attack \u2013 Brute Force",
+        "Web Attack \u2013 Sql Injection",
+        "Web Attack \u2013 XSS"
+      ],
+      "High": [
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris"
+      ],
+      "Critical": [
+        "Heartbleed",
+        "Infiltration"
+      ]
+    },
+    "note": "Primary taxonomy is the sole basis for E.1/E.2/E.3 results. Scenario 4 (stress-test) is advisory only."
+  },
+  "primary_results": {
+    "tier_level_recall": {
+      "Critical": 0.833333,
+      "High": 0.999712,
+      "Moderate": 0.995865,
+      "Low": 0.999559,
+      "Reference": 0.998622
+    },
+    "tier_fnr_to_benign": {
+      "Critical": 0.166667,
+      "High": 0.000185,
+      "Moderate": 0.004135,
+      "Low": 7.4e-05
+    },
+    "cost_quantification": {
+      "total_misclassification_cost": 1344.0,
+      "normalised_cost_per_flow": 0.003555,
+      "term1_cross_tier": 1224.0,
+      "term2_same_tier_wrong_class": 120.0,
+      "n_test": 378112
+    }
+  },
+  "conventional_stream_summary": {
+    "accuracy": 0.998463,
+    "mcc": 0.994911,
+    "macro_f1": 0.898428,
+    "worst_class": "Web Attack \u2013 XSS",
+    "worst_class_recall": 0.408163
+  },
+  "consistency_verdict": "CONSISTENT",
+  "sensitivity_summary": {
+    "stability_verdict": "MODERATE SENSITIVITY",
+    "cost_ratio_max_min": 3.53,
+    "critical_fnr_stable": true,
+    "scenario4_stress_test": {
+      "label": "SQL Injection promoted from Moderate to Critical",
+      "primary_critical_recall": 0.833333,
+      "stress_critical_recall": 0.888889,
+      "total_cost_delta": 0.0
+    }
+  },
+  "artifact_checksums": {
+    "E.1 JSON": "dbdf4ae84807a182ad57791dddc895cf8cf33204b1b012f4e7234f92aad75e60",
+    "E.2 JSON": "c43ce0de16c0c3e7ee0e0a213d1f7fadc1347bad9d56b8dc03854f73b533e0a9",
+    "E.3 JSON": "8972bbdf8dc25dd7647fa9f4b19b10c8010a661b12ba5ebeb00c64bc21327c21",
+    "E.4 JSON": "8ac0984e17ea22160c6aabbe61c2205ecee9f51fcefd4fa14f84c22c691df51c",
+    "E.1 MD": "7d623ade3310e5d67598bc1d4fb489bff18d1fc0ec7019015071c5a4d9e70228",
+    "E.2 MD": "d387e6824719f11e4ab57ed8310684b5ee16a3bd34b84373b93882295c825b90",
+    "E.3 MD": "974372d1885f9d6c26567a96c024d2a1fa1fe2bc315f7f548fbc19a334296ecf",
+    "E.4 MD": "d13b86d632889380f9261f616c076a8d7a6b3a75525cf10cc4dfd83f42d5424f",
+    "test_confusion_matrix": "7ba80ccad91884e21e30fe2a82b36bdc4dc9bd530919b95f35f1fef9557be49e",
+    "stage_d_decision_record": "4a070e262a3e79591e2adbc4c826291c583354785cb1182fc7eceb0542f8a1b0"
+  },
+  "research_objective_fulfilment": {
+    "RO1_Dataset_Integrity": "SEALED (Stage A)",
+    "RO2_Principled_Feature_Selection": "SEALED (Stage B)",
+    "RO3_Leakage_Aware_Evaluation": "SEALED (Stage C & D)",
+    "RO4_Severity_Aware_Assessment": "SEALED (Stage E \u2014 this record)",
+    "RO5_Integrated_Validation": "PENDING (Results Chapter \u2014 synthesis of all stages)"
+  },
+  "human_sign_off": {
+    "status": "PENDING HUMAN REVIEW",
+    "ready_for_results_chapter": true
+  }
+}

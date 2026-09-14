@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "execution_timestamp": "2026-09-14 06:09:07",
+    "stage": "D.4",
+    "status": "COMPLETED & SEALED",
+    "total_elapsed_seconds": 1875.91,
+    "environment": {
+      "os_name": "posix",
+      "platform": "Linux-6.12.107+deb13-cloud-amd64-x86_64-with-glibc2.41",
+      "cpu_count": 8,
+      "python_version": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+      "python_executable": "/home/rajedipaksonawane245/NIDS/.venv/bin/python",
+      "packages": {
+        "numpy": "2.5.3",
+        "pandas": "3.0.5",
+        "scikit_learn": "1.9.0"
+      }
+    }
+  },
+  "top3_candidates": [
+    {
+      "model_name": "Decision_Tree",
+      "feature_config_id": "Full_69",
+      "budget_k": 69,
+      "class_weight": "balanced",
+      "macro_f1_mean": 0.88563,
+      "macro_f1_std": 0.03168,
+      "mcc_mean": 0.99415,
+      "worst_class_recall_mean": 0.2967,
+      "accuracy_mean": 0.99824
+    },
+    {
+      "model_name": "Decision_Tree",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "macro_f1_mean": 0.88478,
+      "macro_f1_std": 0.03514,
+      "mcc_mean": 0.99385,
+      "worst_class_recall_mean": 0.31575,
+      "accuracy_mean": 0.99815
+    },
+    {
+      "model_name": "Random_Forest",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "macro_f1_mean": 0.8837,
+      "macro_f1_std": 0.02538,
+      "mcc_mean": 0.99489,
+      "worst_class_recall_mean": 0.3017,
+      "accuracy_mean": 0.99846
+    }
+  ],
+  "tuned_variants_ranked": [
+    {
+      "candidate_id": "cand_3",
+      "model_name": "Random_Forest",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_split": 5
+      },
+      "macro_f1_mean": 0.88997,
+      "macro_f1_std": 0.01924,
+      "macro_f1_min": 0.86424,
+      "macro_f1_max": 0.91562,
+      "mcc_mean": 0.99461,
+      "worst_class_recall_mean": 0.38588,
+      "accuracy_mean": 0.99837,
+      "avg_fit_time_s": 19.47,
+      "avg_latency_us": 2.0
+    },
+    {
+      "candidate_id": "cand_1",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "Full_69",
+      "budget_k": 69,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": 25,
+        "min_samples_split": 2
+      },
+      "macro_f1_mean": 0.88781,
+      "macro_f1_std": 0.03637,
+      "macro_f1_min": 0.82646,
+      "macro_f1_max": 0.91386,
+      "mcc_mean": 0.99441,
+      "worst_class_recall_mean": 0.32134,
+      "accuracy_mean": 0.99832,
+      "avg_fit_time_s": 49.02,
+      "avg_latency_us": 0.12
+    },
+    {
+      "candidate_id": "cand_1",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "Full_69",
+      "budget_k": 69,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": null,
+        "min_samples_split": 2
+      },
+      "macro_f1_mean": 0.88563,
+      "macro_f1_std": 0.03168,
+      "macro_f1_min": 0.83128,
+      "macro_f1_max": 0.91392,
+      "mcc_mean": 0.99415,
+      "worst_class_recall_mean": 0.2967,
+      "accuracy_mean": 0.99824,
+      "avg_fit_time_s": 49.22,
+      "avg_latency_us": 0.12
+    },
+    {
+      "candidate_id": "cand_2",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": null,
+        "min_samples_split": 5
+      },
+      "macro_f1_mean": 0.88498,
+      "macro_f1_std": 0.03458,
+      "macro_f1_min": 0.82706,
+      "macro_f1_max": 0.91751,
+      "mcc_mean": 0.99427,
+      "worst_class_recall_mean": 0.33553,
+      "accuracy_mean": 0.99828,
+      "avg_fit_time_s": 16.56,
+      "avg_latency_us": 0.09
+    },
+    {
+      "candidate_id": "cand_2",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": null,
+        "min_samples_split": 2
+      },
+      "macro_f1_mean": 0.88478,
+      "macro_f1_std": 0.03514,
+      "macro_f1_min": 0.82576,
+      "macro_f1_max": 0.91722,
+      "mcc_mean": 0.99385,
+      "worst_class_recall_mean": 0.31575,
+      "accuracy_mean": 0.99815,
+      "avg_fit_time_s": 16.6,
+      "avg_latency_us": 0.09
+    },
+    {
+      "candidate_id": "cand_3",
+      "model_name": "Random_Forest",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 30,
+        "min_samples_split": 2
+      },
+      "macro_f1_mean": 0.8846,
+      "macro_f1_std": 0.02542,
+      "macro_f1_min": 0.85511,
+      "macro_f1_max": 0.9182,
+      "mcc_mean": 0.99481,
+      "worst_class_recall_mean": 0.30825,
+      "accuracy_mean": 0.99843,
+      "avg_fit_time_s": 19.48,
+      "avg_latency_us": 2.0
+    },
+    {
+      "candidate_id": "cand_3",
+      "model_name": "Random_Forest",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_split": 2
+      },
+      "macro_f1_mean": 0.88423,
+      "macro_f1_std": 0.02503,
+      "macro_f1_min": 0.85633,
+      "macro_f1_max": 0.91823,
+      "mcc_mean": 0.99484,
+      "worst_class_recall_mean": 0.3039,
+      "accuracy_mean": 0.99844,
+      "avg_fit_time_s": 33.92,
+      "avg_latency_us": 3.86
+    },
+    {
+      "candidate_id": "cand_3",
+      "model_name": "Random_Forest",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_split": 2
+      },
+      "macro_f1_mean": 0.8837,
+      "macro_f1_std": 0.02538,
+      "macro_f1_min": 0.85503,
+      "macro_f1_max": 0.91835,
+      "mcc_mean": 0.99489,
+      "worst_class_recall_mean": 0.3017,
+      "accuracy_mean": 0.99846,
+      "avg_fit_time_s": 19.47,
+      "avg_latency_us": 2.1
+    },
+    {
+      "candidate_id": "cand_1",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "Full_69",
+      "budget_k": 69,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": null,
+        "min_samples_split": 5
+      },
+      "macro_f1_mean": 0.88346,
+      "macro_f1_std": 0.02386,
+      "macro_f1_min": 0.84807,
+      "macro_f1_max": 0.90803,
+      "mcc_mean": 0.99459,
+      "worst_class_recall_mean": 0.32566,
+      "accuracy_mean": 0.99838,
+      "avg_fit_time_s": 49.34,
+      "avg_latency_us": 0.12
+    },
+    {
+      "candidate_id": "cand_2",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": null,
+        "min_samples_split": 10
+      },
+      "macro_f1_mean": 0.88338,
+      "macro_f1_std": 0.03367,
+      "macro_f1_min": 0.82615,
+      "macro_f1_max": 0.91278,
+      "mcc_mean": 0.99424,
+      "worst_class_recall_mean": 0.33773,
+      "accuracy_mean": 0.99827,
+      "avg_fit_time_s": 16.56,
+      "avg_latency_us": 0.09
+    },
+    {
+      "candidate_id": "cand_2",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "GA_subset_k23",
+      "budget_k": 23,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": 25,
+        "min_samples_split": 2
+      },
+      "macro_f1_mean": 0.88128,
+      "macro_f1_std": 0.03748,
+      "macro_f1_min": 0.81693,
+      "macro_f1_max": 0.91332,
+      "mcc_mean": 0.9936,
+      "worst_class_recall_mean": 0.32234,
+      "accuracy_mean": 0.99807,
+      "avg_fit_time_s": 16.65,
+      "avg_latency_us": 0.09
+    },
+    {
+      "candidate_id": "cand_1",
+      "model_name": "Decision_Tree",
+      "feature_config_id": "Full_69",
+      "budget_k": 69,
+      "class_weight": "balanced",
+      "params": {
+        "max_depth": null,
+        "min_samples_split": 10
+      },
+      "macro_f1_mean": 0.8811,
+      "macro_f1_std": 0.03231,
+      "macro_f1_min": 0.8301,
+      "macro_f1_max": 0.90637,
+      "mcc_mean": 0.99465,
+      "worst_class_recall_mean": 0.33436,
+      "accuracy_mean": 0.99839,
+      "avg_fit_time_s": 49.02,
+      "avg_latency_us": 0.12
+    }
+  ],
+  "winning_frozen_model": {
+    "candidate_id": "cand_3",
+    "model_name": "Random_Forest",
+    "feature_config_id": "GA_subset_k23",
+    "budget_k": 23,
+    "class_weight": "balanced",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_split": 5
+    },
+    "macro_f1_mean": 0.88997,
+    "macro_f1_std": 0.01924,
+    "macro_f1_min": 0.86424,
+    "macro_f1_max": 0.91562,
+    "mcc_mean": 0.99461,
+    "worst_class_recall_mean": 0.38588,
+    "accuracy_mean": 0.99837,
+    "avg_fit_time_s": 19.47,
+    "avg_latency_us": 2.0
+  }
+}

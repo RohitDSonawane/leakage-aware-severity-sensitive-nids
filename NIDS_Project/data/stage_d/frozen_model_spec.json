@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "execution_timestamp": "2026-09-14 06:09:07",
+    "stage": "D.4",
+    "status": "SEALED"
+  },
+  "winning_pipeline": {
+    "model_name": "Random_Forest",
+    "feature_config_id": "GA_subset_k23",
+    "budget_k": 23,
+    "feature_names": [
+      "Destination Port",
+      "Flow Duration",
+      "Total Backward Packets",
+      "Bwd Packet Length Mean",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Min",
+      "Fwd URG Flags",
+      "Bwd Header Length",
+      "Max Packet Length",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "SYN Flag Count",
+      "PSH Flag Count",
+      "URG Flag Count",
+      "ECE Flag Count",
+      "Avg Bwd Segment Size",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "Active Mean"
+    ],
+    "class_weight": "balanced",
+    "hyperparameters": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_split": 5
+    },
+    "scaling_required": false,
+    "scaling_method": "None"
+  },
+  "validation_performance": {
+    "macro_f1_mean": 0.88997,
+    "macro_f1_std": 0.01924,
+    "mcc_mean": 0.99461,
+    "worst_class_recall_mean": 0.38588,
+    "accuracy_mean": 0.99837,
+    "avg_latency_us": 2.0
+  }
+}
