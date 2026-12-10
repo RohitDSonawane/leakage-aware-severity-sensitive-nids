@@ -1,0 +1,152 @@
+{
+  "total_rows": 2830743,
+  "variants": {
+    "label_included": {
+      "rows_used": 2830743,
+      "repeated": 308381,
+      "repeated_pct": 10.89,
+      "within_file": 256479,
+      "within_file_pct": 9.06,
+      "cross_file_only": 51902
+    },
+    "label_included_finite": {
+      "rows_used": 2827876,
+      "repeated": 307078,
+      "repeated_pct": 10.86,
+      "within_file": 255236,
+      "within_file_pct": 9.03,
+      "cross_file_only": 51842
+    },
+    "label_ignored": {
+      "rows_used": 2830743,
+      "repeated": 309079,
+      "repeated_pct": 10.92,
+      "within_file": 256527,
+      "within_file_pct": 9.06,
+      "cross_file_only": 52552
+    },
+    "label_ignored_finite": {
+      "rows_used": 2827876,
+      "repeated": 307775,
+      "repeated_pct": 10.88,
+      "within_file": 255283,
+      "within_file_pct": 9.03,
+      "cross_file_only": 52492
+    },
+    "dst_port_excluded": {
+      "rows_used": 2830743,
+      "repeated": 596780,
+      "repeated_pct": 21.08,
+      "within_file": 515942,
+      "within_file_pct": 18.23,
+      "cross_file_only": 80838
+    },
+    "dst_port_excluded_label_ignored": {
+      "rows_used": 2830743,
+      "repeated": 597052,
+      "repeated_pct": 21.09,
+      "within_file": 515993,
+      "within_file_pct": 18.23,
+      "cross_file_only": 81059
+    }
+  },
+  "conflicting_feature_vectors": 698,
+  "rows_in_conflicting_vectors": 7020,
+  "nan_cells": 1358,
+  "inf_cells": 4376,
+  "rows_with_nonfinite_values": 2867,
+  "fwd_header_length_copy_identical": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": true,
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": true,
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": true,
+    "Monday-WorkingHours.pcap_ISCX.csv": true,
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": true,
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": true,
+    "Tuesday-WorkingHours.pcap_ISCX.csv": true,
+    "Wednesday-workingHours.pcap_ISCX.csv": true
+  },
+  "repeat_rate_by_class_pct": {
+    "BENIGN": 7.77,
+    "Bot": 0.66,
+    "DDoS": 0.01,
+    "DoS GoldenEye": 0.07,
+    "DoS Hulk": 25.2,
+    "DoS Slowhttptest": 4.93,
+    "DoS slowloris": 7.09,
+    "FTP-Patator": 25.26,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "PortScan": 42.86,
+    "SSH-Patator": 45.41,
+    "Web Attack \u00ef\u00bf\u00bd Brute Force": 2.46,
+    "Web Attack \u00ef\u00bf\u00bd Sql Injection": 0.0,
+    "Web Attack \u00ef\u00bf\u00bd XSS": 0.0
+  },
+  "class_rows": {
+    "BENIGN": 2273097,
+    "DDoS": 128027,
+    "PortScan": 158930,
+    "Bot": 1966,
+    "Infiltration": 36,
+    "Web Attack \u00ef\u00bf\u00bd Brute Force": 1507,
+    "Web Attack \u00ef\u00bf\u00bd XSS": 652,
+    "Web Attack \u00ef\u00bf\u00bd Sql Injection": 21,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "DoS Hulk": 231073,
+    "DoS GoldenEye": 10293,
+    "Heartbleed": 11
+  },
+  "files": [
+    {
+      "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "bytes": 77123859,
+      "rows": 225745,
+      "sha256": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee"
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "bytes": 76906168,
+      "rows": 286467,
+      "sha256": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b"
+    },
+    {
+      "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "bytes": 58316725,
+      "rows": 191033,
+      "sha256": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000"
+    },
+    {
+      "file": "Monday-WorkingHours.pcap_ISCX.csv",
+      "bytes": 176927918,
+      "rows": 529918,
+      "sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34"
+    },
+    {
+      "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "bytes": 83102436,
+      "rows": 288602,
+      "sha256": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5"
+    },
+    {
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "bytes": 52023263,
+      "rows": 170366,
+      "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d"
+    },
+    {
+      "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "bytes": 135078995,
+      "rows": 445909,
+      "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851"
+    },
+    {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "bytes": 225166395,
+      "rows": 692703,
+      "sha256": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a"
+    }
+  ]
+}

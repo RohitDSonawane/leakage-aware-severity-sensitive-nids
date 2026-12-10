@@ -37,7 +37,7 @@
 ## 3. Environment Metadata & Dependencies
 
 - **Operating System:** `Windows-11-10.0.26220-SP0`
-- **Python Executable:** `D:\ENGR\NIDS\NIDS_Project\.venv\Scripts\python.exe`
+- **Python Executable:** `<project_root>\NIDS_Project\.venv\Scripts\python.exe`
 - **Python Version:** `3.12.10`
 
 ### Core Python Packages

@@ -89,7 +89,7 @@ Worth noting: `Destination Port` was deliberately excluded from the feature spac
 
 ### Stage C — Leakage-Aware Partitioning
 
-The specific confound on CICIDS2017 is that attack types are entangled with capture day (all Heartbleed is on Friday morning, all Infiltration is on Thursday afternoon). Row-level random splitting destroys this temporal structure and inflates reported results.
+The specific confound on CICIDS2017 is that attack types are entangled with capture day (all Heartbleed is on Wednesday afternoon, all Infiltration is on Thursday afternoon). Row-level random splitting destroys this temporal structure and inflates reported results.
 
 We enforced strict group-level isolation:
 - Zero duplicate rows across any two partitions (verified)
@@ -135,14 +135,16 @@ Four alternative weighting scenarios (compressed, super-linear, asymmetric false
 
 ```
 .
-├── Dataset/archive/               ← 8 raw CICIDS2017 CSVs (not committed, download separately)
-├── Documents/                     ← 8 governing specification chapters (Ch 1–8)
-├── Implmentation_Plan/            ← Formal implementation specs for each stage
-├── Survey_Papers_new/             ← Literature library & review papers
+├── Documents/                     ← 8 governing specification chapters, showcase, and manuscript
+├── Implementation_Plan/           ← Formal implementation specs for each stage (Stages A–E)
+├── Foundation_Papers_14/          ← Earlier cohort: 14 foundation papers, thematic reviews, and PDFs
+├── Literature_Papers_33/          ← New cohort: 33 accepted survey papers, syntheses, and PDFs
+├── Literature_Database/           ← Master 46-paper database CSV, reference table, and audit records
 ├── NIDS_Project/
-│   ├── scripts/                   ← 27 modular, locked pipeline scripts
+│   ├── scripts/                   ← 28 modular, locked pipeline scripts (Stages A–E)
 │   ├── data/
-│   │   ├── cleaned/               ← cleaned_dataset.parquet (305 MB, gitignored)
+│   │   ├── raw/                   ← 8 raw CICIDS2017 CSVs (not committed, download separately)
+│   │   ├── cleaned/               ← cleaned_dataset.parquet (320 MB, gitignored)
 │   │   ├── stage_b/               ← GA/IG reports, B-decision record
 │   │   ├── stage_c/               ← Partition audit, reproducibility manifest
 │   │   ├── stage_d/               ← Benchmark reports + frozen model (67 MB)
@@ -168,7 +170,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Place the 8 CICIDS2017 CSVs in `Dataset/archive/` (available from [UNB CIC](https://www.unb.ca/cic/datasets/ids-2017.html)), then run stages in order:
+Place the 8 CICIDS2017 CSVs in `NIDS_Project/data/raw/` (available from [UNB CIC](https://www.unb.ca/cic/datasets/ids-2017.html)), then run stages in order:
 
 ```bash
 python NIDS_Project/scripts/stage_a1_inspect.py
@@ -187,7 +189,7 @@ Each script writes its output to `data/stage_*/` and logs to `logs/`. The pipeli
 @article{sonawane2026leakage,
   title   = {Toward a Leakage-Aware and Severity-Sensitive Evaluation Framework
              for Network Intrusion Detection on CICIDS2017},
-  author  = {Rohit Sonawane, Rutuja Bahirshet, Om Gawade},
+  author  = {Sonawane, Rohit and Bahirshet, Rutuja and Gawade, Om},
   year    = {2026},
   note    = {Department of Computer Engineering, PCCOE, Pune}
 }

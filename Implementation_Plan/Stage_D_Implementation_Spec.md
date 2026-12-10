@@ -15,7 +15,7 @@
 | **Governing Authority** | `Documents/08_ModelDev_SeverityEvaluation.md` (Chapter 6, primary authority for Stage D / RO3 downstream & RO4 input); `Documents/07_Evaluation_Protocol.md` (Chapter 5, CV fold & partition constraints); `Documents/05_Methodology_Overview.md` (Research pipeline design). |
 | **Sealed Preconditions** | Stage A cleaned dataset (`NIDS_Project/data/cleaned/cleaned_dataset.parquet`, 2,520,763 rows); Stage B feature subsets (`GA_k10`, `IG_k10`, `GA_k23`, `IG_k23`, `GA_k40`, `IG_k40`, `Full_69`); Stage C sealed artifacts (`stage_d_handoff_contract.json`, `partition_manifest.parquet`, `cv_fold_manifest.parquet`, `C4_boundary_governance_spec.json`, `sha256_checksums.txt`). |
 | **Stage Scope Boundary** | Stage D trains, tunes, and comparatively evaluates the 3 candidate models across the 7 neutral feature subsets using the sealed 5-fold CV. It evaluates class-imbalance mitigation, performs statistical comparisons across folds, selects the single winning frozen pipeline, and executes the quarantined test evaluation **exactly once** to produce the final 15×15 test confusion matrix and frozen predictions. **Severity-weighted metrics, cost matrix weights, and severity scoring belong strictly to Stage E**. |
-| **Execution Environment** | **Local Python Virtual Environment** (`D:\ENGR\NIDS\NIDS_Project\.venv\Scripts\python.exe`, Python 3.12.10, `scikit-learn` 1.9.0, `pandas` 3.0.5, `numpy` 2.5.2). Multi-core CPU acceleration utilized via `joblib`/`n_jobs=-1`. |
+| **Execution Environment** | **Local Python Virtual Environment** (`<project_root>\NIDS_Project\.venv\Scripts\python.exe`, Python 3.12.10, `scikit-learn` 1.9.0, `pandas` 3.0.5, `numpy` 2.5.2). Multi-core CPU acceleration utilized via `joblib`/`n_jobs=-1`. |
 
 ---
 

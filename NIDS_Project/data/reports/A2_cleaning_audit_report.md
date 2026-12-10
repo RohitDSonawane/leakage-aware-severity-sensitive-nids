@@ -109,8 +109,8 @@ Total constant features removed: **8**
 ## 8. Metadata and File Integrity
 
 - **`__source_file__` Status:** Present, appended as the **last column** (index 70), with **0 nulls**.
-- **Cleaned Parquet:** `D:\ENGR\NIDS\NIDS_Project\data\cleaned\cleaned_dataset.parquet` (320,259,825 bytes)
-- **Cleaned CSV:** `D:\ENGR\NIDS\NIDS_Project\data\cleaned\cleaned_dataset.csv` (940,007,950 bytes)
+- **Cleaned Parquet:** `<project_root>\NIDS_Project\data\cleaned\cleaned_dataset.parquet` (320,259,825 bytes)
+- **Cleaned CSV:** `<project_root>\NIDS_Project\data\cleaned\cleaned_dataset.csv` (940,007,950 bytes)
 - **Raw Files:** Strictly read-only; untouched.
 
 ---

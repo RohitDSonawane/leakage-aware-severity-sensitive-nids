@@ -1,0 +1,22 @@
+{
+  "accuracy_A": 0.9895,
+  "accuracy_B": 0.9758,
+  "sample_cost_A": 100095,
+  "sample_cost_B": 11123,
+  "per_flow_cost_A": 0.01999899,
+  "per_flow_cost_B": 0.016251111263157893,
+  "grid_points": 729,
+  "share_B_cheaper_pct": 61.3,
+  "share_B_cheaper_by_rho_infil_pct": {
+    "10000": 50.2,
+    "30000": 61.3,
+    "100000": 72.4
+  },
+  "breakeven_pi_infil": {
+    "10000": 5.835692630254429e-07,
+    "30000": 1.9452316047909666e-07,
+    "100000": 5.835695578814751e-08
+  },
+  "example_prior_over_breakeven": 1.7135926501948087,
+  "eq5_check_costs_equal_at_breakeven": true
+}

@@ -62,7 +62,7 @@
     "inference_latency_us": 2.13
   },
   "stage_e_handoff": {
-    "test_confusion_matrix_path": "/home/rajedipaksonawane245/NIDS/NIDS_Project/data/stage_d/test_confusion_matrix.parquet",
+    "test_confusion_matrix_path": "<project_root>/NIDS_Project/data/stage_d/test_confusion_matrix.parquet",
     "matrix_dimensions": "15x15",
     "classes": [
       "BENIGN",

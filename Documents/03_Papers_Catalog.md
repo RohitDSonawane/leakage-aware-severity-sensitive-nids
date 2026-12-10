@@ -151,7 +151,7 @@ This document is the core literature library supporting an undergraduate machine
 - **Authors:** Arta Yudhi, Suzani Mohamad Samuri, Nesi Syafitri[functions.get_url_content]
 - **Year:** 2025[functions.get_url_content]
 - **Publication venue:** Journal of Applied Engineering and Technological Science (JAETS), Vol. 7, No. 1[functions.get_url_content]
-- **DOI:** 10.37385/jaets.v7i1.8814[functions.get_url_content]
+- **DOI:** 10.37385/jaets.v7i1.8819[functions.get_url_content]
 - **Official publisher page:** https://journal.yrpipku.com/index.php/jaets/article/view/8819[functions.get_url_content]
 - **Direct PDF download:** PDF via the “Download Original” or “PDF” link on the JAETS article page[functions.get_url_content]
 - **Why this paper is in the library:** It implements Q‑Learning, DQN, and PPO on NSL‑KDD and CICIDS2017 under a fairness‑aware evaluation framework that emphasizes MCC over raw accuracy, highlighting how RL paradigms cope with evolving attack patterns and class imbalance.[functions.get_url_content] This provides a technically explicit RL comparison where RL is treated as a serious IDS design choice, aligned with your interest in meaningful RL applications.[functions.get_url_content]
