@@ -9,7 +9,7 @@ These files reproduce the dataset numbers used in the survey "A Survey of Data Q
 | `../../scripts/paper_cost_sweep.py` | Worked cost example, break-even prior (Eq. 5) and the 729-point sweep (Section 7.2, Figure 1) |
 | `paper_cost_sweep.json` | Summary of the sweep; the full grid is written to `paper_cost_sweep.csv` when the script runs |
 
-Input: the eight CICIDS2017 MachineLearningCSV files (`*.pcap_ISCX.csv`). Their SHA-256 checksums are listed in `paper_duplicate_audit.json` and in `../reports/A1_dataset_inspection_report.md`.
+Input: the eight CICIDS2017 MachineLearningCSV files (`*.pcap_ISCX.csv`). Their SHA-256 checksums are listed in `paper_duplicate_audit.json` and in `../reports/A1_dataset_inspection_report.md`. These checksums are identical to those of the eight CSV files inside `MachineLearningCSV.zip` from the original release (https://www.unb.ca/cic/datasets/ids-2017.html; zip SHA-256 `c3f26274b36c837ccf28ffd2dbf4582941c30b3ee70a635c6e5b2f87c4727928`, checked 10 December 2026), so results from the Kaggle mirror and from the official download are the same.
 
 ```
 python NIDS_Project/scripts/paper_duplicate_audit.py <folder with the 8 CSV files> NIDS_Project/data/paper/paper_duplicate_audit.json
