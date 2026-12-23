@@ -21,9 +21,9 @@
 ## 2. Partition Summary (B.1)
 
 - **Partition Split:** 70% Train (1,764,535 rows) / 15% Validation (378,116 rows) / 15% Test (378,112 rows)
-- **Cross-Validation Scheme:** 5-Fold `StratifiedGroupKFold` on the Training partition, grouped by `(Day, Source IP, Destination IP)`.
+- **Cross-Validation Scheme:** 5-Fold `StratifiedGroupKFold` on the Training partition, grouped by source file, label and the full feature vector. The released CSV files contain no IP addresses. After Stage A deduplication every group holds one row, so this behaves as a stratified row-level split and does not control conversation-level leakage. *(Corrected 2026-12-23: this line previously named Day, Source IP and Destination IP, which the data does not contain. No result changed.)*
 - **Integrity Verification:** Zero group overlap across folds; all 15 classes represented in training folds (Heartbleed 8 groups $\ge 5$).
-- **Data Leakage Guarantee:** Test and validation partitions remained **100% untouched** throughout Stage B.
+- **Partition Isolation:** Test and validation partitions remained **100% untouched** throughout Stage B.
 
 ---
 

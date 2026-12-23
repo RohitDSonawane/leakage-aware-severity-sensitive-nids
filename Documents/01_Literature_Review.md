@@ -1,12 +1,14 @@
 # Chapter 2: Literature Review
 
+> **Scope note (corrected 2026-12-23).** This chapter reviews the project's first 14 studies in detail. The later survey covers 46 studies, and its appraisal replaces any corpus-wide count made here. Chetouane (2024) is discussed below but is not in the 46-study corpus. Statements that no study did something apply to the reviewed corpus only.
+
 ## 2.1 Introduction
 
 Network Intrusion Detection Systems (NIDS) serve as a critical line of defence in modern network security architectures, tasked with distinguishing malicious traffic from legitimate network activity. Over the past decade, the research community has increasingly adopted machine learning (ML) and deep learning (DL) techniques to automate this classification task, moving beyond signature-based detection toward anomaly-based and behavioural approaches capable of identifying previously unseen threats (Maseer et al., 2021). Among the publicly available benchmarks that underpin this body of work, the CICIDS2017 dataset—released by the Canadian Institute for Cybersecurity at the University of New Brunswick—has become one of the most widely cited evaluation platforms, offering realistic multi-vector attack traffic captured over a five-day period alongside 80 statistical flow-level features extracted by the CICFlowMeter tool (Sharafaldin, Lashkari & Ghorbani, 2018).
 
-However, a growing body of evidence reveals that the CICIDS2017 literature is afflicted by three systemic weaknesses that undermine the validity of many published results. First, multiple independent audits have uncovered structural errors in the dataset's flow extraction pipeline, labelling logic, and physical capture infrastructure, calling into question the ground-truth labels upon which supervised models are trained (Engelen, Rimmer & Joosen, 2021; Lanvin et al., 2022; Rosay et al., 2022; Pekar & Jozsa, 2024). Second, evaluation methodologies routinely employ random train/test splits that introduce conversation-level data leakage, inflating reported accuracy beyond operationally meaningful levels (Catillo et al., 2022). Third, the extreme class imbalance inherent in the dataset—where benign traffic exceeds the rarest attack class by a factor of over 200,000:1—renders aggregate accuracy a misleading performance indicator, masking complete detection failure on minority attack categories (Çetin, 2022; Gupta, Jindal & Bedi, 2022).
+However, a growing body of evidence reveals that the CICIDS2017 literature is afflicted by three systemic weaknesses that undermine the validity of many published results. First, multiple independent audits have uncovered structural errors in the dataset's flow extraction pipeline, labelling logic, and physical capture infrastructure, calling into question the ground-truth labels upon which supervised models are trained (Engelen, Rimmer & Joosen, 2021; Lanvin et al., 2022; Rosay et al., 2022; Pekar & Jozsa, 2024). Second, many evaluations split the data at row level or do not state their split, so conversation-level leakage cannot be ruled out, and models trained on CICIDS2017 can fail when moved to another testbed (Catillo et al., 2022). Third, the extreme class imbalance inherent in the dataset—where benign traffic exceeds the rarest attack class by a factor of over 200,000:1—renders aggregate accuracy a misleading performance indicator, masking complete detection failure on minority attack categories (Çetin, 2022; Gupta, Jindal & Bedi, 2022).
 
-This chapter reviews the existing literature systematically across seven thematic domains: (1) dataset foundation and design, (2) dataset reliability and corrected variants, (3) feature selection and dimensionality reduction, (4) supervised machine learning and deep learning classification, (5) model transferability and evaluation robustness, (6) class imbalance mitigation, and (7) reinforcement learning and risk-aware detection. For each domain, the review synthesises key findings, identifies methodological strengths and weaknesses, and situates the current project within the identified research gaps. A summary comparison table is provided at the conclusion.
+This chapter reviews the existing literature across seven thematic domains: (1) dataset foundation and design, (2) dataset reliability and corrected variants, (3) feature selection and dimensionality reduction, (4) supervised machine learning and deep learning classification, (5) model transferability and evaluation robustness, (6) class imbalance mitigation, and (7) reinforcement learning and risk-aware detection. For each domain, the review synthesises key findings, identifies methodological strengths and weaknesses, and situates the current project within the identified research gaps. A summary comparison table is provided at the conclusion.
 
 ---
 
@@ -42,23 +44,24 @@ Most critically, Lanvin et al. discovered that an extensive Nmap port scan execu
 
 Rosay, Cheval, Carlier, and Leroux (2022) conducted a source-code-level audit of CICFlowMeter and identified 21 to 34 specific mathematical bugs across the 80-feature schema. These included: integer division instead of floating-point division in 11 bulk/subflow rate features; backward bulk statistics being updated on every packet regardless of direction; the first packet length being double-counted in mean, standard deviation, and total length calculations; SYN/PSH and FIN/URG flag counters being swapped; and backward TCP initial window size storing the *final* window value rather than the initial one. Additionally, four features were exact duplicates (Average Packet Size = Packet Length Mean; Fwd Packet Length Mean = Fwd Segment Size Avg; Bwd Packet Length Mean = Bwd Segment Size Avg; Fwd Header Length = Fwd Header Length.1), and protocol detection relied on payload byte pattern matching rather than correct Ethertype/IP header parsing, causing ARP frames to be misclassified as IPv4.
 
-Rosay et al. developed LycoSTand, a C-based flow extractor using Welford's algorithm for numerically stable statistics, and regenerated the entire dataset as LYCOS-IDS2017. The corrected features produced dramatic improvements across every tested algorithm: LDA accuracy rose from 88.10% to 96.59%, Linear SVM from 96.98% to 99.50%, and Random Forest reached 99.96% accuracy with an MCC of 0.9996—proving that feature extraction correctness, not model architecture, was the primary bottleneck.
+Rosay et al. developed LycoSTand, a C-based flow extractor using Welford's algorithm for numerically stable statistics, and regenerated the entire dataset as LYCOS-IDS2017. The corrected features produced dramatic improvements across every tested algorithm: LDA accuracy rose from 88.10% to 96.59%, Linear SVM from 96.98% to 99.50%, and Random Forest reached 99.96% accuracy with an MCC of 0.9996. The re-extraction also changed flow termination and dropped Thursday afternoon, including all Infiltration flows, so the effect of formula repair alone is not established.
 
 ### 2.3.4 Flow Metering Tool Assessment
 
 Pekar and Jozsa (2024) extended the dataset integrity investigation by comparing five CICIDS2017 variants (Original, WTMC-2021, CRiSIS-2022, and two new NFStream-based reconstructions) under identical Random Forest evaluation. Their critical insight was that **patched CICFlowMeter versions still contain a cache leak bug**: flows marked for FIN/RST expiration continue updating statistics in the cache for up to 120 seconds, producing unphysical TCP flag counts exceeding 100 per flow. NFStream, an open-source C/Python framework, eliminated all NaNs, negative values, and unphysical flag counts while aligning with NetFlow/IPFIX commercial hardware standards.
 
-The most striking finding was that Random Forest achieved near-identical performance (F1 >= 0.99) across *all five dataset variants despite massive structural differences in data quality*. This "accuracy masking" effect demonstrates that RF's ensemble tree adaptation masks severe underlying data flaws, and that high RF accuracy cannot be used as evidence of dataset correctness. Only simpler models (Naive Bayes, Decision Trees) exhibited the performance fluctuations that reveal data quality problems.
+Random Forest scores were high but day-dependent: binary F1 ranged from 0.8709 to 1.0000 across the five variants. On Thursday it was 0.9404 on the original release, 0.9365 on WTMC-2021 and 0.9834 on CRiSIS-2022. Feature importances varied across variants while accuracy stayed high, so a high RF score is weak evidence of dataset correctness. Only simpler models (Naive Bayes, Decision Trees) exhibited the performance fluctuations that reveal data quality problems.
 
 ### 2.3.5 Synthesis of Corrected Variants
 
-Table 2.1 summarises the four major corrected variants and their respective contributions.
+Table 2.1 summarises the main corrected variants and their respective contributions.
 
 | Variant | Year | Key Corrections | Limitation |
 |---|:---:|---|---|
 | **WTMC-2021** (Engelen et al.) | 2021 | TCP FIN/RST teardown; payload filtering; ATTEMPTED label | Random train/test split; cache leak persists |
 | **CRiSIS-2022** (Lanvin et al.) | 2022 | PCAP reordering; packet deduplication; Thursday PortScan relabelling | Simplified binary/sampled evaluation; no conversation-split |
 | **LYCOS-IDS2017** (Rosay et al.) | 2022 | Feature math corrections (21-34 bugs); LycoSTand C extractor | No packet deduplication; dropped Infiltration |
+| **CNS-2022** (Liu et al.) | 2022 | Patched CICFlowMeter; every attack relabelled, with an "Attempted" category; also covers CSE-CIC-IDS2018 | Flow and formula repairs not itemised; packet deduplication not reported |
 | **NFS-2023-TE** (Pekar & Jozsa) | 2024 | NFStream extraction; NetFlow/IPFIX compliant TCP expiration | No group-by-conversation splitting |
 
 No single variant addresses all error layers simultaneously, and none has achieved de facto standard status. The defensible position for any new study is to explicitly document which correction(s) are applied and to treat dataset provenance as a reportable experimental variable.
@@ -95,17 +98,17 @@ A critical finding was that class_weight='balanced' was *required* for RF, DT, a
 
 ### 2.5.2 Deep Learning Architecture Comparison
 
-Sakib and Tabassum (2025) conducted a systematic comparison of 8 deep learning architectures (MLP, 1D CNN, LSTM, CNN+LSTM, GRU, BiLSTM, CNN+BiLSTM, and DBN) on binary and multi-class CICIDS2017 tasks. The hybrid **CNN+BiLSTM** architecture achieved top performance on complex multi-class tasks: F1 = 0.999941 on Infiltration, F1 = 0.992079 on Web Attacks, and F1 = 0.999618 on Brute Force. Standalone BiLSTM excelled on PortScan (F1 = 0.999895), Botnet (F1 = 0.995990), and DoS (F1 = 0.997216), while 1D CNN provided optimal DDoS detection with significantly lower training latency.
+Sakib and Tabassum (2025) conducted a systematic comparison of 8 deep learning architectures (MLP, 1D CNN, LSTM, CNN+LSTM, GRU, BiLSTM, CNN+BiLSTM, and DBN) on binary and multi-class CICIDS2017 tasks. The hybrid **CNN+BiLSTM** architecture achieved top performance on complex multi-class tasks: F1 = 0.999941 on the Infiltration file, F1 = 0.992079 on Web Attacks, and F1 = 0.999618 on Brute Force. Standalone BiLSTM excelled on PortScan (F1 = 0.999895), Botnet (F1 = 0.995990), and DoS (F1 = 0.997216), while 1D CNN provided optimal DDoS detection with significantly lower training latency.
 
 Deep Belief Networks (DBN) consistently underperformed (DDoS F1 = 0.6454), demonstrating that unsupervised RBM pre-training is ill-suited for tabular flow classification. The CNN+BiLSTM hybrid, while achieving near-perfect detection, suffered severe training latency (>9,000 seconds for multi-class DoS), making it impractical for environments requiring frequent model retraining.
 
-**Critical assessment.** Both Maseer et al. and Sakib & Tabassum evaluated on uncorrected CICIDS2017 with random train/test splits. The near-perfect F1 scores reported for deep learning models must be interpreted cautiously: treating tabular CSV rows as 1D pseudo-sequences for CNN/LSTM architectures assumes a spatial locality in feature column ordering that does not exist in flow statistics. Column shuffling would alter CNN feature maps, yet this sensitivity was not tested. Additionally, no inference latency (T2) was reported by Sakib & Tabassum, leaving real-time deployment feasibility unverified.
+**Critical assessment.** Maseer et al. used the original release with a row-level split; Sakib & Tabassum name neither the release nor the split. The Infiltration figure above is not evidence of rare-class detection: the paper's recall table repeats its accuracy table entry for entry, so the value reflects overall performance on a file in which only 36 of 288,602 rows are Infiltration. The near-perfect F1 scores reported for deep learning models must be interpreted cautiously: treating tabular CSV rows as 1D pseudo-sequences for CNN/LSTM architectures assumes a spatial locality in feature column ordering that does not exist in flow statistics. Column shuffling would alter CNN feature maps, yet this sensitivity was not tested. Additionally, no inference latency (T2) was reported by Sakib & Tabassum, leaving real-time deployment feasibility unverified.
 
 ---
 
 ## 2.6 Model Transferability and Evaluation Robustness
 
-Catillo, Del Vecchio, Pecchia, and Villano (2022) provided one of the most important reality checks in NIDS literature by testing whether ML models trained on CICIDS2017 retain their performance when transferred to an independent, real-world dataset. Decision Tree, Random Forest, and Deep Neural Network models trained on CICIDS2017's Wednesday DoS file achieved near-perfect recall (0.97-0.99) on held-out test splits—but collapsed catastrophically when evaluated on the independently collected USB-IDS-1 dataset (4.8 million flows).
+Catillo, Del Vecchio, Pecchia, and Villano (2022) provided one of the most important reality checks in NIDS literature by testing whether ML models trained on CICIDS2017 retain their performance when transferred to an independent testbed dataset. Decision Tree, Random Forest, and Deep Neural Network models trained on CICIDS2017's Wednesday DoS file achieved near-perfect recall (0.97-0.99) on held-out test splits—but collapsed catastrophically when evaluated on the independently collected USB-IDS-1 dataset (4.8 million flows).
 
 The failure modes were attack-specific and defence-dependent:
 
@@ -113,7 +116,7 @@ The failure modes were attack-specific and defence-dependent:
 - **Slow DoS generalisation failure:** Even *without* server defences, DNN Slowloris recall dropped to 0.00 on the target dataset.
 - **Zero-day failure:** All models failed completely on TCP Flood attacks (Recall <= 0.01) absent from the training data.
 
-These results prove that high benchmark accuracy on CICIDS2017 is an artefact of lab-specific overfitting. Models memorise topology-specific flow statistics rather than learning generalisable attack signatures, and standard server defence modules—which alter packet timing and flow lengths—are sufficient to render trained detectors useless. This has profound implications for any study claiming deployment-ready NIDS performance based solely on CICIDS2017 evaluation.
+These results suggest that high benchmark accuracy on CICIDS2017 partly reflects conditions specific to its testbed. Standard server defence modules—which alter packet timing and flow lengths—were enough to make the trained detectors miss most attacks. This has profound implications for any study claiming deployment-ready NIDS performance based solely on CICIDS2017 evaluation.
 
 ---
 
@@ -133,7 +136,7 @@ Gupta, Jindal, and Bedi (2022) proposed CSE-IDS, a 3-layer hierarchical architec
 
 CSE-IDS achieved 92% recall on Web Attacks, 95% on Botnets, and 88% on Infiltration (CIR = 3600:1), while completing training in **274 seconds** compared to 155,836 seconds (43.2 hours) for baseline DNNs. Per-packet testing latency of 0.005 seconds enables line-rate processing. The false alarm rate was maintained below 5% through the dual-filter cascade architecture.
 
-**Critical comparison.** Both approaches are evaluated on uncorrected CICIDS2017 data, raising the concern flagged by Engelen et al. (2021) and Lanvin et al. (2022): oversampling minority classes whose labels are themselves erroneous (e.g., Web Attack XSS, where 96% of flows had zero payload) may amplify label noise rather than genuine attack signatures. The interaction between class-imbalance correction and dataset-quality correction remains an unresolved methodological question in the literature.
+**Critical comparison.** Both approaches are evaluated on the original CICIDS2017 release, raising the concern flagged by Engelen et al. (2021) and Lanvin et al. (2022): oversampling minority classes whose labels are themselves erroneous (e.g., Web Attack XSS, where 96% of flows had zero payload) may amplify label noise rather than genuine attack signatures. The interaction between class-imbalance correction and dataset-quality correction remains an unresolved methodological question in the literature.
 
 ---
 
@@ -151,7 +154,7 @@ Tabular Q-Learning suffered catastrophic state-space explosion on the 80-dimensi
 
 Most CICIDS2017 literature treats intrusion detection as flat multi-class classification, ignoring that different attack types carry vastly different operational severity. An Infiltration or Heartbleed exploit poses far greater organisational risk than a port scan, yet both are treated equally in aggregate metrics. Chetouane (2024) frames intrusion detection in SDN environments through a risk-based lens, where detection is structured according to impact, danger, and operational criticality rather than purely statistical classification performance.
 
-This risk-aware perspective exposes a critical gap in the reviewed literature: every study in this review reports aggregate accuracy, macro-F1, or weighted F1 without weighting misclassification costs by attack severity. A model scoring 99.5% overall accuracy while missing every Infiltration attempt provides a false sense of security. Severity-aware evaluation—weighting per-class recall by operational impact, incorporating false-alarm costs, and differentiating between high-severity (Heartbleed, Infiltration) and low-severity (PortScan) misclassifications—is largely absent from the surveyed literature and represents a genuine, addressable research gap.
+This risk-aware perspective exposes a gap in the reviewed literature. In the 46-study corpus, six studies weight classes during training, four of them by inverse class frequency, and two alert-triage studies weigh consequences downstream. None evaluates flow-level classifiers by a cost that reflects operational severity. A model scoring 99.5% overall accuracy while missing every Infiltration attempt provides a false sense of security. Severity-aware evaluation—weighting per-class recall by operational impact, incorporating false-alarm costs, and differentiating between high-severity (Heartbleed, Infiltration) and low-severity (PortScan) misclassifications—is largely absent from the surveyed literature and represents a genuine, addressable research gap.
 
 ---
 
@@ -159,58 +162,62 @@ This risk-aware perspective exposes a critical gap in the reviewed literature: e
 
 Table 2.2 provides a consolidated comparison of all reviewed studies across their key dimensions.
 
-| Study | Year | Theme | Dataset Version | Best Model | Key Metric | Split Protocol | Conversation Leakage? |
+| Study | Year | Theme | Dataset Version | Best Model | Key Metric | Split Protocol | Leakage-resistant split? |
 |---|:---:|---|---|---|---|---|:---:|
-| Sharafaldin et al. | 2018 | Foundation | Original | RF | F1 = 0.97 | Unspecified | Unknown |
-| Engelen et al. | 2021 | Reliability | Regenerated (WTMC2021) | RF | F1 = 0.99 (corrected) | 75/25 Random | Yes |
-| Lanvin et al. | 2022 | Reliability | Corrected (CRiSIS2022) | RF/DT | Recall restored post-fix | 65% Stratified | Yes |
-| Rosay et al. | 2022 | Reliability | LYCOS-IDS2017 | RF | MCC = 0.9996 | 50/25/25 Stratified | Yes |
-| Pekar & Jozsa | 2024 | Reliability | NFS-2023-TE | RF | F1 >= 0.99 (all variants) | 50/25/25 Random | Yes |
-| Kurniabudi et al. | 2020 | Feature Sel. | Original | RF (22 features) | Acc = 99.86% | 70/30 + 10-fold CV | Yes |
-| Cetin | 2022 | Feature Sel. | Original | GA+MLP Stacking | Macro-F1 = 0.91 | 70/30 Stratified | Yes |
-| Maseer et al. | 2021 | ML Benchmark | Original | RF/DT/1-NN | F1 = 99.49% | Multiple splits | Yes |
-| Sakib & Tabassum | 2025 | DL Benchmark | Original | CNN+BiLSTM | F1 = 0.9999 | Unspecified | Unknown |
-| Catillo et al. | 2022 | Transferability | Original + USB-IDS-1 | RF (cross-dataset) | Recall: 0.98 -> 0.00 | 70/15/15 Stratified | Partial |
-| Barkah et al. | 2023 | Imbalance | Original | CGAN + RF | wF1 = 99.92% | 5-fold CV | Yes |
-| Gupta et al. | 2022 | Imbalance | Original (subset) | CSE-IDS (3-layer) | Recall_Inf = 0.88 | Subsampled | Yes |
-| Arta et al. | 2025 | RL | Original | PPO | MCC = 0.913 | Unspecified | Unknown |
+| Sharafaldin et al. | 2018 | Foundation | Original | RF | F1 = 0.97 | Unspecified | Not stated |
+| Engelen et al. | 2021 | Reliability | Regenerated (WTMC2021) | RF | F1 = 0.99 (corrected) | 75/25, method not stated | Not stated |
+| Lanvin et al. | 2022 | Reliability | Corrected (CRiSIS2022) | RF/DT | Recall restored post-fix | About 65% of each attack for training; selection method not stated | Not stated |
+| Rosay et al. | 2022 | Reliability | LYCOS-IDS2017 | RF | MCC = 0.9996 | 50/25/25 Stratified | No |
+| Pekar & Jozsa | 2024 | Reliability | NFS-2023-TE | RF | F1 = 0.8709–1.0000 (by day and variant) | Method not stated | Not stated |
+| Kurniabudi et al. | 2020 | Feature Sel. | Original | RF (22 features) | Acc = 99.86% | 70/30 + 10-fold CV | No |
+| Cetin | 2022 | Feature Sel. | Original | GA+MLP Stacking | Macro-F1 = 0.91 | 70/30 Stratified | No |
+| Maseer et al. | 2021 | ML Benchmark | Original | RF/DT/1-NN | F1 = 99.49% | Multiple splits | No |
+| Sakib & Tabassum | 2025 | DL Benchmark | Original | CNN+BiLSTM | F1 = 0.9999 (overall, not rare-class) | Unspecified | Not stated |
+| Catillo et al. | 2022 | Transferability | Original + USB-IDS-1 | RF (cross-dataset) | Recall: 0.98 -> 0.00 | 70/15/15 Stratified | Yes (cross-dataset test) |
+| Barkah et al. | 2023 | Imbalance | Original | CGAN + RF | wF1 = 99.92% | 5-fold CV | No |
+| Gupta et al. | 2022 | Imbalance | Original (subset) | CSE-IDS (3-layer) | Recall_Inf = 0.88 | Subsampled | Not stated |
+| Arta et al. | 2025 | RL | Original | PPO | MCC = 0.913 | Unspecified | Not stated |
 | Chetouane | 2024 | Risk-Aware | SDN-specific | Risk-based IDS | Risk prioritisation | N/A | N/A |
 
 ---
 
 ## 2.11 Identified Research Gaps
 
-The systematic review reveals six interconnected research gaps that collectively define the opportunity space for this project:
+The review reveals six interconnected research gaps that collectively define the opportunity space for this project:
 
-1. **No combined dataset correction.** Each corrected variant (WTMC-2021, CRiSIS-2022, LYCOS-IDS2017, NFS-2023-TE) addresses a different error layer. No study has applied all corrections simultaneously or empirically evaluated the compounded effect of combining flow construction fixes, packet deduplication, feature math corrections, and relabelling on ML performance.
+1. **No combined dataset correction.** Each corrected variant (WTMC-2021, CRiSIS-2022, LYCOS-IDS2017, NFS-2023-TE) addresses a different error layer. No reviewed study has applied all corrections simultaneously or empirically evaluated the compounded effect of combining flow construction fixes, packet deduplication, feature math corrections, and relabelling on ML performance.
 
-2. **Universal conversation leakage.** Every ML/DL evaluation study reviewed uses random or stratified row-level splits. No study groups flows by 5-tuple conversation to prevent identical network sessions from appearing in both training and test sets. This inflates all reported metrics, with the inflation magnitude unmeasured in most studies.
+2. **Conversation-level leakage.** Of the 43 empirical studies in the 46-study corpus, 8 use leakage-resistant splits, 20 use row-level or predefined benchmark splits, and 15 do not state their split. No corpus study compares grouped with row-level splitting. Outside the corpus, one preprint does so for windowed flows on the original release and finds little change for Random Forest (Moczkodan & Ragab, 2026). No study found so far crosses this comparison with data repair.
 
-3. **Feature selection on corrected features.** Both Kurniabudi et al. (2020) and Cetin (2022) conducted feature selection on uncorrected CICFlowMeter features containing known mathematical bugs and duplicate columns. Whether Information Gain or Genetic Algorithm feature rankings change materially on corrected feature sets (e.g., LYCOS-IDS2017 or NFStream) remains untested.
+3. **Feature selection on corrected features.** Both Kurniabudi et al. (2020) and Cetin (2022) conducted feature selection on uncorrected CICFlowMeter features containing known mathematical bugs and duplicate columns. Whether Information Gain or Genetic Algorithm feature rankings change materially on corrected feature sets (e.g., LYCOS-IDS2017 or NFStream) is not measured in the corpus. Outside it, Cantone et al. (2024) select features on both original and LycoS-repaired data; how that affects this gap is still being checked.
 
-4. **Absence of severity-aware evaluation.** No reviewed study weights misclassification costs by operational attack severity. Models achieving 99%+ aggregate accuracy while failing completely on Infiltration (F1 < 0.04 in some evaluations) are reported as high-performing, creating a false sense of security.
+4. **Absence of severity-aware evaluation.** No corpus study evaluates flow-level classifiers by a cost that reflects operational severity. Models achieving 99%+ aggregate accuracy while failing completely on Infiltration (F1 < 0.04 in some evaluations) are reported as high-performing, creating a false sense of security.
 
-5. **Class imbalance x dataset quality interaction.** Oversampling techniques (SMOTE, CGAN) are applied to labels that are themselves erroneous (e.g., 96% of Web Attack XSS flows had zero payload). The interaction between class-imbalance correction and ground-truth correction has not been investigated.
+5. **Class imbalance x dataset quality interaction.** Oversampling techniques (SMOTE, CGAN) are applied to labels that are themselves erroneous (e.g., 96% of Web Attack XSS flows had zero payload). One corpus study oversamples on a repaired release (Arcos-Argudo et al., 2025) but has no paired original for comparison, so the interaction between imbalance correction and ground-truth correction remains untested in the corpus.
 
-6. **Transferability deficit.** Catillo et al. (2022) demonstrate that CICIDS2017-trained models collapse under environment drift and server defences. Yet no study combines robust feature selection (to select transferable features) with leakage-free evaluation and cross-dataset validation.
+6. **Transferability deficit.** Catillo et al. (2022) demonstrate that CICIDS2017-trained models collapse under environment drift and server defences. Yet no corpus study combines robust feature selection (to select transferable features) with leakage-free evaluation and cross-dataset validation.
 
 ---
 
 ## 2.12 Summary
 
-This chapter has reviewed 14 studies spanning CICIDS2017's design, structural error landscape, feature engineering, supervised and deep learning classification, evaluation robustness, class imbalance mitigation, and reinforcement learning. The overarching finding is that **evaluation methodology—not model architecture—is the dominant source of reported performance variance** on CICIDS2017. Structural dataset errors, random-split data leakage, and aggregate metrics that mask minority-class failure collectively undermine the validity of most published accuracy claims.
+This chapter has reviewed 14 studies spanning CICIDS2017's design, structural error landscape, feature engineering, supervised and deep learning classification, evaluation robustness, class imbalance mitigation, and reinforcement learning. The overarching finding is that **reported performance on CICIDS2017 depends on data quality, split design and metric choice at least as much as on model architecture**. Structural dataset errors, possible leakage under row-level splits, and aggregate metrics that hide minority-class failure make published accuracy claims hard to interpret.
 
-The literature is saturated with marginal accuracy improvements on the uncorrected, randomly-split dataset, many of which are now demonstrably artefacts of evaluation protocol rather than genuine model superiority. The most defensible and impactful contribution for this project lies not in "beating the state of the art on accuracy," but in combining: (a) explicit use of a corrected dataset variant, (b) leakage-free, conversation-aware evaluation splits, (c) benchmarked feature selection comparing Genetic Algorithm wrapper search against Information Gain filter baselines on corrected features, and (d) severity-aware metrics that weight per-class recall by operational attack impact rather than treating all classes equally. This positions the current project at the intersection of four underexplored methodological dimensions, each individually documented but never combined in a single study.
+The literature is saturated with marginal accuracy improvements on the uncorrected, randomly-split dataset, many of which cannot be separated from the effects of evaluation protocol. The most defensible and impactful contribution for this project lies not in "beating the state of the art on accuracy," but in combining: (a) explicit use of a corrected dataset variant, (b) leakage-free, conversation-aware evaluation splits, (c) benchmarked feature selection comparing Genetic Algorithm wrapper search against Information Gain filter baselines on corrected features, and (d) severity-aware metrics that weight per-class recall by operational attack impact rather than treating all classes equally. This positions the current project at the intersection of four underexplored methodological dimensions, each individually documented but not combined in any reviewed study. The implemented Stages A to E are a baseline for this aim: they use the original release and a stratified random split after deduplication, so parts (a) and (b) are not yet done.
 
 ---
 
 ## References
 
+Arcos-Argudo, M., Bojorque, R., & Torres, A. (2025). A deterministic comparison of classical machine learning and hybrid deep representation models for intrusion detection on NSL-KDD and CICIDS2017. *Algorithms*, 18(12), 749.
+
 Arta, Y., Samuri, S. M., & Syafitri, N. (2025). Enhancing intrusion detection system performance using reinforcement learning: A fairness-aware comparative study on NSL-KDD and CICIDS2017. *Journal of Applied Engineering and Technological Science*, 7(1), 197-210.
 
 Barkah, A. S., Selamat, S. R., Abidin, Z. Z., & Wahyudi, R. (2023). Data generative model to detect the anomalies for IDS imbalance CICIDS2017 dataset. *TEM Journal*, 12(1), 80-89.
 
-Catillo, M., Del Vecchio, A., Pecchia, A., & Villano, U. (2022). Transferability of machine learning models learned from public intrusion detection datasets: The CICIDS2017 case study. *Automated Software Engineering*, 29(2), 42.
+Catillo, M., Del Vecchio, A., Pecchia, A., & Villano, U. (2022). Transferability of machine learning models learned from public intrusion detection datasets: The CICIDS2017 case study. *Software Quality Journal*, 30(4), 955-981.
+
+Cantone, M., Marrocco, C., & Bria, A. (2024). Machine learning in network intrusion detection: A cross-dataset generalization study. *IEEE Access*, 12, 144489-144508.
 
 Cetin, G. (2022). An effective classifier model for imbalanced network attack data. *Computers, Materials & Continua*, 73(3), 4519-4539.
 
@@ -224,12 +231,16 @@ Kurniabudi, Stiawan, D., Darmawijoyo, Idris, M. Y. B., Bamhdi, A. M., & Budiarto
 
 Lanvin, M., Gimenez, P. F., Han, Y., Majorczyk, F., Me, L., & Totel, E. (2022). Errors in the CICIDS2017 dataset and the significant differences in detection performances it makes. In *International Conference on Risks and Security of Internet and Systems (CRiSIS 2022)* (pp. 18-33). Springer.
 
+Liu, L., Engelen, G., Lynar, T., Essam, D., & Joosen, W. (2022). Error prevalence in NIDS datasets: A case study on CIC-IDS-2017 and CSE-CIC-IDS-2018. In *2022 IEEE Conference on Communications and Network Security (CNS)* (pp. 254-262). IEEE.
+
 Maseer, Z. K., Yusof, R., Bahaman, N., Mostafa, S. A., & Foozy, C. F. M. (2021). Benchmarking of machine learning for anomaly based intrusion detection systems in the CICIDS2017 dataset. *IEEE Access*, 9, 22351-22370.
+
+Moczkodan, Z., & Ragab, H. (2026). Do transformers actually help intrusion detection? A temporal sequence evaluation on CIC-IDS2017. arXiv preprint arXiv:2606.11098.
 
 Pekar, A., & Jozsa, R. (2024). Evaluating ML-based anomaly detection across datasets of varied integrity: A case study. *Computer Networks*, 251, 110617.
 
 Rosay, A., Cheval, E., Carlier, F., & Leroux, P. (2022). Network intrusion detection: A comprehensive analysis of CIC-IDS2017. In *Proceedings of the 8th International Conference on Information Systems Security and Privacy (ICISSP 2022)* (Vol. 1, pp. 25-36). SCITEPRESS.
 
-Sakib, M. S., & Tabassum, N. (2025). Analyzing deep learning model performance for intrusion detection on CIC-IDS2017 dataset. *IEEE Proceedings*, 1-12.
+Sakib, M. S., & Tabassum, N. (2025). Analyzing deep learning model performance for intrusion detection on CIC-IDS2017 dataset. SSRN preprint. https://doi.org/10.2139/ssrn.5217054
 
 Sharafaldin, I., Lashkari, A. H., & Ghorbani, A. A. (2018). Toward generating a new intrusion detection dataset and intrusion traffic characterization. In *Proceedings of the 4th International Conference on Information Systems Security and Privacy (ICISSP 2018)* (pp. 108-116). SCITEPRESS.

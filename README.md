@@ -3,7 +3,6 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Dataset: CICIDS2017](https://img.shields.io/badge/Dataset-CICIDS2017-orange.svg)](https://www.unb.ca/cic/datasets/ids-2017.html)
-[![Pipeline: Sealed](https://img.shields.io/badge/Pipeline-Sealed%20%26%20Reproducible-brightgreen.svg)](#pipeline)
 [![Evaluation: Dual-Stream](https://img.shields.io/badge/Evaluation-Dual--Stream%20Severity-blueviolet.svg)](#stage-e--severity-evaluation)
 
 ---
@@ -12,11 +11,11 @@
 
 Here's something worth pausing on: a substantial portion of published machine learning papers on CICIDS2017 report accuracies like **99.8%** or weighted F1 of **0.99**. Sounds great, right?
 
-Look closer and those numbers start to fall apart.
+Look closer and those numbers are hard to interpret.
 
-Most of them use naive random splits that accidentally leak network conversation pairs across training and test sets. Many run feature selection on the raw, bug-ridden CSVs before removing duplicates or fixing integer overflow values. And almost all of them report a single headline number without ever asking: *"Sure, but did we catch the Infiltration attack? Did we detect Heartbleed?"*
+Many studies split the data row by row, or do not say how they split it, so a reader cannot rule out leakage between training and test sets. Most work from the original CSV files, which contain repeated rows and known extraction errors. And a single headline number leaves a question open: *"Sure, but did we catch the Infiltration attack? Did we detect Heartbleed?"*
 
-This project started from that question. We built a **five-stage pipeline from scratch** that addresses all three problems together — not as isolated fixes, but as a single, coherent, audited research system. Every decision is documented. Every number is reproducible. Every stage is sealed.
+This project started from that question. We built a **five-stage pipeline** that removes repeated rows, compares feature-selection methods, and reports severity alongside the usual metrics. It is a baseline on the original release of the dataset: it does not repair the release's known extraction and labelling errors, and it does not control conversation-level leakage. See [Limitations](#-limitations).
 
 ---
 
@@ -31,78 +30,86 @@ After running the complete pipeline end-to-end on the CICIDS2017 test partition:
 
   Conventional Stream              Severity-Aware Stream (CIA Triad)
   ─────────────────────            ────────────────────────────────────
-  Accuracy       99.81%            Critical Tier Recall   83.33%  (5/6)
-  MCC            0.9934            High Tier Recall       99.97%
-  Macro-F1       0.8660            Normalised Cost        0.003555 / flow
-  Weighted-F1    0.9981            Sensitivity Ratio      3.53× (MODERATE)
+  Accuracy       99.85%            Critical Tier Recall   83.33%  (5/6)
+  MCC            0.9949            High Tier Recall       99.97%
+  Macro-F1       0.8984            Normalised Cost        0.003555 / flow
+  Weighted-F1    0.9985            Sensitivity Ratio      3.53× (MODERATE)
 
 ────────────────────────────────────────────────────────────────────────
 ```
 
-Two things stand out. First: a 99.81% accurate model is also the model that let one Infiltration flow through as Benign — which is 16.67% of all enterprise-critical threats in the test set. Second: our severity framework caught this and quantified exactly how much it costs operationally, while showing the overall risk profile is robust and stable under adversarial stress testing.
+The model is 99.85% accurate, yet its macro-F1 is 0.898 and it finds only 41% of Web XSS flows. It also let one Infiltration flow through as Benign.
 
-That tension between the two streams *is* the contribution.
+The Critical tier has only six test flows, so 5/6 has an exact 95% interval of about 36% to 99.6%. It should not be read as a reliable detection rate.
+
+Sources: [`D5_test_evaluation_report.md`](NIDS_Project/data/stage_d/D5_test_evaluation_report.md) and [`stage_e_decision_record.md`](NIDS_Project/data/stage_e/stage_e_decision_record.md). Weighted-F1 is computed from the saved confusion matrix.
 
 ---
 
 ## ✦ Pipeline
 
-Each stage produces sealed, audited artefacts that feed directly into the next. Nothing in later stages modifies or re-examines earlier decisions.
+Each stage writes its results to disk, and the next stage reads them.
 
 ```
 Stage A ──► Stage B ──► Stage C ──► Stage D ──► Stage E
   │            │            │            │            │
-Forensic    Feature      Leakage     Model       Severity
-Cleaning    Selection    Isolation   Benchmark   Cost Matrix
-2.52M rows  39 features  0 overlap   RF frozen   CIA 5×5
+Data        Feature      Evaluation  Model       Severity
+Cleaning    Selection    Protocol    Benchmark   Cost Matrix
+2.52M rows  23 features  70/15/15    RF frozen   CIA 5×5
 ```
 
 ### Stage A — Forensic Data Remediation
 
-The raw CICIDS2017 files have more problems than the literature usually admits. We catalogued and fixed every one:
+The cleaning step handles these problems in the released CSV files:
 
 - Unicode corruption in Web Attack labels (`\ufffd` replacement characters)
 - Duplicate column `Fwd Header Length.1` (100% identical to its neighbour)
-- 296,558 globally duplicated flow records across daily capture files
+- 307,078 exact duplicate rows, counted after the invalid rows below were removed
 - 8 zero-variance columns that carry no signal whatsoever
-- Negative values in header/segment length fields caused by 32-bit integer overflow
-- Missing and infinite values in two rate-derived columns
+- 35 rows with extreme negative values in header and segment length fields
+- 2,867 rows with missing or infinite values in two rate-derived columns
 
-The cleaning pipeline produces a **verified Parquet file** (2,522,299 rows × 69 features) with a mandatory arithmetic reconciliation check:
+It does not repair flow construction, duplicated packets, feature formulas or labels. Those need the original packet captures or a corrected release.
+
+The cleaning pipeline produces a **verified Parquet file** (2,520,763 rows × 69 features) with a mandatory arithmetic reconciliation check:
 
 ```
-N₀ − N₁ − N₂ − N₃ − N₄ = N_clean
-2,830,743 − 308,444 = 2,522,299  ✓
+2,830,743 − 2,867 − 35 − 307,078 = 2,520,763  ✓
 ```
 
 If this check fails, the script halts and refuses to continue.
 
 ### Stage B — Information Gain vs. Genetic Algorithm
 
-We ran both methods properly — on the *cleaned* data, with feature rankings evaluated strictly within training folds.
+Both methods used the cleaned data and the training partition only.
 
 - **Information Gain** was evaluated at subset sizes k ∈ {10, 23, 40}
-- **Genetic Algorithm** was run across three independent seeds (k = 10, 23, 40) to avoid local optima traps
-- Pareto comparison across both methods yielded a **39-feature consensus subset**
+- **Genetic Algorithm** was run with five seeds at each of the three sizes (15 runs)
+- The final model uses the **23-feature Genetic Algorithm subset** (`GA_subset_k23`)
 
-Worth noting: `Destination Port` was deliberately excluded from the feature space at the outset. It is consistently the top-ranked feature in most IG studies on this dataset, and also the one most likely to cause generalisation failure on any real deployment.
+Two cautions apply:
 
-### Stage C — Leakage-Aware Partitioning
+- The Genetic Algorithm was scored on the same folds it optimised, so its cross-validation advantage over Information Gain is optimistic. Different seeds also chose quite different features.
+- `Destination Port` **is included** in the final 23 features. It can act as a shortcut that does not transfer to other networks.
 
-The specific confound on CICIDS2017 is that attack types are entangled with capture day (all Heartbleed is on Wednesday afternoon, all Infiltration is on Thursday afternoon). Row-level random splitting destroys this temporal structure and inflates reported results.
+### Stage C — Evaluation Protocol
 
-We enforced strict group-level isolation:
-- Zero duplicate rows across any two partitions (verified)
-- All scaling parameters and class weights fit inside training folds only, never touching held-out data
-- The final test partition was never consulted during tuning or model selection
+The data is split 70/15/15 into training, validation and test partitions after exact duplicates are removed:
+
+- Zero exact duplicate rows (features and label) are shared between partitions (verified)
+- 121 feature vectors appear in both training and test with *different* labels, because the source files label some identical rows differently
+- Scaling parameters and class weights are fitted inside training folds only
+- The test partition is not used by the tuning or model-selection scripts
+
+**This is a stratified random split after deduplication, not a conversation-level split.** The released CSV files contain no IP addresses, source ports or timestamps, so flows from one conversation cannot be grouped. After deduplication every group holds a single row. The [Stage C record](NIDS_Project/data/stage_c/C2_leakage_claim_report.md) states this limit.
 
 ### Stage D — Model Benchmarking
 
-We compared three architectures: Decision Tree (interpretable baseline), Linear Classifier (lower bound), and Random Forest (primary candidate). Deep learning architectures were excluded deliberately — recent literature shows their claimed advantages on this dataset largely disappear under leakage-controlled evaluation, and their inference latency is an order of magnitude worse.
+We compared three models: Decision Tree, Random Forest and Logistic Regression. Deep learning was out of scope.
 
-Hyperparameter search used **MCC and Macro-F1** as tuning objectives, not accuracy. Using accuracy here would optimise the wrong thing.
+Hyperparameter search used **MCC and Macro-F1** as tuning objectives, not accuracy.
 
-Final model: Random Forest with `balanced_subsample` class weighting, frozen as `final_frozen_pipeline.joblib`.
+Final model: Random Forest with `balanced` class weights, 100 trees and `min_samples_split=5`, saved as `final_frozen_pipeline.joblib`. In cross-validation, its lead over the best Decision Tree was within the variation between folds. Logistic Regression scored very poorly on some feature sets, so it should not be treated as a fair linear baseline until that is diagnosed.
 
 ### Stage E — Severity Evaluation
 
@@ -113,7 +120,7 @@ Stage E never retrains or adjusts anything. It reads the single frozen confusion
 | Tier | Attack Classes | Why This Tier |
 |---|---|---|
 | **Critical** | Heartbleed, Infiltration | Direct compromise — data exfiltration, internal lateral movement |
-| **High** | DDoS, DoS Hulk/GoldenEye/slowloris, Bot | Service disruption, host takeover |
+| **High** | DDoS, DoS Hulk/GoldenEye/slowloris/Slowhttptest, Bot | Service disruption, host takeover |
 | **Moderate** | FTP/SSH Patator, Web Attacks | Credential theft, precursor probes |
 | **Low** | PortScan | Reconnaissance — harmful context, harmless in isolation |
 
@@ -121,13 +128,26 @@ Stage E never retrains or adjusts anything. It reads the single frozen confusion
 
 | True → Predicted | Ref | Low | Mod | High | Crit |
 |---|:---:|:---:|:---:|:---:|:---:|
-| **Reference** | 0 | 1 | 3 | 6 | 12 |
-| **Low** | 2 | 0 | 1 | 3 | 6 |
-| **Moderate** | 6 | 2 | 0 | 1 | 3 |
-| **High** | 12 | 6 | 2 | 0 | 1 |
-| **Critical** | **24** | 12 | 6 | 2 | 0 |
+| **Reference** | 0 | 1 | 2 | 3 | 4 |
+| **Low** | 3 | 0 | 2 | 2 | 3 |
+| **Moderate** | 6 | 3 | 0 | 2 | 3 |
+| **High** | 12 | 8 | 4 | 0 | 3 |
+| **Critical** | **24** | 16 | 12 | 6 | 0 |
 
-Four alternative weighting scenarios (compressed, super-linear, asymmetric false-positive burden, SQL Injection promoted to Critical) were stress-tested. The max-to-min cost ratio across all scenarios was **3.53×**, with all verdicts returning **CONSISTENT**. The conclusions do not depend on the specific numbers chosen.
+Confusing two classes within the same tier costs 1.
+
+Four alternative scenarios were tested: lower missed-attack penalties, higher missed-attack penalties, higher false-alarm penalties, and SQL Injection promoted to Critical. The highest total cost was **3.53×** the lowest, which the pipeline rates as **moderate sensitivity**. The cost figure therefore depends on the weights chosen.
+
+The weights are our own ordinal judgement and have not been validated by practitioners. Only one model was costed, so this stage does not show whether severity would change which model is chosen.
+
+---
+
+## ✦ Limitations
+
+- Results are for the **original** CICIDS2017 release, whose known extraction and labelling errors are not repaired.
+- The split does not control conversation-level or temporal leakage.
+- Several classes are too small for firm conclusions. The test partition has 1 Heartbleed, 3 SQL Injection and 5 Infiltration flows.
+- No other dataset was tested, so nothing here shows how the model would perform on a different network.
 
 ---
 
@@ -135,20 +155,19 @@ Four alternative weighting scenarios (compressed, super-linear, asymmetric false
 
 ```
 .
-├── Documents/                     ← 8 governing specification chapters, showcase, and manuscript
+├── Documents/                     ← Literature, dataset and methodology chapters (01–08)
 ├── Implementation_Plan/           ← Formal implementation specs for each stage (Stages A–E)
-├── Foundation_Papers_14/          ← Earlier cohort: 14 foundation papers, thematic reviews, and PDFs
-├── Literature_Papers_33/          ← New cohort: 33 accepted survey papers, syntheses, and PDFs
-├── Literature_Database/           ← Master 46-paper database CSV, reference table, and audit records
 ├── NIDS_Project/
-│   ├── scripts/                   ← 28 modular, locked pipeline scripts (Stages A–E)
+│   ├── scripts/                   ← 28 pipeline scripts (Stages A–E) and 2 survey scripts
 │   ├── data/
 │   │   ├── raw/                   ← 8 raw CICIDS2017 CSVs (not committed, download separately)
 │   │   ├── cleaned/               ← cleaned_dataset.parquet (320 MB, gitignored)
+│   │   ├── paper/                 ← Outputs of the survey's duplicate audit and cost sweep
+│   │   ├── reports/               ← Stage A inspection, cleaning and validation reports
 │   │   ├── stage_b/               ← GA/IG reports, B-decision record
 │   │   ├── stage_c/               ← Partition audit, reproducibility manifest
-│   │   ├── stage_d/               ← Benchmark reports + frozen model (67 MB)
-│   │   └── stage_e/               ← 12 sealed severity artefacts
+│   │   ├── stage_d/               ← Benchmark reports + frozen model (71 MB)
+│   │   └── stage_e/               ← Severity reports and cost matrices
 │   └── logs/
 ├── requirements.txt
 ├── LICENSE
