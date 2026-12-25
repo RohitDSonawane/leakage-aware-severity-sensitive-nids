@@ -1,0 +1,21 @@
+{
+ "frozen_at": "2026-12-24T20:27:28",
+ "sha256": {
+  "configs/transfer.json": "42b8d06bce7b05f12d9e8ff42bb89bc1bf5f54cae97be023ae38ecf143c958fb",
+  "configs/experiments.json": "6d13d4c8ab89ba0b18555a9f24d60303e7eab252804bd7bb34cf8bc07f26e5e4",
+  "configs/feature_map.json": "21d9b28b7aa803c7ca3dedc16ff29b725d4d5e3a5492a71a22189927cb29cb40",
+  "src/experiments/core.py": "f95b22283e67ce6f43530cd6fb334796786a01289ef3289c2a2daca0669fc538",
+  "src/transfer/core6.py": "d47c1ba66a8517ffc96605646bbd300258519203a1e68a721938a13205cf5c00",
+  "src/transfer/run6.py": "55c063a0d7bbadb330d56fb4ff593b35825e7e0c90cac2e69b5f8349927ccfa4",
+  "src/transfer/analyse6.py": "80af521a3695ae64a74aef4acba7e0df92608add029abeb7b4aea4598c1e5e9c",
+  "src/transfer/pool.py": "4405efe9bcc48377b5233703cd801fb12113b8c84b2f5d4c19f2a88d119df96b",
+  "reports/Phase6_Design.md": "cbde0c94dfcf67bd6b1639553d7db0ebaff8fdc3b3776e7f46465470e45aa3d7",
+  "data/splits/R18_pool.parquet": "518c29a9c5ce0f5df0aae86de49527859b2c5caa47f340667b24c503901765d3",
+  "data/matrix/R18.npy": "84da95e186b90e2d91ac57b7deec91792bde0a46bc561360c9c3c35b07043010",
+  "tune/R18_r0": "ce90eaa261aa197aaaea9cecff8c190927b76207a82d543ee95b28cc853b3394",
+  "tune/R18_r1": "53c44223017564441be8a2a2c28d4c07f92eee592fbf0c97ffad9b7ad50b5685",
+  "tune/R18_r2": "7b823731a5f66179f9675827e25356b309d71f1349e9a036dc08449c0d27ffbb",
+  "tune/R18_r3": "caa52f170a34c80dc741aa8ddd4a725cab1ae26c2176b00757c549d9d18d30fc",
+  "tune/R18_r4": "71b823ff9c4e592f84147bebf19984f1f14ab14f1004d8956f4ea2f95febac4e"
+ }
+}

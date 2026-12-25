@@ -1,0 +1,11 @@
+{
+  "seed": 20261226,
+  "folds": 5,
+  "pool": {"benign_per_fold": 400000, "attack_per_tool_per_fold": 40000},
+  "train_rows": 200000, "tune_rows": 60000, "floor_per_family": 2000,
+  "few_labels": [200, 2000, 10000],
+  "false_alarm_rates": [0.01, 0.001],
+  "slow_down": [2, 5],
+  "attack_shares": [0.1, 0.01, 0.001],
+  "margin": 0.01
+}

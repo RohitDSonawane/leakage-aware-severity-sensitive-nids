@@ -1,0 +1,42 @@
+{
+ "Wednesday-14-02-2018.csv": {
+  "bytes": 3262583806,
+  "crc32": "af553b82"
+ },
+ "Friday-16-02-2018.csv": {
+  "bytes": 4211741805,
+  "crc32": "e9afc9aa"
+ },
+ "Tuesday-20-02-2018.csv": {
+  "bytes": 3431246090,
+  "crc32": "e0a48bbb"
+ },
+ "Wednesday-21-02-2018.csv": {
+  "bytes": 3952691068,
+  "crc32": "d485a089"
+ },
+ "Thursday-22-02-2018.csv": {
+  "bytes": 3473832504,
+  "crc32": "41f6b62e"
+ },
+ "Friday-23-02-2018.csv": {
+  "bytes": 3409376619,
+  "crc32": "04bf895f"
+ },
+ "Wednesday-28-02-2018.csv": {
+  "bytes": 3812223732,
+  "crc32": "2d1fc1d0"
+ },
+ "Thursday-01-03-2018.csv": {
+  "bytes": 3808397458,
+  "crc32": "c7b771ed"
+ },
+ "Thursday-15-02-2018.csv": {
+  "bytes": 2992535617,
+  "crc32": "8aec59d2"
+ },
+ "Friday-02-03-2018.csv": {
+  "bytes": 3689837784,
+  "crc32": "1ddc33bc"
+ }
+}

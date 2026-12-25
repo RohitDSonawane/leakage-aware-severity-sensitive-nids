@@ -1,0 +1,147 @@
+{
+ "rows": 63195145,
+ "kept": 2960641,
+ "non_finite_cells": 6,
+ "conversations": 50949049,
+ "kept_by_tool": {
+  "benign": 2000000,
+  "ddos hoic": 200000,
+  "ddos loic http": 200000,
+  "dos hulk": 200000,
+  "bot ares": 142921,
+  "ssh bruteforce": 94197,
+  "infiltration nmap portscan": 89374,
+  "dos goldeneye": 22560,
+  "dos slowloris": 8490,
+  "ddos loic udp": 2527,
+  "infiltration communication victim attacker": 204,
+  "web attack brute force": 131,
+  "web attack xss": 113,
+  "infiltration dropbox download": 85,
+  "web attack sql": 39
+ },
+ "all_by_tool": {
+  "benign": 59659723,
+  "ssh bruteforce": 94197,
+  "dos goldeneye": 22560,
+  "dos slowloris": 8490,
+  "dos hulk": 1803160,
+  "ddos loic http": 289328,
+  "ddos loic udp": 2527,
+  "ddos hoic": 1082293,
+  "web attack brute force": 131,
+  "web attack xss": 113,
+  "web attack sql": 39,
+  "infiltration nmap portscan": 89374,
+  "infiltration dropbox download": 85,
+  "infiltration communication victim attacker": 204,
+  "bot ares": 142921
+ },
+ "all_by_fold": {
+  "benign": [
+   11930055,
+   11926309,
+   11940393,
+   11925231,
+   11937735
+  ],
+  "web attack sql": [
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "infiltration dropbox download": [
+   15,
+   29,
+   16,
+   12,
+   13
+  ],
+  "web attack xss": [
+   23,
+   23,
+   23,
+   22,
+   22
+  ],
+  "web attack brute force": [
+   26,
+   26,
+   26,
+   26,
+   27
+  ],
+  "infiltration communication victim attacker": [
+   24,
+   19,
+   36,
+   1,
+   124
+  ],
+  "ddos loic udp": [
+   513,
+   551,
+   506,
+   470,
+   487
+  ],
+  "dos slowloris": [
+   1784,
+   1645,
+   1807,
+   1582,
+   1672
+  ],
+  "dos goldeneye": [
+   4518,
+   4515,
+   4513,
+   4527,
+   4487
+  ],
+  "infiltration nmap portscan": [
+   17844,
+   17968,
+   17903,
+   17865,
+   17794
+  ],
+  "ssh bruteforce": [
+   18847,
+   18837,
+   18819,
+   18832,
+   18862
+  ],
+  "bot ares": [
+   28583,
+   28616,
+   28588,
+   28562,
+   28572
+  ],
+  "ddos loic http": [
+   57873,
+   57942,
+   57845,
+   57883,
+   57785
+  ],
+  "ddos hoic": [
+   216486,
+   216451,
+   216466,
+   216417,
+   216473
+  ],
+  "dos hulk": [
+   362014,
+   360237,
+   360798,
+   360711,
+   359400
+  ]
+ }
+}
