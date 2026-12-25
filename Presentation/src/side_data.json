@@ -1,0 +1,147 @@
+{
+ "server_flows_O17L": {
+  "friday / BENIGN": 973,
+  "friday / Bot": 1962,
+  "thursday / BENIGN": 34,
+  "thursday / Infiltration": 36
+ },
+ "scan_rows_per_conv_O17L": {
+  "portscan": [
+   158930,
+   158676,
+   0.32
+  ]
+ },
+ "server_flows_R17": {
+  "friday / Botnet": 736,
+  "friday / Botnet - Attempted": 4067,
+  "thursday / Infiltration": 36,
+  "thursday / Infiltration - Attempted": 45
+ },
+ "scan_rows_per_conv_R17": {
+  "infiltration portscan": [
+   71767,
+   64743,
+   19.46
+  ],
+  "portscan": [
+   159066,
+   158611,
+   0.56
+  ]
+ },
+ "orig_bot_conversations": 1228,
+ "same_conversations_in_R17": {
+  "Botnet - Attempted": 1491,
+  "Botnet": 736,
+  "BENIGN": 2
+ },
+ "big_O17L_DoS": {
+  "all": 64.4,
+  "share_no_reply_bytes": 34.2,
+  "big_if_reply": 97.7,
+  "big_if_no_reply": 0.2,
+  "median_packets": 12.0
+ },
+ "big_O17L_DDoS": {
+  "all": 63.5,
+  "share_no_reply_bytes": 36.3,
+  "big_if_reply": 99.8,
+  "big_if_no_reply": 0.0,
+  "median_packets": 8.0
+ },
+ "big_R17_DoS": {
+  "all": 97.0,
+  "share_no_reply_bytes": 2.8,
+  "big_if_reply": 99.8,
+  "big_if_no_reply": 0.0,
+  "median_packets": 14.0
+ },
+ "big_R17_DDoS": {
+  "all": 100.0,
+  "share_no_reply_bytes": 0.0,
+  "big_if_reply": 100.0,
+  "big_if_no_reply": 0.0,
+  "median_packets": 13.0
+ },
+ "median_R17_ssh patator": {
+  "Flow Duration": 12122527.0,
+  "Total Fwd Packet": 22.0,
+  "Total Bwd packets": 33.0,
+  "Total Length of Fwd Packet": 2008.0,
+  "Total Length of Bwd Packet": 2745.0,
+  "Flow IAT Max": 2384663.0,
+  "Flow IAT Mean": 224332.71875
+ },
+ "median_R18_ssh bruteforce": {
+  "Flow Duration": 375297.0,
+  "Total Fwd Packet": 23.0,
+  "Total Bwd packets": 23.0,
+  "Total Length of Fwd Packet": 1928.0,
+  "Total Length of Bwd Packet": 2665.0,
+  "Flow IAT Max": 98657.0,
+  "Flow IAT Mean": 8314.9130859375
+ },
+ "median_R17_bot": {
+  "Flow Duration": 76684.0,
+  "Total Fwd Packet": 5.0,
+  "Total Bwd packets": 4.0,
+  "Total Length of Fwd Packet": 195.0,
+  "Total Length of Bwd Packet": 128.0,
+  "Flow IAT Max": 72995.5,
+  "Flow IAT Mean": 9265.0625
+ },
+ "median_R18_bot ares": {
+  "Flow Duration": 11791.0,
+  "Total Fwd Packet": 5.0,
+  "Total Bwd packets": 5.0,
+  "Total Length of Fwd Packet": 326.0,
+  "Total Length of Bwd Packet": 129.0,
+  "Flow IAT Max": 9952.0,
+  "Flow IAT Mean": 1308.6666259765625
+ },
+ "median_R17_dos hulk": {
+  "Flow Duration": 162984.0,
+  "Total Fwd Packet": 8.0,
+  "Total Bwd packets": 6.0,
+  "Total Length of Fwd Packet": 353.0,
+  "Total Length of Bwd Packet": 11595.0,
+  "Flow IAT Max": 135126.0,
+  "Flow IAT Mean": 12768.23046875
+ },
+ "median_R18_dos hulk": {
+  "Flow Duration": 138619.5,
+  "Total Fwd Packet": 5.0,
+  "Total Bwd packets": 5.0,
+  "Total Length of Fwd Packet": 351.0,
+  "Total Length of Bwd Packet": 935.0,
+  "Flow IAT Max": 55557.0,
+  "Flow IAT Mean": 15093.3671875
+ },
+ "median_R17_dos slowloris": {
+  "Flow Duration": 102629312.0,
+  "Total Fwd Packet": 5.0,
+  "Total Bwd packets": 3.0,
+  "Total Length of Fwd Packet": 247.0,
+  "Total Length of Bwd Packet": 0.0,
+  "Flow IAT Max": 51327540.0,
+  "Flow IAT Mean": 6414730.0
+ },
+ "median_R18_dos slowloris": {
+  "Flow Duration": 106905648.0,
+  "Total Fwd Packet": 14.0,
+  "Total Bwd packets": 3.0,
+  "Total Length of Fwd Packet": 2530.0,
+  "Total Length of Bwd Packet": 0.0,
+  "Flow IAT Max": 53247728.0,
+  "Flow IAT Mean": 6375406.5
+ },
+ "flood_flows_2018": {
+  "ddos hoic": 1082293,
+  "ddos loic http": 289328,
+  "ddos loic udp": 2527,
+  "dos goldeneye": 22560,
+  "dos hulk": 1803160,
+  "dos slowloris": 8490
+ }
+}
