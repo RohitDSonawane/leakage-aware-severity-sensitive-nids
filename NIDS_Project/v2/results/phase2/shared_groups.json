@@ -1,0 +1,26 @@
+{
+ "O17L_groups_also_in_R17_pct": {
+  "All": 99.915,
+  "Benign": 99.911,
+  "Bot": 100.0,
+  "Brute Force": 100.0,
+  "DDoS": 100.0,
+  "DoS": 100.0,
+  "Heartbleed": 100.0,
+  "Infiltration": 100.0,
+  "Port Scan": 99.921,
+  "Web Attack": 100.0
+ },
+ "R17_groups_also_in_O17L_pct": {
+  "All": 99.972,
+  "Benign": 99.974,
+  "Bot": 100.0,
+  "Brute Force": 100.0,
+  "DDoS": 100.0,
+  "DoS": 100.0,
+  "Heartbleed": 100.0,
+  "Infiltration": 100.0,
+  "Port Scan": 99.948,
+  "Web Attack": 100.0
+ }
+}

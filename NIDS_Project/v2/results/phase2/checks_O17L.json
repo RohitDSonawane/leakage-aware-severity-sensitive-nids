@@ -1,0 +1,145 @@
+{
+ "dataset": "O17L",
+ "published_vs_ours": {
+  "Benign": [
+   2273097,
+   2273097
+  ],
+  "DoS": [
+   252661,
+   252661
+  ],
+  "Port Scan": [
+   158930,
+   158930
+  ],
+  "DDoS": [
+   128027,
+   128027
+  ],
+  "Brute Force": [
+   13835,
+   13835
+  ],
+  "Web Attack": [
+   2180,
+   2180
+  ],
+  "Bot": [
+   1966,
+   1966
+  ],
+  "Infiltration": [
+   36,
+   36
+  ],
+  "Heartbleed": [
+   11,
+   11
+  ]
+ },
+ "mismatches": {},
+ "conversation_structure": {
+  "Benign": {
+   "flows": 2273097,
+   "conversations": 1143748,
+   "largest": 246,
+   "gap_seconds_median": 4.32,
+   "share_of_gaps_over_1s_pct": 53.9,
+   "share_of_gaps_over_60s_pct": 42.5,
+   "distinct_feature_twins": 1897962,
+   "rows_sharing_a_twin_pct": 20.41
+  },
+  "Bot": {
+   "flows": 1966,
+   "conversations": 1228,
+   "largest": 2,
+   "gap_seconds_median": -0.08,
+   "share_of_gaps_over_1s_pct": 0.3,
+   "share_of_gaps_over_60s_pct": 0.0,
+   "distinct_feature_twins": 1441,
+   "rows_sharing_a_twin_pct": 31.94
+  },
+  "Brute Force": {
+   "flows": 13835,
+   "conversations": 6970,
+   "largest": 3,
+   "gap_seconds_median": -0.0,
+   "share_of_gaps_over_1s_pct": 17.2,
+   "share_of_gaps_over_60s_pct": 0.3,
+   "distinct_feature_twins": 9152,
+   "rows_sharing_a_twin_pct": 38.19
+  },
+  "DDoS": {
+   "flows": 128027,
+   "conversations": 45392,
+   "largest": 8,
+   "gap_seconds_median": -0.2,
+   "share_of_gaps_over_1s_pct": 34.4,
+   "share_of_gaps_over_60s_pct": 22.1,
+   "distinct_feature_twins": 128016,
+   "rows_sharing_a_twin_pct": 0.02
+  },
+  "DoS": {
+   "flows": 252661,
+   "conversations": 14118,
+   "largest": 30,
+   "gap_seconds_median": -0.0,
+   "share_of_gaps_over_1s_pct": 42.0,
+   "share_of_gaps_over_60s_pct": 7.6,
+   "distinct_feature_twins": 193748,
+   "rows_sharing_a_twin_pct": 23.91
+  },
+  "Heartbleed": {
+   "flows": 11,
+   "conversations": 1,
+   "largest": 11,
+   "gap_seconds_median": 0.74,
+   "share_of_gaps_over_1s_pct": 0.0,
+   "share_of_gaps_over_60s_pct": 0.0,
+   "distinct_feature_twins": 11,
+   "rows_sharing_a_twin_pct": 0.0
+  },
+  "Infiltration": {
+   "flows": 36,
+   "conversations": 6,
+   "largest": 18,
+   "gap_seconds_median": 35.32,
+   "share_of_gaps_over_1s_pct": 73.3,
+   "share_of_gaps_over_60s_pct": 40.0,
+   "distinct_feature_twins": 36,
+   "rows_sharing_a_twin_pct": 0.0
+  },
+  "Port Scan": {
+   "flows": 158930,
+   "conversations": 158676,
+   "largest": 6,
+   "gap_seconds_median": 180.0,
+   "share_of_gaps_over_1s_pct": 76.3,
+   "share_of_gaps_over_60s_pct": 74.7,
+   "distinct_feature_twins": 1958,
+   "rows_sharing_a_twin_pct": 98.99
+  },
+  "Web Attack": {
+   "flows": 2180,
+   "conversations": 2000,
+   "largest": 3,
+   "gap_seconds_median": -7.55,
+   "share_of_gaps_over_1s_pct": 33.3,
+   "share_of_gaps_over_60s_pct": 2.8,
+   "distinct_feature_twins": 2143,
+   "rows_sharing_a_twin_pct": 2.84
+  }
+ },
+ "mixed_conversations": {
+  "Benign + DDoS": 19913,
+  "Benign + DoS": 5173,
+  "Benign + Web Attack": 1833,
+  "Benign + Brute Force": 1600,
+  "Benign + DDoS + Port Scan": 146,
+  "Benign + Port Scan": 123,
+  "DDoS + Port Scan": 118,
+  "Benign + Bot": 7,
+  "Benign + Heartbleed": 1
+ }
+}

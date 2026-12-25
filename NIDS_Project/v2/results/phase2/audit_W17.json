@@ -1,0 +1,200 @@
+{
+ "dataset": "W17",
+ "rows": 2100814,
+ "columns": 84,
+ "features": 78,
+ "rows_by_file": {
+  "Friday-WorkingHours": 547915,
+  "Wednesday-WorkingHours": 496779,
+  "Monday-WorkingHours": 371749,
+  "Thursday-WorkingHours": 362368,
+  "Tuesday-WorkingHours": 322003
+ },
+ "labels": {
+  "BENIGN": 1657693,
+  "PortScan": 159151,
+  "DoS Hulk": 158469,
+  "DDoS": 95123,
+  "DoS GoldenEye": 7567,
+  "DoS slowloris": 4001,
+  "FTP-Patator": 3973,
+  "DoS Slowhttptest - Attempted": 3369,
+  "SSH-Patator": 2980,
+  "DoS Slowhttptest": 1742,
+  "DoS slowloris - Attempted": 1731,
+  "Bot - Attempted": 1470,
+  "Web Attack - Brute Force - Attempted": 1214,
+  "Bot": 738,
+  "Web Attack - XSS - Attempted": 652,
+  "DoS Hulk - Attempted": 593,
+  "Web Attack - Brute Force": 151,
+  "DoS GoldenEye - Attempted": 80,
+  "Infiltration": 32,
+  "Web Attack - XSS": 27,
+  "Infiltration - Attempted": 16,
+  "Web Attack - Sql Injection": 12,
+  "FTP-Patator - Attempted": 11,
+  "Heartbleed": 11,
+  "SSH-Patator - Attempted": 8
+ },
+ "attempted": {
+  "by_label_suffix": 9144,
+  "by_category_column": 9144,
+  "disagree": 0,
+  "categories": null
+ },
+ "families_attempted_as_benign": {
+  "Benign": 1666837,
+  "DoS": 171779,
+  "Port Scan": 159151,
+  "DDoS": 95123,
+  "Brute Force": 6953,
+  "Bot": 738,
+  "Web Attack": 190,
+  "Infiltration": 32,
+  "Heartbleed": 11
+ },
+ "families_attempted_removed": {
+  "Benign": 1657693,
+  "DoS": 171779,
+  "Port Scan": 159151,
+  "DDoS": 95123,
+  "Brute Force": 6953,
+  "Bot": 738,
+  "Web Attack": 190,
+  "Infiltration": 32,
+  "Heartbleed": 11
+ },
+ "nonfinite": {
+  "rows": 793,
+  "missing_cells": {
+   "Flow Bytes/s": 602,
+   "Flow IAT Mean": 252,
+   "Flow IAT Std": 252,
+   "Flow IAT Max": 252,
+   "Flow IAT Min": 252
+  },
+  "infinite_cells": {
+   "Flow Bytes/s": 191,
+   "Flow Packets/s": 793
+  },
+  "rows_by_family": {
+   "Benign": 665,
+   "Port Scan": 128
+  }
+ },
+ "repeated_rows": {
+  "features_and_label": 259258,
+  "features_only": 264192,
+  "features_without_port_and_label": 385994,
+  "pct_features_and_label_by_family": {
+   "Benign": 11.42,
+   "Bot": 0.0,
+   "Brute Force": 0.0,
+   "DDoS": 0.0,
+   "DoS": 0.24,
+   "Heartbleed": 0.0,
+   "Infiltration": 0.0,
+   "Port Scan": 43.0,
+   "Web Attack": 0.0
+  },
+  "distinct_rows_by_family": {
+   "Benign": 1476436,
+   "Bot": 738,
+   "Brute Force": 6953,
+   "DDoS": 95123,
+   "DoS": 171363,
+   "Heartbleed": 11,
+   "Infiltration": 32,
+   "Port Scan": 90710,
+   "Web Attack": 190
+  }
+ },
+ "conflicting_labels": {
+  "raw_label": {
+   "vectors": 4934,
+   "rows": 17189
+  },
+  "family_attempted_as_benign": {
+   "vectors": 4338,
+   "rows": 14014
+  },
+  "family_attempted_removed": {
+   "vectors": 4338,
+   "rows": 14014
+  },
+  "without_port_family_attempted_as_benign": {
+   "vectors": 113,
+   "rows": 91181
+  }
+ },
+ "max_packet_payload_over_1514_pct": {
+  "Benign": 11.98,
+  "Bot": 7.05,
+  "Brute Force": 0.0,
+  "DDoS": 99.98,
+  "DoS": 96.88,
+  "Heartbleed": 100.0,
+  "Infiltration": 0.0,
+  "Port Scan": 0.05,
+  "Web Attack": 22.11
+ },
+ "max_packet_payload_over_1460_pct": {
+  "Benign": 12.57,
+  "Bot": 7.05,
+  "Brute Force": 0.0,
+  "DDoS": 99.98,
+  "DoS": 96.88,
+  "Heartbleed": 100.0,
+  "Infiltration": 0.0,
+  "Port Scan": 0.05,
+  "Web Attack": 22.11
+ },
+ "conversations": {
+  "definition": "same day, protocol and address:port pair in either direction",
+  "total": 1343120,
+  "with_more_than_one_flow": 217668,
+  "rows_in_those": 975362,
+  "by_family": {
+   "Benign": 1123244,
+   "Bot": 738,
+   "Brute Force": 6952,
+   "DDoS": 45146,
+   "DoS": 14116,
+   "Heartbleed": 1,
+   "Infiltration": 5,
+   "Port Scan": 158717,
+   "Web Attack": 190
+  },
+  "with_more_than_one_family": 5989
+ },
+ "timestamps": {
+  "Friday-WorkingHours": {
+   "first": "07/07/2017 01:59:50 PM",
+   "last": "07/07/2017 10:02:40 PM",
+   "empty": 0
+  },
+  "Monday-WorkingHours": {
+   "first": "03/07/2017 01:55:58 PM",
+   "last": "03/07/2017 10:01:34 PM",
+   "empty": 0
+  },
+  "Thursday-WorkingHours": {
+   "first": "06/07/2017 01:59:00 PM",
+   "last": "06/07/2017 10:04:36 PM",
+   "empty": 0
+  },
+  "Tuesday-WorkingHours": {
+   "first": "04/07/2017 01:53:44 PM",
+   "last": "04/07/2017 10:00:30 PM",
+   "empty": 0
+  },
+  "Wednesday-WorkingHours": {
+   "first": "05/07/2017 01:42:42 PM",
+   "last": "05/07/2017 10:10:14 PM",
+   "empty": 0
+  }
+ },
+ "peak_memory_gb": 2.48,
+ "seconds": 58.1
+}

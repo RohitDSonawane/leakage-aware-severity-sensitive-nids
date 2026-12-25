@@ -1,0 +1,38 @@
+{
+  "O17": {
+    "name": "CICIDS2017 MachineLearningCSV (original release)",
+    "source": "https://www.unb.ca/cic/datasets/ids-2017.html",
+    "folder": "../data/raw"
+  },
+  "R17": {
+    "name": "Improved CICIDS2017, CNS-2022 release",
+    "source": "https://intrusion-detection.distrinet-research.be/CNS2022/Datasets/CICIDS2017_improved.zip",
+    "zip": "data/raw/R17/CICIDS2017_improved.zip",
+    "bytes": 343549013,
+    "sha256": "97fdb91d339e2d8cf5627f981b831e5e7e400b981c58181c451a38fd03c48883"
+  },
+  "W17": {
+    "name": "Improved CICIDS2017, WTMC-2021 release",
+    "source": "https://intrusion-detection.distrinet-research.be/WTMC2021/Dataset/dataset.zip",
+    "zip": "data/raw/W17/dataset.zip",
+    "bytes": 333841436,
+    "sha256": "4d535da19795d85376ae1397d161329e3b06fc47d9a5a68cd9be2cd7ecee0f2a"
+  },
+  "O17L": {
+    "name": "CICIDS2017 GeneratedLabelledFlows (original release with IPs)",
+    "source": "https://www.unb.ca/cic/datasets/ids-2017.html",
+    "zip": "data/raw/017/GeneratedLabelledFlows.zip",
+    "bytes": 283876488,
+    "sha256": "7bdbef286f8893f31c6db12105fa097fa5c2dcc6733179037a08129d150ea27a"
+  },
+  "R18": {
+    "name": "Improved CSE-CIC-IDS2018, CNS-2022 release",
+    "source": "https://intrusion-detection.distrinet-research.be/CNS2022/Datasets/CSECICIDS2018_improved.zip",
+    "downloaded_from": "https://www.kaggle.com/api/v1/datasets/download/ernie55ernie/improved-cicids2017-and-csecicids2018",
+    "note": "Kaggle copy, used because the official server was too slow. Names, sizes and CRC-32 of the ten 2018 files equal those in the official zip (results/phase6/official_r18_files.json).",
+    "zip": "data/raw/R18/archive.zip",
+    "folder_in_zip": "CSECICIDS2018_improved/",
+    "bytes": 10985642855,
+    "sha256": "a61ac79bf1092574076bd3721bc493f9a5c14ef33cdf31e9dfda1c83d2dacf23"
+  }
+}

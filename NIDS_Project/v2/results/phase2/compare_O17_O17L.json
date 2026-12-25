@@ -1,0 +1,181 @@
+{
+ "files": {
+  "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX": {
+   "rows_O17L": 225745,
+   "rows_O17": 225745,
+   "columns_compared": 79,
+   "differing_cells": 0,
+   "max_relative_difference": 0.0,
+   "first": "2017-07-07 15:30:00",
+   "last": "2017-07-07 17:02:00",
+   "with_seconds_pct": 0.0,
+   "flows_by_hour": {
+    "15": 52500,
+    "16": 171693,
+    "17": 1552
+   }
+  },
+  "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX": {
+   "rows_O17L": 286467,
+   "rows_O17": 286467,
+   "columns_compared": 79,
+   "differing_cells": 0,
+   "max_relative_difference": 0.0,
+   "first": "2017-07-07 13:00:00",
+   "last": "2017-07-07 15:29:00",
+   "with_seconds_pct": 0.0,
+   "flows_by_hour": {
+    "13": 43037,
+    "14": 191591,
+    "15": 51839
+   }
+  },
+  "Friday-WorkingHours-Morning.pcap_ISCX": {
+   "rows_O17L": 191033,
+   "rows_O17": 191033,
+   "columns_compared": 79,
+   "differing_cells": 0,
+   "max_relative_difference": 0.0,
+   "first": "2017-07-07 08:59:00",
+   "last": "2017-07-07 12:59:00",
+   "with_seconds_pct": 0.0,
+   "flows_by_hour": {
+    "8": 2,
+    "9": 49983,
+    "10": 71574,
+    "11": 55425,
+    "12": 14049
+   }
+  },
+  "Monday-WorkingHours.pcap_ISCX": {
+   "rows_O17L": 529918,
+   "rows_O17": 529918,
+   "columns_compared": 79,
+   "differing_cells": 4605484,
+   "max_relative_difference": 5.181606322072943e-09,
+   "first": "2017-07-03 08:55:58",
+   "last": "2017-07-03 17:01:34",
+   "with_seconds_pct": 100.0,
+   "flows_by_hour": {
+    "8": 809,
+    "9": 74418,
+    "10": 85079,
+    "11": 88872,
+    "12": 57941,
+    "13": 57600,
+    "14": 48567,
+    "15": 48916,
+    "16": 65875,
+    "17": 1841
+   }
+  },
+  "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX": {
+   "rows_O17L": 288602,
+   "rows_O17": 288602,
+   "columns_compared": 79,
+   "differing_cells": 0,
+   "max_relative_difference": 0.0,
+   "first": "2017-07-06 13:00:00",
+   "last": "2017-07-06 17:04:00",
+   "with_seconds_pct": 0.0,
+   "flows_by_hour": {
+    "13": 50104,
+    "14": 57695,
+    "15": 129511,
+    "16": 48825,
+    "17": 2467
+   }
+  },
+  "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX": {
+   "rows_O17L": 170366,
+   "rows_O17": 170366,
+   "columns_compared": 79,
+   "differing_cells": 0,
+   "max_relative_difference": 0.0,
+   "first": "2017-07-06 08:59:00",
+   "last": "2017-07-06 12:59:00",
+   "with_seconds_pct": 0.0,
+   "flows_by_hour": {
+    "8": 6,
+    "9": 62318,
+    "10": 45814,
+    "11": 42676,
+    "12": 19552
+   }
+  },
+  "Tuesday-WorkingHours.pcap_ISCX": {
+   "rows_O17L": 445909,
+   "rows_O17": 445909,
+   "columns_compared": 79,
+   "differing_cells": 0,
+   "max_relative_difference": 0.0,
+   "first": "2017-07-04 08:53:00",
+   "last": "2017-07-04 17:00:00",
+   "with_seconds_pct": 0.0,
+   "flows_by_hour": {
+    "8": 1683,
+    "9": 89694,
+    "10": 58516,
+    "11": 57171,
+    "12": 18079,
+    "13": 36801,
+    "14": 72649,
+    "15": 48144,
+    "16": 63007,
+    "17": 165
+   }
+  },
+  "Wednesday-workingHours.pcap_ISCX": {
+   "rows_O17L": 692703,
+   "rows_O17": 692703,
+   "columns_compared": 79,
+   "differing_cells": 0,
+   "max_relative_difference": 0.0,
+   "first": "2017-07-05 08:42:00",
+   "last": "2017-07-05 17:10:00",
+   "with_seconds_pct": 0.0,
+   "flows_by_hour": {
+    "8": 14107,
+    "9": 54304,
+    "10": 301876,
+    "11": 71086,
+    "12": 23993,
+    "13": 48902,
+    "14": 63868,
+    "15": 66142,
+    "16": 44878,
+    "17": 3547
+   }
+  }
+ },
+ "differing_cells_by_column": {
+  "Fwd Packet Length Mean": 102619,
+  "Fwd Packet Length Std": 179628,
+  "Bwd Packet Length Mean": 77255,
+  "Bwd Packet Length Std": 134413,
+  "Flow Bytes/s": 433688,
+  "Flow Packets/s": 501533,
+  "Flow IAT Mean": 219474,
+  "Flow IAT Std": 332641,
+  "Fwd IAT Mean": 98215,
+  "Fwd IAT Std": 169547,
+  "Bwd IAT Mean": 76347,
+  "Bwd IAT Std": 130803,
+  "Fwd Packets/s": 504234,
+  "Bwd Packets/s": 443662,
+  "Packet Length Mean": 191636,
+  "Packet Length Std": 392728,
+  "Packet Length Variance": 224843,
+  "Average Packet Size": 111975,
+  "Avg Fwd Segment Size": 83441,
+  "Avg Bwd Segment Size": 66267,
+  "Active Mean": 24062,
+  "Active Std": 41226,
+  "Idle Mean": 23223,
+  "Idle Std": 42024
+ },
+ "O17L_without_protocol": {
+  "repeated_rows": 308151,
+  "conflicting_vectors": 697
+ }
+}

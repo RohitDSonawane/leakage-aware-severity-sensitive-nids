@@ -1,0 +1,204 @@
+{
+ "dataset": "R17",
+ "rows": 2099976,
+ "columns": 91,
+ "features": 83,
+ "rows_by_file": {
+  "friday": 547557,
+  "wednesday": 496641,
+  "monday": 371624,
+  "thursday": 362076,
+  "tuesday": 322078
+ },
+ "labels": {
+  "BENIGN": 1582566,
+  "Portscan": 159066,
+  "DoS Hulk": 158468,
+  "DDoS": 95144,
+  "Infiltration - Portscan": 71767,
+  "DoS GoldenEye": 7567,
+  "Botnet - Attempted": 4067,
+  "FTP-Patator": 3972,
+  "DoS Slowloris": 3859,
+  "DoS Slowhttptest - Attempted": 3368,
+  "SSH-Patator": 2961,
+  "DoS Slowloris - Attempted": 1847,
+  "DoS Slowhttptest": 1740,
+  "Web Attack - Brute Force - Attempted": 1292,
+  "Botnet": 736,
+  "Web Attack - XSS - Attempted": 655,
+  "DoS Hulk - Attempted": 581,
+  "DoS GoldenEye - Attempted": 80,
+  "Web Attack - Brute Force": 73,
+  "Infiltration - Attempted": 45,
+  "Infiltration": 36,
+  "SSH-Patator - Attempted": 27,
+  "Web Attack - XSS": 18,
+  "Web Attack - SQL Injection": 13,
+  "FTP-Patator - Attempted": 12,
+  "Heartbleed": 11,
+  "Web Attack - SQL Injection - Attempted": 5
+ },
+ "attempted": {
+  "by_label_suffix": 11979,
+  "by_category_column": 11979,
+  "disagree": 0,
+  "categories": {
+   "-1.0": 2087997,
+   "0.0": 4845,
+   "1.0": 4067,
+   "6.0": 2804,
+   "5.0": 138,
+   "4.0": 75,
+   "3.0": 27,
+   "2.0": 23
+  }
+ },
+ "families_attempted_as_benign": {
+  "Benign": 1594545,
+  "Port Scan": 230833,
+  "DoS": 171634,
+  "DDoS": 95144,
+  "Brute Force": 6933,
+  "Bot": 736,
+  "Web Attack": 104,
+  "Infiltration": 36,
+  "Heartbleed": 11
+ },
+ "families_attempted_removed": {
+  "Benign": 1582566,
+  "Port Scan": 230833,
+  "DoS": 171634,
+  "DDoS": 95144,
+  "Brute Force": 6933,
+  "Bot": 736,
+  "Web Attack": 104,
+  "Infiltration": 36,
+  "Heartbleed": 11
+ },
+ "nonfinite": {
+  "rows": 5,
+  "missing_cells": {},
+  "infinite_cells": {
+   "Flow Bytes/s": 5,
+   "Flow Packets/s": 5
+  },
+  "rows_by_family": {
+   "Benign": 5
+  }
+ },
+ "repeated_rows": {
+  "features_and_label": 258629,
+  "features_only": 263004,
+  "features_without_port_and_label": 384633,
+  "pct_features_and_label_by_family": {
+   "Benign": 10.01,
+   "Bot": 0.0,
+   "Brute Force": 0.0,
+   "DDoS": 0.0,
+   "DoS": 0.0,
+   "Heartbleed": 0.0,
+   "Infiltration": 0.0,
+   "Port Scan": 42.9,
+   "Web Attack": 0.0
+  },
+  "distinct_rows_by_family": {
+   "Benign": 1434950,
+   "Bot": 736,
+   "Brute Force": 6933,
+   "DDoS": 95144,
+   "DoS": 171634,
+   "Heartbleed": 11,
+   "Infiltration": 36,
+   "Port Scan": 131799,
+   "Web Attack": 104
+  }
+ },
+ "conflicting_labels": {
+  "raw_label": {
+   "vectors": 4375,
+   "rows": 14140
+  },
+  "family_attempted_as_benign": {
+   "vectors": 7,
+   "rows": 22
+  },
+  "family_attempted_removed": {
+   "vectors": 7,
+   "rows": 22
+  },
+  "without_port_family_attempted_as_benign": {
+   "vectors": 14,
+   "rows": 2678
+  }
+ },
+ "max_packet_payload_over_1514_pct": {
+  "Benign": 12.52,
+  "Bot": 7.07,
+  "Brute Force": 0.0,
+  "DDoS": 99.98,
+  "DoS": 96.96,
+  "Heartbleed": 100.0,
+  "Infiltration": 5.56,
+  "Port Scan": 0.05,
+  "Web Attack": 30.77
+ },
+ "max_packet_payload_over_1460_pct": {
+  "Benign": 13.14,
+  "Bot": 7.07,
+  "Brute Force": 0.0,
+  "DDoS": 99.98,
+  "DoS": 96.96,
+  "Heartbleed": 100.0,
+  "Infiltration": 5.56,
+  "Port Scan": 0.05,
+  "Web Attack": 30.77
+ },
+ "conversations": {
+  "definition": "same day, protocol and address:port pair in either direction",
+  "total": 1342318,
+  "with_more_than_one_flow": 217640,
+  "rows_in_those": 975298,
+  "by_family": {
+   "Benign": 1058133,
+   "Bot": 736,
+   "Brute Force": 6932,
+   "DDoS": 45160,
+   "DoS": 14116,
+   "Heartbleed": 1,
+   "Infiltration": 6,
+   "Port Scan": 223354,
+   "Web Attack": 104
+  },
+  "with_more_than_one_family": 6224
+ },
+ "timestamps": {
+  "friday": {
+   "first": "2017-07-07 11:59:50.315195",
+   "last": "2017-07-07 20:02:40.977798",
+   "empty": 0
+  },
+  "monday": {
+   "first": "2017-07-03 11:55:58.598308",
+   "last": "2017-07-03 20:01:34.352593",
+   "empty": 0
+  },
+  "thursday": {
+   "first": "2017-07-06 11:59:00.490140",
+   "last": "2017-07-06 20:04:36.513760",
+   "empty": 0
+  },
+  "tuesday": {
+   "first": "2017-07-04 11:53:44.398274",
+   "last": "2017-07-04 20:00:30.041663",
+   "empty": 0
+  },
+  "wednesday": {
+   "first": "2017-07-05 11:42:42.084372",
+   "last": "2017-07-05 20:10:14.557249",
+   "empty": 0
+  }
+ },
+ "peak_memory_gb": 2.6,
+ "seconds": 55.5
+}

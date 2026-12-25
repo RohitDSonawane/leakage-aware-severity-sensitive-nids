@@ -1,0 +1,8 @@
+# Large files that the scripts can rebuild
+/data/
+__pycache__/
+# Saved search states of the genetic algorithm (results are in the .json files beside them)
+*.pkl
+*.damaged
+# Keep the record of every time a test part was opened
+!results/**/test_openings.log

@@ -1,0 +1,86 @@
+{
+ "O17L": {
+  "DoS": {
+   "groups": 14118,
+   "attack_flows": 252661,
+   "other_flows_in_groups": 6789,
+   "duration_s_quartiles": [
+    0.0,
+    84.56,
+    98.63
+   ],
+   "duration_over_60s_pct": 58.9,
+   "longest_silence_over_60s_pct": 57.0,
+   "packets_quartiles": [
+    3.0,
+    12.0,
+    13.0
+   ],
+   "packets_3_or_fewer_pct": 26.9,
+   "packets_total_in_groups": 2433810,
+   "median_flows_per_group": 18.0
+  },
+  "DDoS": {
+   "groups": 45392,
+   "attack_flows": 128027,
+   "other_flows_in_groups": 31492,
+   "duration_s_quartiles": [
+    0.61,
+    1.88,
+    9.39
+   ],
+   "duration_over_60s_pct": 16.8,
+   "longest_silence_over_60s_pct": 16.6,
+   "packets_quartiles": [
+    5.0,
+    8.0,
+    9.0
+   ],
+   "packets_3_or_fewer_pct": 0.2,
+   "packets_total_in_groups": 1281018,
+   "median_flows_per_group": 2.0
+  }
+ },
+ "W17": {
+  "DoS": {
+   "groups": 14116,
+   "attack_flows": 171779,
+   "other_flows_in_groups": 5853,
+   "duration_s_quartiles": [
+    0.09,
+    0.16,
+    0.37
+   ],
+   "duration_over_60s_pct": 3.2,
+   "longest_silence_over_60s_pct": 1.9,
+   "packets_quartiles": [
+    13.0,
+    14.0,
+    15.0
+   ],
+   "packets_3_or_fewer_pct": 0.3,
+   "packets_total_in_groups": 2440427,
+   "median_flows_per_group": 12.0
+  },
+  "DDoS": {
+   "groups": 45146,
+   "attack_flows": 95123,
+   "other_flows_in_groups": 501,
+   "duration_s_quartiles": [
+    3.86,
+    6.52,
+    9.73
+   ],
+   "duration_over_60s_pct": 0.0,
+   "longest_silence_over_60s_pct": 0.0,
+   "packets_quartiles": [
+    12.0,
+    13.0,
+    14.0
+   ],
+   "packets_3_or_fewer_pct": 0.0,
+   "packets_total_in_groups": 1278161,
+   "median_flows_per_group": 1.0
+  }
+ }
+}
