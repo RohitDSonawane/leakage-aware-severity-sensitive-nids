@@ -1,0 +1,18 @@
+{
+ "frozen_at": "2026-12-24T23:29:09",
+ "sha256": {
+  "configs/transfer.json": "42b8d06bce7b05f12d9e8ff42bb89bc1bf5f54cae97be023ae38ecf143c958fb",
+  "configs/experiments.json": "6d13d4c8ab89ba0b18555a9f24d60303e7eab252804bd7bb34cf8bc07f26e5e4",
+  "src/experiments/core.py": "f95b22283e67ce6f43530cd6fb334796786a01289ef3289c2a2daca0669fc538",
+  "src/transfer/core6.py": "d47c1ba66a8517ffc96605646bbd300258519203a1e68a721938a13205cf5c00",
+  "src/transfer/adapt.py": "7b931a06003f5035a6038c733a8f2436aa737125901c7857c68b27b4b8ddd8c7",
+  "src/transfer/run6.py": "55c063a0d7bbadb330d56fb4ff593b35825e7e0c90cac2e69b5f8349927ccfa4",
+  "src/transfer/run6b.py": "21489c304be67e9d0833670d6b145fa65fedeeaa04509015b38f314cc6484538",
+  "src/transfer/final6b.py": "2a7766e035e56e26b9eefbeb36a7d5eeee185a03599fce37a6b979a1400c4b80",
+  "src/transfer/analyse6b.py": "052d32d422ed3bdb5371e82ec24d52114bd529bed838e88616d0dbb1660a81ed",
+  "reports/Phase6B_Design.md": "af1d50c36bce49813035fe9deec00f738cf4d33824fb9207bcd06f9884dca9dc",
+  "results/phase6b/choice.json": "0c2440037b90726de9cd26a388cfa2952acbacbc33e1627a3e289d216a576ba7",
+  "data/splits/R18_pool.parquet": "518c29a9c5ce0f5df0aae86de49527859b2c5caa47f340667b24c503901765d3",
+  "data/matrix/R18.npy": "84da95e186b90e2d91ac57b7deec91792bde0a46bc561360c9c3c35b07043010"
+ }
+}

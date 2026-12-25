@@ -1,0 +1,98 @@
+{
+ "A": {
+  "mean": {
+   "random": 75.47,
+   "cluster": 83.52,
+   "unsure": 81.24,
+   "cluster+unsure": 81.11
+  },
+  "cells": {
+   "R17->R18 RF/200/random": 55.3,
+   "R17->R18 RF/200/cluster": 77.6,
+   "R17->R18 RF/200/unsure": 60.9,
+   "R17->R18 RF/200/cluster+unsure": 58.5,
+   "R17->R18 RF/2000/random": 86.5,
+   "R17->R18 RF/2000/cluster": 87.0,
+   "R17->R18 RF/2000/unsure": 90.1,
+   "R17->R18 RF/2000/cluster+unsure": 90.2,
+   "R17->R18 GB/200/random": 66.1,
+   "R17->R18 GB/200/cluster": 77.7,
+   "R17->R18 GB/200/unsure": 72.4,
+   "R17->R18 GB/200/cluster+unsure": 72.5,
+   "R17->R18 GB/2000/random": 80.2,
+   "R17->R18 GB/2000/cluster": 81.7,
+   "R17->R18 GB/2000/unsure": 88.9,
+   "R17->R18 GB/2000/cluster+unsure": 88.6,
+   "R18->R17 RF/200/random": 67.7,
+   "R18->R17 RF/200/cluster": 78.7,
+   "R18->R17 RF/200/unsure": 70.9,
+   "R18->R17 RF/200/cluster+unsure": 67.7,
+   "R18->R17 RF/2000/random": 88.2,
+   "R18->R17 RF/2000/cluster": 96.1,
+   "R18->R17 RF/2000/unsure": 96.7,
+   "R18->R17 RF/2000/cluster+unsure": 97.1,
+   "R18->R17 GB/200/random": 78.2,
+   "R18->R17 GB/200/cluster": 77.7,
+   "R18->R17 GB/200/unsure": 75.0,
+   "R18->R17 GB/200/cluster+unsure": 77.0,
+   "R18->R17 GB/2000/random": 81.6,
+   "R18->R17 GB/2000/cluster": 91.6,
+   "R18->R17 GB/2000/unsure": 95.1,
+   "R18->R17 GB/2000/cluster+unsure": 97.2
+  },
+  "baseline": 75.47,
+  "best": "cluster",
+  "gain": 8.05,
+  "goes_to_test": true
+ },
+ "B": {
+  "mean": {
+   "none": 37.51,
+   "rank": 17.88,
+   "scale": 15.63
+  },
+  "cells": {
+   "R17->R18 RF/none": 27.1,
+   "R17->R18 GB/none": 29.0,
+   "R17->R18 RF/rank": 22.6,
+   "R17->R18 GB/rank": 14.0,
+   "R17->R18 RF/scale": 16.1,
+   "R17->R18 GB/scale": 13.9,
+   "R18->R17 RF/none": 39.7,
+   "R18->R17 GB/none": 54.2,
+   "R18->R17 RF/rank": 20.2,
+   "R18->R17 GB/rank": 14.8,
+   "R18->R17 RF/scale": 13.6,
+   "R18->R17 GB/scale": 18.9
+  },
+  "baseline": 37.51,
+  "best": "rank",
+  "gain": -19.63,
+  "goes_to_test": false
+ },
+ "C": {
+  "mean": {
+   "RF": 51.34,
+   "GB": 40.34,
+   "forest": 1.51,
+   "pca": 10.85,
+   "near": 48.01
+  },
+  "cells": {
+   "R17->R18 RF": 67.7,
+   "R17->R18 GB": 25.9,
+   "R17->R18 forest": 0.9,
+   "R17->R18 pca": 13.2,
+   "R17->R18 near": 29.5,
+   "R18->R17 RF": 35.0,
+   "R18->R17 GB": 54.8,
+   "R18->R17 forest": 2.2,
+   "R18->R17 pca": 8.5,
+   "R18->R17 near": 66.5
+  },
+  "baseline": 51.34,
+  "best": "near",
+  "gain": -3.33,
+  "goes_to_test": false
+ }
+}
