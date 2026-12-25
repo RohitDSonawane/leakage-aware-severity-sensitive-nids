@@ -2,6 +2,8 @@
 
 Working documentation for an undergraduate dissertation on a Machine Learning-based Network Intrusion Detection System (NIDS) using the CICIDS2017 dataset.
 
+These chapters describe **version 1** (Stages A to E). Version 2 is described in [`NIDS_Project/v2/README.md`](../NIDS_Project/v2/README.md) and its reports.
+
 ---
 
 ## Recommended Document Reading Order

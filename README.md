@@ -156,7 +156,7 @@ The weights are our own ordinal judgement and have not been validated by practit
 ```
 .
 ├── Documents/                     ← Literature, dataset and methodology chapters (01–08)
-├── Implementation_Plan/           ← Formal implementation specs for each stage (Stages A–E)
+├── Implementation_Plan/           ← Version 1 specs (Stages A–E) and the version 2 master plan
 ├── NIDS_Project/
 │   ├── scripts/                   ← 28 pipeline scripts (Stages A–E) and 2 survey scripts
 │   ├── data/
@@ -168,7 +168,10 @@ The weights are our own ordinal judgement and have not been validated by practit
 │   │   ├── stage_c/               ← Partition audit, reproducibility manifest
 │   │   ├── stage_d/               ← Benchmark reports + frozen model (71 MB)
 │   │   └── stage_e/               ← Severity reports and cost matrices
-│   └── logs/
+│   ├── notebooks/                 ← Stage B calibration notebooks
+│   ├── logs/                      ← Run logs (not committed)
+│   └── v2/                        ← Version 2: repaired data, fair splits, second network (see its README)
+├── Presentation/                  ← Slides explaining the whole project, one HTML file
 ├── requirements.txt
 ├── LICENSE
 └── README.md
