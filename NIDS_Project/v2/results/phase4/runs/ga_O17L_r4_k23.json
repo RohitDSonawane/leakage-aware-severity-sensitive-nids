@@ -1,0 +1,172 @@
+{
+ "code": "O17L",
+ "repeat": 4,
+ "k": 23,
+ "columns": [
+  0,
+  2,
+  12,
+  18,
+  21,
+  24,
+  25,
+  27,
+  29,
+  33,
+  37,
+  39,
+  44,
+  47,
+  49,
+  60,
+  63,
+  64,
+  66,
+  67,
+  68,
+  70,
+  76
+ ],
+ "features": [
+  "Dst Port",
+  "Flow Duration",
+  "Bwd Packet Length Min",
+  "Flow IAT Std",
+  "Fwd IAT Total",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Mean",
+  "Bwd IAT Max",
+  "Fwd URG Flags",
+  "Fwd Packets/s",
+  "Packet Length Min",
+  "FIN Flag Count",
+  "PSH Flag Count",
+  "URG Flag Count",
+  "Bwd Packet/Bulk Avg",
+  "Subflow Fwd Bytes",
+  "Subflow Bwd Packets",
+  "FWD Init Win Bytes",
+  "Bwd Init Win Bytes",
+  "Fwd Act Data Pkts",
+  "Active Mean",
+  "Idle Max"
+ ],
+ "fitness": 0.9639612954539669,
+ "history": [
+  {
+   "best": 0.9426759530931669,
+   "mean": 0.875883013402346,
+   "seconds": 0.0,
+   "evaluated": 25
+  },
+  {
+   "best": 0.9574577178439009,
+   "mean": 0.9150579852168548,
+   "seconds": 12.9,
+   "evaluated": 44
+  },
+  {
+   "best": 0.9593484977017677,
+   "mean": 0.9431332330345689,
+   "seconds": 13.0,
+   "evaluated": 63
+  },
+  {
+   "best": 0.96181692053518,
+   "mean": 0.9529020571607965,
+   "seconds": 10.1,
+   "evaluated": 78
+  },
+  {
+   "best": 0.96181692053518,
+   "mean": 0.956044143070917,
+   "seconds": 10.1,
+   "evaluated": 92
+  },
+  {
+   "best": 0.9627571606081378,
+   "mean": 0.9489817376903801,
+   "seconds": 11.5,
+   "evaluated": 109
+  },
+  {
+   "best": 0.9627571606081378,
+   "mean": 0.9558856488784104,
+   "seconds": 11.9,
+   "evaluated": 127
+  },
+  {
+   "best": 0.9627571606081378,
+   "mean": 0.9611596998788121,
+   "seconds": 8.3,
+   "evaluated": 140
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9603694555979305,
+   "seconds": 11.6,
+   "evaluated": 158
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9609207957533361,
+   "seconds": 9.4,
+   "evaluated": 172
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9539675927210385,
+   "seconds": 11.0,
+   "evaluated": 189
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9623306138820511,
+   "seconds": 5.2,
+   "evaluated": 196
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9632974644140638,
+   "seconds": 3.9,
+   "evaluated": 202
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9636973217169138,
+   "seconds": 1.7,
+   "evaluated": 204
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9639612954539669,
+   "seconds": 0.0,
+   "evaluated": 204
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9637722513214341,
+   "seconds": 1.8,
+   "evaluated": 206
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9625412898418518,
+   "seconds": 3.6,
+   "evaluated": 210
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9637035204431905,
+   "seconds": 1.8,
+   "evaluated": 212
+  },
+  {
+   "best": 0.9639612954539669,
+   "mean": 0.9639612954539669,
+   "seconds": 0.0,
+   "evaluated": 212
+  }
+ ]
+}

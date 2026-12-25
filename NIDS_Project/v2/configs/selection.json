@@ -1,0 +1,14 @@
+{
+  "seed": 20261224,
+  "protocol": "P3",
+  "repeats": [0, 1, 2, 3, 4],
+  "sizes": [10, 15, 23, 30],
+  "main_size": 23,
+  "scored_families": ["Benign", "DoS", "DDoS", "Brute Force", "Web Attack", "Bot", "Port Scan"],
+  "sample": {"rows": 200000, "floor_per_family": 2000, "draws": 3},
+  "judge": {"n_estimators": 100, "max_features": "sqrt"},
+  "random_subsets": {"10": 5, "15": 5, "23": 10, "30": 5},
+  "ga": {"sample_rows": 120000, "inner_folds": 3, "population": 25, "generations": 25, "crossover": 0.8, "mutation": 0.1,
+         "elites": 2, "tournament": 3, "patience": 10, "fitness_model": {"n_estimators": 20, "max_depth": 12, "max_features": "sqrt"}},
+  "margins": {"T3_jaccard": 0.10, "T4_macro_f1": 0.01}
+}
