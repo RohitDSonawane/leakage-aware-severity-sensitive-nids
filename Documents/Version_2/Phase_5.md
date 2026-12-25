@@ -39,7 +39,7 @@ The score is macro-F1 over seven families, all five rounds together.
 
 **The example that explains it.** On the original data, Random Forest raised 815 "false" Bot alarms. We looked at where these flows went: **766 of them (94%) were infected computers contacting the botnet's own server.** The original files call such flows an attack until 12:59 and normal after that, so the labels contradict themselves. The repaired data marks all 766 as [Attempted](../02_Data_Guide.md#attempted-attacks), which we count as normal. The labels became consistent. **We cannot say that the detector became better.** With Bot left out, no model shows a clear gain.
 
-**T2a, T2b: we did not find that random splitting raises the score.** The differences are −0.2 to +1.4 points. One is shown to be unimportant; the other seven are inconclusive. The attacks are easy enough to recognise without memory. This went against our prediction.
+**T2a, T2b: we did not find that random splitting raises the score.** The differences are −0.2 to +1.4 points. One is shown to be unimportant; the other seven are inconclusive. This went against our prediction. A likely reason, which we did not test: flows from one tool look so alike that a model can recognise them even when the exact conversation is new.
 
 **T2c: later traffic is harder on the original data.** Random Forest loses 3.9 points. This is the only supported one of 24 comparisons. On repaired data no such drop was shown.
 

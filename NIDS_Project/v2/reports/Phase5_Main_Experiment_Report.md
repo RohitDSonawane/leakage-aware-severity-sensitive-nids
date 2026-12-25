@@ -38,6 +38,9 @@ The two versions have different test flows and labels, so this compares *dataset
 With Bot left out of the average, no model shows a clear gain: LR +1.29 (-0.99 to 3.57), DT -2.49 (-6.46 to 1.49), RF -0.79 (-1.97 to 0.38), GB -0.85 (-2.07 to 0.38).
 
 **The Bot scores on the original data are held down by wrong labels.**
+
+> Note, 25 December 2026: 'contradictory' is more exact than 'wrong'. All 766 flows are marked Attempted in R17, which our rule counts as normal.
+
 - Random Forest raised 815 "false" Bot alarms. **766 of them (94%) are infected PCs contacting the botnet's own server**, 205.174.165.73.
 - The original labels call 973 Friday flows with that server benign. Its Bot labels stop at 12:59, but the traffic continues into the afternoon.
 - R17 has no benign flow with that server. It labels 736 Botnet and 4,067 "Botnet - Attempted". Our main rule counts Attempted flows as benign, and models still separate the two.
