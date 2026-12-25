@@ -1,0 +1,12 @@
+{
+  "status": "PROVISIONAL: bands for Brute Force, Bot and Heartbleed are not approved by the guide",
+  "attack_rates": [0.00001, 0.0001, 0.001, 0.01],
+  "band_positions": [0, 0.25, 0.5, 0.75, 1],
+  "bands": {"probe": [10, 100], "exploit": [100, 1000], "middle": [1000, 10000], "infiltration": [10000, 100000]},
+  "family_band": {"DoS": "exploit", "DDoS": "exploit", "Web Attack": "exploit", "Port Scan": "probe", "Infiltration": "infiltration", "Brute Force": "exploit", "Bot": "middle", "Heartbleed": "middle"},
+  "open_bands": {"Brute Force": ["exploit", "middle"], "Bot": ["exploit", "middle", "infiltration"], "Heartbleed": ["exploit", "middle", "infiltration"]},
+  "wrong_family_cost": 1,
+  "infiltration_share": 0.01,
+  "flows_per_day": 10000000,
+  "margin": 0.10
+}
