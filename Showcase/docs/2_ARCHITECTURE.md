@@ -18,6 +18,8 @@
 | Download size of the model | 0.17 MB compressed |
 | Download size of the traffic | About 1.5 MB (2017) and 2.5 MB (2018) |
 
+This was an early trial; its output was not saved. The official check is acceptance test 2.
+
 ## 2. The whole system
 
 ```
@@ -40,7 +42,7 @@ There are two ways to run it:
 | Needs | Any static host | Python, FastAPI |
 | Traffic | A sample of the test part | The complete test part |
 | Detection | In the browser | In Python |
-| Set-up for a new network | Models trained beforehand | **Retrains for real**, about 2 minutes |
+| Set-up for a new network | Models trained beforehand | **Retrains for real**, about 2 minutes (106 seconds measured with 200 labels) |
 | Counting rules, network check | Results shown | Running |
 | Audience | Everyone | Viva, technical interview |
 
@@ -60,6 +62,8 @@ Both use the same page. When the page finds the local server, it offers the extr
 | `setup_site.py` | Groups local flows, takes labels, retrains, sets the alarm level |
 | `replay.py` | Sends flows in the order they ended, at a chosen speed |
 | `export_site.py` | Writes the website's data files |
+| `package_site.py` | Compresses the website's files and corrects the 2018 weights |
+| `acceptance.py` | Collects the results of tests 1, 3, 5, 6 and 7 |
 | `server.py` | Local FastAPI server, reachable only from this PC |
 
 ## 4. Website: `Showcase/site/`
@@ -76,7 +80,7 @@ Showcase/
 │   ├── fonts/
 │   ├── js/engine/   model, reel, detector, grouping, player, whatif
 │   ├── js/ui/       both pages: main.js starts the demo, research.js the research page
-│   └── data/        written by export_site.py
+│   └── data/        written by export_site.py and package_site.py
 └── tests/           browser-engine tests, run with Node
 ```
 
@@ -112,17 +116,17 @@ IP addresses are used for grouping and display only. The model never sees them.
 
 ## 8. Acceptance tests
 
-| # | Test |
-|---|---|
-| 1 | The three models reproduce the saved Phase 6 and 6B confusion matrices exactly |
-| 2 | Browser and Python give the same answer for every flow on the website |
-| 3 | Live and batch scoring in Python are identical |
-| 4 | Browser and Python produce the same alert entries |
-| 5 | A 30-minute replay loses no flow; the busiest 10 seconds (8,522 flows) keep up |
-| 6 | Damaged input, a wrong checksum and a wrong flow tool are handled or refused |
-| 7 | All 45 earlier tests pass and earlier frozen files are unchanged |
-| 8 | Every number on the page matches a saved result |
-| 9 | The site works offline, on a phone, by keyboard and with reduced motion |
-| 10 | No request leaves the site |
+| # | Test | Result |
+|---|---|---|
+| 1 | The three models reproduce the saved Phase 6 and 6B confusion matrices exactly | Passed |
+| 2 | Browser and Python give the same answer for every flow on the website | Passed |
+| 3 | Live and batch scoring in Python are identical | Passed |
+| 4 | Browser and Python produce the same alert entries | Passed |
+| 5 | A 30-minute replay loses no flow; the busiest 10 seconds (8,522 flows between full clock marks, 8,541 when the window may start at any moment) keep up | **Failed on delay:** 1.31 s against a limit of 1 s in the busiest 10 seconds, and up to 6.0 s during the 30 minutes. No flow was lost |
+| 6 | Damaged input, a wrong checksum and a wrong flow tool are handled or refused | Passed |
+| 7 | All 45 earlier tests pass and earlier frozen files are unchanged | All 45 tests passed. One of 106 frozen files, `analyse6b.py`, had changed, so the saved result is "not passed". The change was known and is explained in the Phase 6B report |
+| 8 | Every number on the page matches a saved result | Passed after corrections |
+| 9 | The site works offline, on a phone, by keyboard and with reduced motion | Passed in one desktop browser, with phone size simulated |
+| 10 | No request leaves the site | Passed |
 
-Failures are reported, not hidden.
+Failures are reported, not hidden. Details: [Phase 8 report](../../NIDS_Project/v2/reports/Phase8_System_Report.md).

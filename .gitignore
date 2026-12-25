@@ -3,22 +3,14 @@
 # ==============================================================================
 
 # User specified exclusions
-Dataset/
-OLD_Backup/
 _Archives/
 Survey_Papers_new/
-Toward_a_Leakage_Aware_and_Severity_Sensitive_Evaluation_Framework_for_Network_Intrusion_Detection_on_CICIDS2017.zip
 FACULTY_SHOWCASE.md
-Documents/FACULTY_SHOWCASE.md
-Documents/Manuscript/
 Literature Paper/
 Literature_Papers_33/
 Literature_Database
 Foundation_Papers_14/
 survey_paper/
-Machine learning network intrusion detection systems review.md
-NIDS Survey_ Consolidated Review and Revision Roadmap.md
-notebooklm/
 
 # Large Data & Datasets (CICIDS2017 Raw and Cleaned artifacts)
 **/data/raw/
@@ -69,9 +61,6 @@ Thumbs.db
 # Local MCP configs containing tokens or secrets
 *mcp_config.json
 
-# Local work folders (paper revision with copyrighted paper texts; local Claude settings)
+# Local work folders
 revision/
 .claude/
-
-# Keep: small list that Implementation_Plan/Phase1_Literature_Check.md links to
-!Implementation_Plan/phase1_screening.csv

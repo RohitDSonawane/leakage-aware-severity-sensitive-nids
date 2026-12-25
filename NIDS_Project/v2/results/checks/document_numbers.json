@@ -1,0 +1,61 @@
+{
+ "measured_on": "2026-12-25",
+ "inputs": [
+  "data/cleaned/cleaned_dataset.parquet",
+  "data/stage_b/partitions/partition_manifest.parquet",
+  "v2/data/splits/O17L_index.parquet",
+  "v2/data/splits/O17L_splits.parquet",
+  "v2/data/splits/R17_index.parquet",
+  "v2/data/pred/O17L_P3_r0_RF.npz to r4"
+ ],
+ "version_1_shared_vectors": {
+  "features_compared": 69,
+  "distinct_vectors_in_both": 121,
+  "of_these_with_no_label_in_common": 121,
+  "training_rows": 1764535,
+  "test_rows": 378112
+ },
+ "version_1_port_scan_near_copies": {
+  "port_scan_test_rows": 13604,
+  "match_a_training_row_with_port": 43,
+  "match_a_training_row_without_port": 13380,
+  "without_port_pct": 98.4,
+  "without_port_and_training_row_is_port_scan": 13380
+ },
+ "version_2_false_bot_alarms": {
+  "server": "205.174.165.73",
+  "false_bot_alarms": 815,
+  "with_the_server": 766,
+  "with_the_server_pct": 94.0,
+  "per_repeat": [
+   {
+    "repeat": 0,
+    "false_bot_alarms": 149,
+    "with_the_server": 141
+   },
+   {
+    "repeat": 1,
+    "false_bot_alarms": 158,
+    "with_the_server": 141
+   },
+   {
+    "repeat": 2,
+    "false_bot_alarms": 168,
+    "with_the_server": 160
+   },
+   {
+    "repeat": 3,
+    "false_bot_alarms": 166,
+    "with_the_server": 163
+   },
+   {
+    "repeat": 4,
+    "false_bot_alarms": 174,
+    "with_the_server": 161
+   }
+  ],
+  "labels_in_R17_of_the_server_flows": {
+   "Botnet - Attempted": 766
+  }
+ }
+}

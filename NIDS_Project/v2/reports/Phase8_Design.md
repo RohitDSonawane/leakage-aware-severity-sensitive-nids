@@ -2,6 +2,8 @@
 
 Written 25 December 2026, before any Phase 8 code. **Status: for discussion. Nothing is built, installed or downloaded yet.**
 
+> **Note, 25 December 2026:** this was the state before the build. Level 1 was approved and built the same day, with the changes listed at the end. Results: [Phase 8 report](Phase8_System_Report.md). The set-up time below was an estimate; 106 seconds were measured for 200 labels.
+
 R17 and R18 are the repaired 2017 and 2018 datasets. GB is Gradient Boosting and RF is Random Forest. A *flow* is the summary of one conversation between two computers.
 
 ## 1. Summary

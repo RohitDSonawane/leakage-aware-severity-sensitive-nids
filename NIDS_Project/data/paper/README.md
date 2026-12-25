@@ -1,12 +1,12 @@
-# Survey reproduction files (IJSSE submission 47405)
+# Reproduction files for our survey's dataset numbers
 
-These files reproduce the dataset numbers used in the survey "A Survey of Data Quality, Feature Selection, Class Imbalance, and Evaluation Robustness in Network Intrusion Detection".
+These files reproduce the dataset numbers used in our survey paper, which is submitted and not published.
 
 | File | What it reproduces |
 |---|---|
-| `../../scripts/paper_duplicate_audit.py` | Repeated rows, label conflicts, non-finite cells and Table 4 (Section 6.1) |
+| `../../scripts/paper_duplicate_audit.py` | Repeated rows, label conflicts and non-finite cells |
 | `paper_duplicate_audit.json` | Output of the audit, including the SHA-256 checksum of each input file |
-| `../../scripts/paper_cost_sweep.py` | Worked cost example, break-even prior (Eq. 5) and the 729-point sweep (Section 7.2, Figure 1) |
+| `../../scripts/paper_cost_sweep.py` | Worked cost example, break-even prior and the 729-point sweep |
 | `paper_cost_sweep.json` | Summary of the sweep; the full grid is written to `paper_cost_sweep.csv` when the script runs |
 
 Input: the eight CICIDS2017 MachineLearningCSV files (`*.pcap_ISCX.csv`). Their SHA-256 checksums are listed in `paper_duplicate_audit.json` and in `../reports/A1_dataset_inspection_report.md`. These checksums are identical to those of the eight CSV files inside `MachineLearningCSV.zip` from the original release (https://www.unb.ca/cic/datasets/ids-2017.html; zip SHA-256 `c3f26274b36c837ccf28ffd2dbf4582941c30b3ee70a635c6e5b2f87c4727928`, checked 10 December 2026), so results from the Kaggle mirror and from the official download are the same.

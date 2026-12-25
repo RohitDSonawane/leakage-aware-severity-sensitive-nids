@@ -1,235 +1,174 @@
-# Leakage-Aware & Severity-Sensitive NIDS on CICIDS2017
+# Leakage-Aware & Severity-Sensitive NIDS
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Dataset: CICIDS2017](https://img.shields.io/badge/Dataset-CICIDS2017-orange.svg)](https://www.unb.ca/cic/datasets/ids-2017.html)
-[![Evaluation: Dual-Stream](https://img.shields.io/badge/Evaluation-Dual--Stream%20Severity-blueviolet.svg)](#stage-e--severity-evaluation)
+[![Data: CICIDS2017](https://img.shields.io/badge/Data-CICIDS2017-orange.svg)](https://www.unb.ca/cic/datasets/ids-2017.html)
+[![Data: CSE-CIC-IDS2018](https://img.shields.io/badge/Data-CSE--CIC--IDS2018-orange.svg)](https://www.unb.ca/cic/datasets/ids-2018.html)
+
+A network intrusion detection system (NIDS) watches network traffic and raises an alarm when something looks like an attack. Ours uses machine learning. Such detectors often score close to 100% in tests, and so did our first one. This project asks what such a score is worth:
+
+1. Is the test fair, or has the model already seen something very similar?
+2. Does the score hold on a different network?
+3. Are all mistakes equally bad?
+
+**The short answer: our detector is almost perfect on the network it was trained on, and it fails on another one. A few labelled examples from the new network repair much of the loss.**
+
+New here? Start with [Documents](Documents/README.md). It explains the whole project in plain words.
 
 ---
 
-## ✦ The Problem We Are Solving
+## Main results
 
-Here's something worth pausing on: a substantial portion of published machine learning papers on CICIDS2017 report accuracies like **99.8%** or weighted F1 of **0.99**. Sounds great, right?
+Gradient Boosting, one of our four models. The score is macro-F1 over seven groups: normal traffic and six attack families. Each group counts the same, however rare it is. All five test rounds are counted together.
 
-Look closer and those numbers are hard to interpret.
-
-Many studies split the data row by row, or do not say how they split it, so a reader cannot rule out leakage between training and test sets. Most work from the original CSV files, which contain repeated rows and known extraction errors. And a single headline number leaves a question open: *"Sure, but did we catch the Infiltration attack? Did we detect Heartbleed?"*
-
-This project started from that question. We built a **five-stage pipeline** that removes repeated rows, compares feature-selection methods, and reports severity alongside the usual metrics. It is a baseline on the original release of the dataset: it does not repair the release's known extraction and labelling errors, and it does not control conversation-level leakage. See [Limitations](#-limitations).
-
-This page describes that pipeline, version 1. [Version 2](NIDS_Project/v2/README.md) repeats the work on repaired data, with stricter splits and a second network.
-
----
-
-## ✦ What We Found
-
-After running the complete pipeline end-to-end on the CICIDS2017 test partition:
-
-```
-────────────────────────────────────────────────────────────────────────
-                    DUAL-STREAM EVALUATION RESULTS
-────────────────────────────────────────────────────────────────────────
-
-  Conventional Stream              Severity-Aware Stream (CIA Triad)
-  ─────────────────────            ────────────────────────────────────
-  Accuracy       99.85%            Critical Tier Recall   83.33%  (5/6)
-  MCC            0.9949            High Tier Recall       99.97%
-  Macro-F1       0.8984            Normalised Cost        0.003555 / flow
-  Weighted-F1    0.9985            Sensitivity Ratio      3.53× (MODERATE)
-
-────────────────────────────────────────────────────────────────────────
-```
-
-The model is 99.85% accurate, yet its macro-F1 is 0.898 and it finds only 41% of Web XSS flows. It also let one Infiltration flow through as Benign.
-
-The Critical tier has only six test flows, so 5/6 has an exact 95% interval of about 36% to 99.6%. It should not be read as a reliable detection rate.
-
-Sources: [`D5_test_evaluation_report.md`](NIDS_Project/data/stage_d/D5_test_evaluation_report.md) and [`stage_e_decision_record.md`](NIDS_Project/data/stage_e/stage_e_decision_record.md). Weighted-F1 is computed from the saved confusion matrix.
-
----
-
-## ✦ Pipeline
-
-Each stage writes its results to disk, and the next stage reads them.
-
-```
-Stage A ──► Stage B ──► Stage C ──► Stage D ──► Stage E
-  │            │            │            │            │
-Data        Feature      Evaluation  Model       Severity
-Cleaning    Selection    Protocol    Benchmark   Cost Matrix
-2.52M rows  23 features  70/15/15    RF frozen   CIA 5×5
-```
-
-### Stage A — Forensic Data Remediation
-
-The cleaning step handles these problems in the released CSV files:
-
-- Unicode corruption in Web Attack labels (`\ufffd` replacement characters)
-- Duplicate column `Fwd Header Length.1` (100% identical to its neighbour)
-- 307,078 exact duplicate rows, counted after the invalid rows below were removed
-- 8 zero-variance columns that carry no signal whatsoever
-- 35 rows with extreme negative values in header and segment length fields
-- 2,867 rows with missing or infinite values in two rate-derived columns
-
-It does not repair flow construction, duplicated packets, feature formulas or labels. Those need the original packet captures or a corrected release.
-
-The cleaning pipeline produces a **verified Parquet file** (2,520,763 rows × 69 features) with a mandatory arithmetic reconciliation check:
-
-```
-2,830,743 − 2,867 − 35 − 307,078 = 2,520,763  ✓
-```
-
-If this check fails, the script halts and refuses to continue.
-
-### Stage B — Information Gain vs. Genetic Algorithm
-
-Both methods used the cleaned data and the training partition only.
-
-- **Information Gain** was evaluated at subset sizes k ∈ {10, 23, 40}
-- **Genetic Algorithm** was run with five seeds at each of the three sizes (15 runs)
-- The final model uses the **23-feature Genetic Algorithm subset** (`GA_subset_k23`)
-
-Two cautions apply:
-
-- The Genetic Algorithm was scored on the same folds it optimised, so its cross-validation advantage over Information Gain is optimistic. Different seeds also chose quite different features.
-- `Destination Port` **is included** in the final 23 features. It can act as a shortcut that does not transfer to other networks.
-
-### Stage C — Evaluation Protocol
-
-The data is split 70/15/15 into training, validation and test partitions after exact duplicates are removed:
-
-- Zero exact duplicate rows (features and label) are shared between partitions (verified)
-- 121 feature vectors appear in both training and test with *different* labels, because the source files label some identical rows differently
-- Scaling parameters and class weights are fitted inside training folds only
-- The test partition is not used by the tuning or model-selection scripts
-
-**This is a stratified random split after deduplication, not a conversation-level split.** The released CSV files contain no IP addresses, source ports or timestamps, so flows from one conversation cannot be grouped. After deduplication every group holds a single row. The [Stage C record](NIDS_Project/data/stage_c/C2_leakage_claim_report.md) states this limit.
-
-### Stage D — Model Benchmarking
-
-We compared three models: Decision Tree, Random Forest and Logistic Regression. Deep learning was out of scope.
-
-Hyperparameter search used **MCC and Macro-F1** as tuning objectives, not accuracy.
-
-Final model: Random Forest with `balanced` class weights, 100 trees and `min_samples_split=5`, saved as `final_frozen_pipeline.joblib`. In cross-validation, its lead over the best Decision Tree was within the variation between folds. Logistic Regression scored very poorly on some feature sets, so it should not be treated as a fair linear baseline until that is diagnosed.
-
-### Stage E — Severity Evaluation
-
-Stage E never retrains or adjusts anything. It reads the single frozen confusion matrix from Stage D and applies the CIA-triad severity framework.
-
-**The four severity tiers:**
-
-| Tier | Attack Classes | Why This Tier |
+| Tested on | Trained on | Score |
 |---|---|---|
-| **Critical** | Heartbleed, Infiltration | Direct compromise — data exfiltration, internal lateral movement |
-| **High** | DDoS, DoS Hulk/GoldenEye/slowloris/Slowhttptest, Bot | Service disruption, host takeover |
-| **Moderate** | FTP/SSH Patator, Web Attacks | Credential theft, precursor probes |
-| **Low** | PortScan | Reconnaissance — harmful context, harmless in isolation |
+| 2017 network | The same network | 98.8% |
+| 2018 network | The 2017 network only | **28.3%** |
+| 2018 network | 2017, plus 200 labelled flows from 2018 | 78.7% |
+| 2018 network | The 2018 network itself | 95.9% |
 
-**The cost matrix** ($W$) encodes asymmetric penalty for every tier-to-tier misclassification:
+- **Every model we tried lost 46 to 73 points** when it was trained on the other network.
+- The row with 200 labels is *exploratory*: we tried this after seeing the 28.3%. A *flow* is the summary of one conversation between two computers.
+- The website and the demo replay only the first test round, where the score on the new network is 14.8% instead of 28.3%.
 
-| True → Predicted | Ref | Low | Mod | High | Crit |
-|---|:---:|:---:|:---:|:---:|:---:|
-| **Reference** | 0 | 1 | 2 | 3 | 4 |
-| **Low** | 3 | 0 | 2 | 2 | 3 |
-| **Moderate** | 6 | 3 | 0 | 2 | 3 |
-| **High** | 12 | 8 | 4 | 0 | 3 |
-| **Critical** | **24** | 16 | 12 | 6 | 0 |
+Sources: [phase6/analysis.json](NIDS_Project/v2/results/phase6/analysis.json), [phase6b/analysis.json](NIDS_Project/v2/results/phase6b/analysis.json). Of our 12 research questions, three were supported and nine ended "inconclusive": see [Results and answers](Documents/05_Results_and_Answers.md).
 
-Confusing two classes within the same tier costs 1.
+**Version 1**, our first detector, reached 99.85% accuracy and 89.8% macro-F1 over 15 kinds of traffic. These scores cannot be compared with the table above, because the data and the groups are different.
 
-Four alternative scenarios were tested: lower missed-attack penalties, higher missed-attack penalties, higher false-alarm penalties, and SQL Injection promoted to Critical. The highest total cost was **3.53×** the lowest, which the pipeline rates as **moderate sensitivity**. The cost figure therefore depends on the weights chosen.
+## What we do not claim
 
-The weights are our own ordinal judgement and have not been validated by practitioners. Only one model was costed, so this stage does not show whether severity would change which model is chosen.
+- The detector reports attacks. It does not stop them.
+- It has only seen recordings of two test networks, never a real company network.
+- It is not shown to catch unknown attacks.
+- It missed our delay limit: in the busiest 10 seconds, one flow waited 1.31 seconds. The limit was 1 second.
+- Reading live packets was planned, but not built or tested.
+
+More in [Limits and open work](Documents/06_Limits_and_Open_Work.md).
+
+## How to read on
+
+| You want | Go to |
+|---|---|
+| The project on one page | [Overview](Documents/01_Overview.md) |
+| The answer to each research question | [Results and answers](Documents/05_Results_and_Answers.md) |
+| What went wrong, and how it was handled | [Problems and fixes](Documents/04_Problems_and_Fixes.md) |
+| To run it yourself | [How to run](Documents/07_How_to_Run.md) |
+| The code and reports of version 2 | [NIDS_Project/v2](NIDS_Project/v2/README.md) |
+| The website | [Showcase](Showcase/README.md) |
 
 ---
 
-## ✦ Limitations
+## Version 1: the first detector
 
-These apply to version 1, the pipeline described above:
+Version 1 is finished and frozen. It is a baseline on the **original** CICIDS2017 files, in five stages:
 
-- Results are for the **original** CICIDS2017 release, whose known extraction and labelling errors are not repaired.
-- The split does not control conversation-level or temporal leakage.
-- Several classes are too small for firm conclusions. The test partition has 1 Heartbleed, 3 SQL Injection and 5 Infiltration flows.
-- Version 1 was tested on CICIDS2017 only, so its scores do not show how a model would perform on a different network.
+| Stage | What it does | Result |
+|---|---|---|
+| [A](Documents/Version_1/Stage_A.md) Cleaning | Removes broken and repeated rows | 2,830,743 − 2,867 − 35 − 307,078 = 2,520,763 rows |
+| [B](Documents/Version_1/Stage_B.md) Feature selection | Compares a ranking (Information Gain) with a genetic algorithm | 23 of 69 features |
+| [C](Documents/Version_1/Stage_C.md) Test rules | Splits the data 70/15/15 | A random split without exact copies |
+| [D](Documents/Version_1/Stage_D.md) Models | Compares three models and tests the winner once | Random Forest |
+| [E](Documents/Version_1/Stage_E.md) Severity | Gives each kind of mistake a price | 0.003555 per flow, with our own prices |
 
-Version 2 did test a second network, using repaired releases of CICIDS2017 and CSE-CIC-IDS2018. All four models scored 46 to 73 points of macro-F1 lower when trained on the other network than when trained on the network they were tested on. On 2018 traffic, for example, Gradient Boosting scored 95.9% when trained on 2018 data and 28.3% when trained on 2017 data. See the [cross-dataset report](NIDS_Project/v2/reports/Phase6_Cross_Dataset_Report.md).
+**The final test, 378,112 flows**
+
+| Measure | Result |
+|---|---|
+| Accuracy | 99.85% |
+| MCC (an overall score; 1 is perfect) | 0.9949 |
+| Macro-F1, 15 classes | 0.8984 |
+| Weighted-F1 | 0.9985 |
+| Critical attacks found (Infiltration, Heartbleed) | 5 of 6 |
+
+- **Web XSS:** it gave only 40 of 98 flows the right name (41%). It called 54 of them "Web Brute Force", so the alarm was right and the name was wrong. Four passed as normal.
+- **Critical attacks:** with only six flows, the true rate could be anywhere between about 36% and 99.6%.
+
+Sources: [D5 report](NIDS_Project/data/stage_d/D5_test_evaluation_report.md), [E2 report](NIDS_Project/data/stage_e/E2_cost_matrix_report.md) and [Stage E record](NIDS_Project/data/stage_e/stage_e_decision_record.md). Weighted-F1 is computed from the saved confusion matrix.
+
+**Limits of version 1**
+
+- It uses the original files. Their known faults in flows and labels are not repaired.
+- **The split is a random split after repeated rows were removed.** It does not keep conversations together, because the files contain no IP addresses, source ports or times.
+- 121 feature vectors appear in both training and test with *different* labels, because the source files label some identical rows differently.
+- The genetic algorithm was scored on the same data it had searched, so its lead was too optimistic. Version 2 could not confirm it.
+- The destination port is one of the 23 features. It can act as a shortcut that does not hold on another network.
+- Logistic Regression scored very poorly here. Version 2 prepared the inputs better, and the same kind of model then reached 90.5% macro-F1 over seven families on the original data and 97.2% on repaired data ([source](NIDS_Project/v2/results/phase5/analysis.json)).
+- The prices of mistakes are our own judgement, and only one model was priced. Version 2 priced four models. Whether prices change the ranking stayed [inconclusive](NIDS_Project/v2/reports/Phase7_Severity_Report.md).
+
+These points are the reason for version 2: [Why version 2](Documents/03_Why_Version_2.md).
 
 ---
 
-## ✦ Repository Layout
+## What is in this repository
 
 ```
 .
-├── Documents/                     ← Literature, dataset and methodology chapters (01–08)
-├── Implementation_Plan/           ← Version 1 specs (Stages A–E) and the version 2 master plan
+├── Documents/            ← Start here: the whole project explained
 ├── NIDS_Project/
-│   ├── scripts/                   ← 28 pipeline scripts (Stages A–E) and 2 survey scripts
-│   ├── data/
-│   │   ├── raw/                   ← 8 raw CICIDS2017 CSVs (not committed, download separately)
-│   │   ├── cleaned/               ← cleaned_dataset.parquet (320 MB, gitignored)
-│   │   ├── paper/                 ← Outputs of the survey's duplicate audit and cost sweep
-│   │   ├── reports/               ← Stage A inspection, cleaning and validation reports
-│   │   ├── stage_b/               ← GA/IG reports, B-decision record
-│   │   ├── stage_c/               ← Partition audit, reproducibility manifest
-│   │   ├── stage_d/               ← Benchmark reports + frozen model (71 MB)
-│   │   └── stage_e/               ← Severity reports and cost matrices
-│   ├── notebooks/                 ← Stage B calibration notebooks
-│   ├── logs/                      ← Run logs (not committed)
-│   └── v2/                        ← Version 2: repaired data, fair splits, second network (see its README)
-├── Presentation/                  ← Slides explaining the whole project, one HTML file
+│   ├── scripts/          ← Version 1: 28 pipeline scripts (Stages A to E) and 2 survey scripts
+│   ├── data/             ← Version 1: reports and saved results
+│   │   ├── raw/          ← 8 CICIDS2017 CSV files (not included, download separately)
+│   │   ├── cleaned/      ← Cleaned data, 320 MB (not included)
+│   │   ├── paper/        ← Files that reproduce the dataset numbers of our survey
+│   │   ├── reports/      ← Stage A
+│   │   └── stage_b/ to stage_e/
+│   ├── notebooks/        ← Version 1: calibration of Stage B
+│   └── v2/               ← Version 2: repaired data, stricter tests, second network, working detector
+├── Presentation/         ← Slides, one HTML file
+├── Showcase/             ← Website that runs the trained detector in the browser (not published yet)
+├── .github/              ← Workflow that publishes the website, started by hand
 ├── requirements.txt
 ├── LICENSE
 └── README.md
 ```
 
----
-
-## ✦ Getting Started
+## Getting started
 
 ```bash
-git clone https://github.com/RohitDSonawane/NIDS.git
-cd NIDS
+git clone https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids.git
+cd leakage-aware-severity-sensitive-nids
 
-python -m venv .venv
-.venv\Scripts\activate         # Windows
-# source .venv/bin/activate    # Linux / macOS
+python -m venv NIDS_Project/.venv
+NIDS_Project\.venv\Scripts\activate         # Windows
+# source NIDS_Project/.venv/bin/activate    # Linux / macOS
 
 pip install -r requirements.txt
 ```
 
-Place the 8 CICIDS2017 CSVs in `NIDS_Project/data/raw/` (available from [UNB CIC](https://www.unb.ca/cic/datasets/ids-2017.html)), then run stages in order:
+**See the detector** (no dataset needed):
 
 ```bash
-python NIDS_Project/scripts/stage_a1_inspect.py
-python NIDS_Project/scripts/stage_a2_clean.py
-python NIDS_Project/scripts/stage_a3_validate.py
-# ... continue through stage_e5_decision_record.py
+python -m http.server 8017 --bind 127.0.0.1 --directory Showcase/site
 ```
 
-Each script writes its output to `data/stage_*/` and logs to `logs/`. The pipeline will refuse to continue if any preceding stage's artefacts are absent or corrupted.
+Then open `http://127.0.0.1:8017`. Stop it with Ctrl+C.
+
+**Repeat version 1:** put the 8 CICIDS2017 CSV files ([download](https://www.unb.ca/cic/datasets/ids-2017.html)) in `NIDS_Project/data/raw/` and run the scripts in `NIDS_Project/scripts/` in the order of their names, from `stage_a1_inspect.py` to `stage_e5_decision_record.py`.
+
+**Before you run anything else,** read [How to run](Documents/07_How_to_Run.md). It gives the order for version 2 and lists the scripts that open test data and must not be run again on the saved results.
 
 ---
 
-## ✦ Citing This Work
+## Citing this work
 
 ```bibtex
-@article{sonawane2026leakage,
-  title   = {Toward a Leakage-Aware and Severity-Sensitive Evaluation Framework
-             for Network Intrusion Detection on CICIDS2017},
-  author  = {Sonawane, Rohit and Bahirshet, Rutuja and Gawade, Om},
-  year    = {2026},
-  note    = {Department of Computer Engineering, PCCOE, Pune}
+@misc{sonawane2026nids,
+  title        = {leakage-aware-severity-sensitive-nids},
+  author       = {Sonawane, Rohit and Bahirshet, Rutuja and Gawade, Om},
+  year         = {2026},
+  howpublished = {\url{https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids}}
 }
 ```
 
----
+If you use the data, please cite its authors too. The [data guide](Documents/02_Data_Guide.md#where-the-data-comes-from) lists them.
 
-## ✦ License & Acknowledgements
+## License and thanks
 
-Released under the [MIT License](LICENSE).
+The code is released under the [MIT License](LICENSE). The datasets are not ours and are not covered by it.
 
-Dataset: CICIDS2017, Canadian Institute for Cybersecurity, University of New Brunswick.
+- CICIDS2017 and CSE-CIC-IDS2018: Canadian Institute for Cybersecurity, University of New Brunswick. The 2018 data is also on [AWS](https://registry.opendata.aws/cse-cic-ids2018/).
+- Repaired releases: [WTMC 2021](https://intrusion-detection.distrinet-research.be/WTMC2021/tools_datasets.html) and [CNS 2022](https://intrusion-detection.distrinet-research.be/CNS2022/Dataset_Download.html), KU Leuven.
 
 > Built as part of an undergraduate dissertation at Pimpri Chinchwad College of Engineering (PCCOE), Pune.  
 > **Rohit Sonawane · Rutuja Bahirshet · Om Gawade**

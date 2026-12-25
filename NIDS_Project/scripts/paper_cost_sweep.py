@@ -1,4 +1,4 @@
-"""Expected-cost example and 729-point sensitivity sweep (IJSSE survey, Section 7.2, Figure 1).
+"""Expected-cost example and 729-point sensitivity sweep.
 
 Usage:  python paper_cost_sweep.py [output folder]
 

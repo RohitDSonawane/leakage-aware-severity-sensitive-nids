@@ -1,7 +1,7 @@
 """Repeated-row audit of the eight CICIDS2017 MachineLearningCSV files.
 
-Reproduces the duplicate-row numbers and Table 4 of the IJSSE survey
-(submission 47405). Read-only: it never modifies the input files.
+Reproduces the duplicate-row numbers of our survey.
+Read-only: it never modifies the input files.
 
 Usage:  python paper_duplicate_audit.py <folder with the 8 CSV files> [output.json]
 

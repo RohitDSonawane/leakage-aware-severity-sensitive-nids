@@ -2,6 +2,8 @@
 
 Open `NIDS_From_Zero_to_Whole.html` in a browser. It is one file and works offline.
 
+The slides cover the project up to Phase 7, as of 25 December 2026. Phase 8 was finished later; see [its report](../NIDS_Project/v2/reports/Phase8_System_Report.md).
+
 The parts are in `src/`:
 
 | File | Purpose |
