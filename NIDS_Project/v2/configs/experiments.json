@@ -1,0 +1,18 @@
+{
+  "seed": 20261225,
+  "train_rows": 200000, "tune_rows": 60000,
+  "main": {"versions": ["R17", "O17L"], "protocols": ["P3", "P1", "P2", "P6", "P4"], "repeats": 5},
+  "middle": {"versions": ["W17"], "protocols": ["P3", "P2"]},
+  "settings": {
+    "LR": [{"C": 1}, {"C": 0.1}, {"C": 10}, {"C": 100}],
+    "DT": [{"min_samples_leaf": 1}, {"min_samples_leaf": 5}, {"min_samples_leaf": 20}, {"min_samples_leaf": 1, "max_depth": 15}],
+    "RF": [{"max_features": "sqrt", "min_samples_leaf": 1}, {"max_features": "sqrt", "min_samples_leaf": 3}, {"max_features": 16, "min_samples_leaf": 1}, {"max_features": 16, "min_samples_leaf": 3}],
+    "GB": [{"l2_regularization": 1.0}, {"l2_regularization": 10.0}, {"l2_regularization": 1.0, "learning_rate": 0.05, "max_iter": 200}, {"l2_regularization": 1.0, "max_leaf_nodes": 15}]
+  },
+  "weight_cap": 50, "smote_rows": 10000, "smote_neighbours": 5,
+  "drop": {
+    "no_socket": ["Dst Port", "FWD Init Win Bytes", "Bwd Init Win Bytes"],
+    "no_size_words": ["Packet Length", "Length of", "Segment Size Avg", "Packet Size", "Bytes/", "Subflow Fwd Bytes", "Subflow Bwd Bytes", "Bulk Rate"]
+  },
+  "false_alarm_rates": [0.01, 0.001]
+}
