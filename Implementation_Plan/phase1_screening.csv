@@ -1,0 +1,968 @@
+﻿year,title,doi_or_arxiv,cites,keyword_groups,abstract_available,keyword_filter
+2026,A Comparison of Dimensionality Reduction and Feature Selection for Network Intrusion Detection on Apache Spark ML with a Leakage-Aware Evaluation Pipeline,10.1109/fair71071.2026.11826145,Lanvin2022,repair;split;transfer;fs;nids,yes,candidate
+2026,A Confidence-Informed Hybrid Machine Learning–Bayesian Belief Network Framework for Contextual Cyber-Risk Reasoning in Digital Learning Environments,10.17762/jidmis.v3.2852,Cantone2024;Engelen2021,cost;nids,yes,candidate
+2026,A Deep Learning-Based Approach for Detection and Tracking of IoT Botnet Activities,10.26190/unsworks/32070,Liu2022,transfer;cost;nids,yes,candidate
+2026,A Distributed Mixture-of-Experts Framework for Cross-Dataset Intrusion Detection Using a Universal Flow Representation,10.1109/iccubea69821.2026.11701822,Cantone2024,split;transfer;nids,yes,candidate
+2026,A Fuzzy-Enhanced Cost-Aware LoRA Inference Model with Multiple Experts for Cross-Dataset Network Intrusion Detection,10.3390/electronics15184283,Cantone2024,split;transfer;nids,yes,candidate
+2026,A Generative Diffusion-Based Framework and Optimization-Driven Hybrid Deep Learning Architecture for IoT Intrusion Detection,10.17762/jidmis.v3.6072,Pekar2024,split;transfer;nids,yes,candidate
+2026,A Hybrid Light GBM Framework Integrating Feature Selection and Cost-Sensitive Learning for Network Outlier Detection,10.65630/ijrretas.2026.v12i2.302,Engelen2021,split;cost;fs;nids,yes,candidate
+2026,A Label-Efficient Adaptive Retraining Framework for Network Intrusion Detection Under Streaming Arrival Bias,10.3390/electronics15173812,Engelen2021;Rosay2022,split;cost;nids,yes,candidate
+2026,A Leakage-Controlled Evaluation Protocol for Machine-Learning Intrusion Detection on the TON_IoT Network Dataset,10.71426/jcdt.v2.i2.pp207-215,Lanvin2022,repair;split;nids,yes,candidate
+2026,"A Leakage-aware Cross-dataset Evaluation Framework for IoT Intrusion Detection: BPSO Feature Selection, CORAL, and Bidirectional Transfer Analysis",10.22266/ijies2026.1130.01,Engelen2021,split;transfer;fs;nids,yes,candidate
+2026,A Novel Contrastive Loss for Zero-Day Network Intrusion Detection,10.1109/tnsm.2026.3652529,Rosay2021,repair;transfer;nids,yes,candidate
+2026,A Risk-Gated Security Attention Mechanism for Rare-Threat Detection in Industrial IoT Networks,10.3390/network6030072,Rosay2022,cost;nids,yes,candidate
+2026,A Three-Axis Stress Test of LLM vs Classical ML for Network Intrusion Detection under Distribution Shift and Adversarial Evasion,10.48550/arxiv.2609.13511,Cantone2024,split;transfer;nids,yes,candidate
+2026,"A dataset-centric review of IoT and IIoT intrusion detection: realism, evaluation biases, and future research directions",10.3389/fdata.2026.1878260,Liu2022,repair;transfer;nids,yes,candidate
+2026,A rule-based label harmonization framework for cross-dataset IoT intrusion detection,10.1016/j.iot.2026.102030,Cantone2024,repair;transfer;nids,yes,candidate
+2026,AI-Driven Hybrid Ensemble Framework for Predictive and Real-Time Network Anomaly Detection in Intelligent Digital Infrastructure: Implications for Cybersecurity Education,10.1109/icadaai64945.2026.11679214,Lanvin2022,split;fs;nids,yes,candidate
+2026,AI-Driven Threat Detection for 5G/6G Mobile Edge Computing: Fusing SDN Telemetry and Security Logs for Intelligent Network Defence,10.3390/electronics15215087,Lanvin2022,split;transfer;nids,yes,candidate
+2026,AN AI-DRIVEN EXPLAINABLE VISUAL ANALYTICS FRAMEWORK FOR AUTOMATED SCIENTIFIC ANALYSIS AND PUBLICATION OF CYBERSECURITY DATA,10.4238/2axf3427,Lanvin2022;Rosay2022;Cantone2024;Liu2022,repair;split;transfer;nids,yes,candidate
+2026,ARGUS: Budgeted Vehicular Intrusion Prevention via Calibrated Uncertainty and Conformal Risk Control,10.1109/JIOT.2026.3732757,Engelen2021,repair;split;nids,yes,candidate
+2026,Addressing Cross-Dataset Data-Drift in IoT Intrusion Detection via Replay-Guided Adaptation with Source Retention,10.1109/smartiot70864.2026.00015,Cantone2024,split;transfer;nids,yes,candidate
+2026,Adversarial Robustness Is Not Zero-Day Generalization: A Controlled Evaluation of Flow-Based Intrusion Detectors on Corrected CIC-IDS2017,10.48550/arxiv.2611.00713,Engelen2021;Lanvin2022;Liu2022,repair;split;transfer;nids,yes,candidate
+2026,An Empirical Evaluation of Validation Practices for Machine Learning-Based Network Intrusion Detection,2611.36399,Liu2022,split;transfer;nids,yes,candidate
+2026,An Explainable Fuzzy–AI Framework for Cybersecurity Threat Assessment under Uncertainty,10.65879/3070-5789.2026.02.08,Lanvin2022;Engelen2021,repair;split;transfer;cost;nids,yes,candidate
+2026,An Isolation Forest–Driven SOC Framework for Multi-Source Security Event Analysis and Human-Governed Automated Response,10.48175/ijarsct-40740,Cantone2024,cost;nids,yes,candidate
+2026,An explainable data-local federated learning framework for intrusion detection in connected healthcare systems,10.3389/fmed.2026.1989148,Engelen2021,split;transfer;fs;nids,yes,candidate
+2026,Analisis Komparatif Penggunaan IDS dan WAF Terhadap Serangan SQL Injection dan Brute Force: Tinjauan Literatur Sistematis,10.56706/ik.v20i2.159,Lanvin2022,cost;nids,yes,candidate
+2026,Attainable-performance Bounds from Label Conflict in Multiclass Network Intrusion Detection: A Controlled Evaluation on UNSW-NB15,10.22266/ijies2026.1231.39,Lanvin2022,split;cost;nids,yes,candidate
+2026,Auditing Unseen-Attack Transfer in Federated Intrusion Detection: A Controlled Leave-Family-Out Study Across Four NetFlow-v3 Captures,10.1109/ACCESS.2026.3759495,Engelen2021;Cantone2024,repair;transfer;nids,yes,candidate
+2026,Bayesian-Optimised Compact CNN-LSTM for Efficient Network Intrusion Detection: A Cross-Dataset Evaluation,10.37284/eajit.9.2.5651,Cantone2024,repair;transfer;nids,yes,candidate
+2026,Behavioral Feature Filtering for Source-Bias Mitigation in Hybrid Real-Simulated IoT Intrusion Detection Datasets,10.21203/rs.3.rs-9395215/v1,Cantone2024,repair;transfer;nids,yes,candidate
+2026,Beyond Same-Dataset Accuracy: Leakage-Aware Lightweight IoT Intrusion Detection with Deployment Profiling and Bidirectional Cross-Dataset Generalization,10.32604/cmc.2026.090233,Cantone2024,split;transfer;fs;nids,yes,candidate
+2026,CALIBRATED MACHINE LEARNING FOR RISK-AWARE SECURE ROUTING IN COMPUTER NETWORKS: AN END-TO-END FRAMEWORK EVALUATED USING CICIDS2017-DRIVEN SIMULATION,10.52710/ijam.v39i1s.2395,Lanvin2022;Engelen2021,split;cost;nids,yes,candidate
+2026,Certified Operating Points for Deep Network Intrusion Detectors: Finite-Sample False-Alarm Control and Precision Guarantees Under Base-Rate Uncertainty,10.3390/math14234321,Engelen2021;Pekar2024;Lanvin2022;Liu2022,cost;nids,yes,candidate
+2026,Collapse and recovery of cross-dataset machine-learning-based DDoS detection through minimal target-data adaptation,10.11591/ijeecs.v44.i3.pp910-919,Engelen2021;Cantone2024,split;transfer;nids,yes,candidate
+2026,Comparative Assessment of Networks and Datasets Utilized in IDS/IPS Evaluation,10.33003/fjs-2026-1014-5147,Cantone2024,split;transfer;nids,yes,candidate
+2026,Concept Drift and Adaptive Defence: A Review of Reinforcement Learning for Non-Stationary Intrusion Detection,10.1109/ICACT70625.2026.11748752,Engelen2021,split;transfer;nids,yes,candidate
+2026,Confirmatory evaluation of compact feature subsets for IoT intrusion detection with data leakage controls on CICIoT2023 and replication on CICIoMT2024,10.1007/s43926-026-00582-6,Engelen2021;Lanvin2022;Cantone2024,repair;split;fs;nids,yes,candidate
+2026,Conformal prediction for network intrusion triage and analysis of unseen attack families,10.1007/s44564-026-00033-y,Engelen2021;Lanvin2022,repair;split;nids,yes,candidate
+2026,DDoS Attack Detection Using Network Flow Features From Intrusion Detection Datasets,10.1109/icicds70526.2026.11604634,Cantone2024,split;fs;nids,yes,candidate
+2026,Decision-Level Fusion of One Class Detectors for Zero Trust Continuous Verification,10.1109/ecai69016.2026.11613717,Cantone2024,split;fs;nids,yes,candidate
+2026,"Deep Learning for Contextualized NetFlow-Based Network Intrusion Detection: Methods, Data, Evaluation and Deployment",10.48550/arxiv.2602.05594,Engelen2021;Lanvin2022;Liu2022;Cantone2024,repair;split;transfer;nids,yes,candidate
+2026,Deep Reinforcement Learning for Real-Time Network Intrusion Prevention,10.48084/etasr.21261,Engelen2021,transfer;cost;nids,yes,candidate
+2026,Does the Arrangement Matter? A Layout-Controlled Evaluation of Traffic-to-Image Encodings for IoT Intrusion Detection,10.35377/saucis...2024152,Engelen2021,repair;split;nids,yes,candidate
+2026,Eleven Detectors on Eleven Corpora: A Seeded Cross-dataset Benchmark for IoT and IIoT Intrusion Detection,10.22266/ijies2026.1231.70,Cantone2024,repair;transfer;nids,yes,candidate
+2026,Evaluación de MetaZeek como representación avanzada del tráfico de red para la detección de intrusiones mediante aprendizaje automático y profundo.,,Cantone2024,split;transfer;nids,yes,candidate
+2026,Explainable Feature Reduction for Efficient Intrusion Detection on the Farm-Flow Smart Agriculture IoT Dataset,10.1109/cymaen69506.2026.11798633,Lanvin2022,repair;split;nids,yes,candidate
+2026,Explainable and Analyst-Driven Random Forest for Intrusion Detection,10.3390/fi18090490,Cantone2024,repair;transfer;nids,yes,candidate
+2026,FBBDL: flow-aware benign-behavior deviation learning for leakage-controlled unseen-family DoS detection,10.1038/s41598-026-80413-4,Lanvin2022,repair;split;nids,yes,candidate
+2026,"Failure modes in machine learning-based intrusion detection: Partitioning inflation, identifier leakage, multi-class collapse, and dataset-specific feature dependence",10.1016/j.heliyon.2026.e45839,Lanvin2022;Engelen2021;Cantone2024,repair;split;transfer;nids,yes,candidate
+2026,False-Alarm Budgets Under Compositional Feature Missingness in Gradient-Boosted Intrusion Detection,10.1109/cbase71970.2026.11797022,Pekar2024;Engelen2021,cost;nids,yes,candidate
+2026,Feature Selection Versus Feature Extraction for IoT Intrusion Detection Under Temporal Evaluation,10.14569/ijacsa.2026.0170851,Engelen2021,split;fs;nids,yes,candidate
+2026,Feature-Level Analysis of Data Leakage in the IoT-Flock ICU Dataset for Healthcare Network Intrusion Detection,10.18517/ijaseit.16.5.12289,Lanvin2022,repair;split;nids,yes,candidate
+2026,Fighting the Enemy Within: Traffic Semantics-Driven Framework Against Noisy Labels for Robust Traffic Classification,10.1109/TON.2026.3739909,Engelen2021;Liu2022,repair;transfer;nids,yes,candidate
+2026,Flow exporter dependence in machine-learning intrusion detection: a controlled same-packet study,10.1080/23742917.2026.2775428,Engelen2021,repair;transfer;nids,yes,candidate
+2026,HybridML CyberShield for explainable proactive intrusion detection in enterprise and IoT networks,10.1007/s10791-026-10455-9,Cantone2024,cost;nids,yes,candidate
+2026,"IoT-PRISM: CICIoT2023, CICIoMT2024 and CIC IIoT 2025 Rebuilt from Their Packet Captures, with Sender-Derived Labels, Leakage-Controlled Splits and Flow Features for Intrusion Detection",10.48550/arxiv.2612.10484,Engelen2021;Lanvin2022;Rosay2022;Liu2022,repair;split;nids,yes,candidate
+2026,"Is Network Traffic Classification a Solved Problem? Duplication, Ceilings, and the Illusion of Progress",10.23919/cnsm71600.2026.11814955,Lanvin2022;Engelen2021,split;transfer;nids,yes,candidate
+2026,LEAKAGE-AWARE BENCHMARKING OF MACHINE-LEARNING MODELS FOR STATIC PE MALWARE CLASSIFICATION AND NETWORK-FLOW INTRUSION DETECTION,10.64680/jisads.v4i2.83,Engelen2021,split;transfer;nids,yes,candidate
+2026,Leakage-Aware IDS Evaluation under Unseen Attacks and Cross-Dataset Shift,10.1109/iaict71158.2026.11620817,Cantone2024,split;transfer;nids,yes,candidate
+2026,Leakage-Controlled Attack Classification with Cyber Kill Chain Stage Mapping for IoT Devices in SOHO Environments,10.3390/electronics15225421,Engelen2021,repair;split;cost;nids,yes,candidate
+2026,LiveGuard: A Dual-Model Intrusion Detection Pipeline with Per-Alert SHAP Explanations on CICIDS2017,10.1109/INCECT72370.2026.11742581,Engelen2021,cost;nids,yes,candidate
+2026,"Machine Learning-Based Detection of DDoS, Brute-Force and Web Attacks: A Leakage-Aware Evaluation on CIC-IDS-2017 and CSE-CIC-IDS2018",10.1109/sisy71351.2026.11738513,Lanvin2022;Rosay2022;Cantone2024;Engelen2021;Liu2022,split;transfer;nids,yes,candidate
+2026,Mitigating Attack-Timing Artifacts in Window-Based SDN Intrusion Detection Using Randomized-Onset Augmentation,10.1109/idap71869.2026.11728185,Cantone2024,repair;transfer;nids,yes,candidate
+2026,"Multi-Class, Multi-Tier Network Intrusion Detection: A Comprehensive and Reproducible Benchmark",10.48550/arxiv.2609.36039,Liu2022,repair;split;transfer;fs;nids,yes,candidate
+2026,Multi-Level Distributional Entropy from Flow Summary Statistics for Explainable Network Intrusion Detection,2606.29797,Engelen2021,split;transfer;nids,yes,candidate
+2026,Multi-service honeypot framework for high-fidelity cyber-attack data collection and machine learning-based threat detection in cloud environments,10.1038/s41598-026-72812-4,Engelen2021,repair;split;nids,yes,candidate
+2026,Orion 2026: An IP Flow Dataset for Network Traffic Analysis and DDoS Intrusion Detection,10.1109/access.2026.3738009,Engelen2021,repair;split;nids,yes,candidate
+2026,PCAP-AIDE: AN EXPORTER-FREE HYBRID NIDS WITH AUTOMATED FLOW-LEVEL FEATURE ENGINEERING AND SHAP-GUIDED FALSE POSITIVE REDUCTION,10.5121/ijcnc.2026.18405,Engelen2021,repair;split;transfer;nids,yes,candidate
+2026,"Provenance, Not Behaviour: A Serialisation Artifact in Edge-IIoTset and a Leakage-Free Benchmark for Precision-Agriculture Intrusion Detection",10.48550/arxiv.2608.15761,Engelen2021,repair;split;transfer;nids,yes,candidate
+2026,"Real-Time Network Intrusion Detection Using Machine Learning and Deep Neural Networks: A Comparative Study of XGBoost, CNN, and LSTM on CICIDS2017",10.1109/CARS70730.2026.11826622,Engelen2021,repair;split;fs;nids,yes,candidate
+2026,"Research Methodologies for Cybersecurity in Enterprise Environments: A Narrative Review, Synthesis and Executable Guide",10.48550/arxiv.2608.24850,Lanvin2022;Engelen2021,repair;transfer;nids,yes,candidate
+2026,SPQ-AT: Point-Query Cross-Attention with a Semantic Prior for Unsupervised Network Intrusion Detection,10.1109/CISAT71030.2026.11682668,Engelen2021;Liu2022,repair;split;transfer;nids,yes,candidate
+2026,Security and Privacy Challenges in Smart Vehicular Communication (V2X) Networks: A State-of-the-Art Review,10.32604/cmc.2026.081048,Cantone2024,split;transfer;nids,yes,candidate
+2026,Split learning for IoT botnet detection: An intelligent-IoT systems characterization across three prepared datasets,10.1016/j.array.2026.101408,Cantone2024,split;fs;nids,yes,candidate
+2026,The 99 Percent Accuracy Illusion: A Base-Rate-Aware and Cross-Dataset Re-Evaluation of Machine-Learning Intrusion Detection,10.1109/rusautocon69876.2026.11707464,Engelen2021;Cantone2024,repair;split;transfer;cost;nids,yes,candidate
+2026,"TinyLLM-Assisted Real-Time MQTT Intrusion Detection with Conformal Alerting, Cross-Attack Generalization, and Evidence-Based Forensic Narratives",,Cantone2024,split;transfer;nids,yes,candidate
+2026,Topology-Aware Bayesian Detection of Cyberattacks in WSN-Based IIoT,10.1109/siot73132.2026.11792476,Cantone2024,split;transfer;nids,yes,candidate
+2026,"Trustworthy Deep Learning for Cybersecurity: A Structured Review Across Detection, Robustness, Privacy, Explainability, and Deployment",10.3390/electronics15112421,Pekar2024,split;transfer;nids,yes,candidate
+2026,Uncertainty-Aware Stochastic Temporal Graph Networks for Reliability-Critical Intrusion Detection Across Heterogeneous Electronic System Domains,10.1109/estc68880.2026.11778950,Cantone2024,cost;nids,yes,candidate
+2026,"Unmasking Shortcut Learning in IoT Intrusion Detection: A Forensic, Multi-Paradigm Evaluation of Feature Dependence and Data Leakage",10.48550/arxiv.2609.28725,Engelen2021;Liu2022,repair;split;transfer;nids,yes,candidate
+2026,Unveiling environment memorization in machine learning-based intrusion detection,10.1556/606.2026.01703,Engelen2021,repair;transfer;nids,yes,candidate
+2026,VULNERABILITY OF DEEP NETWORK INTRUSION DETECTORS TO EVASION VARIES WITH THE TRAINING SEED,10.21474/ijar01/24558,Lanvin2022,repair;split;nids,yes,candidate
+2026,XTrust-Chain: An Explainable Intrusion Detection System with Trust-Based Automation and Immutable Decision Records,10.21203/rs.3.rs-10779296/v1,Engelen2021;Liu2022,repair;split;nids,yes,candidate
+2025,A Comparative Analysis of Machine Learning Algorithms for Cyber Threat Detection and Classification,10.63345/ijarcse.v1.i4.1125011,Engelen2021,split;transfer;nids,yes,candidate
+2025,A Deterministic Comparison of Classical Machine Learning and Hybrid Deep Representation Models for Intrusion Detection on NSL-KDD and CICIDS2017,10.3390/a18120749,Liu2022,repair;split;nids,yes,candidate
+2025,AI-Based Network Intrusion Detection System for Enterprise and Cloud-based Infrastructures,10.57041/pzctkn41,Lanvin2022,cost;nids,yes,candidate
+2025,AlignAD-VAE: A Variational Autoencoder with MMD-Based Dataset Alignment for Network Anomaly Detection,10.1109/trustcom66490.2025.00100,Cantone2024,repair;transfer;nids,yes,candidate
+2025,Comprehensive Threat Validation for Enhanced Network Security,10.1109/icici65870.2025.11069798,Rosay2022,repair;fs;nids,yes,candidate
+2025,Enhanced Intrusion Detection via Hybrid Data Resampling and Feature Optimization,10.1109/access.2025.3602562,Engelen2021;Rosay2021,repair;transfer;fs;nids,yes,candidate
+2025,Flag the Flow: AI-Powered Anomaly Detection for Data Exfiltration in Network Traffic,10.1109/icca66035.2025.11430829,Cantone2024,repair;transfer;fs;nids,yes,candidate
+2025,FlowRefiner: A Robust Traffic Classification Framework against Label Noise,10.52202/085713-4270,Engelen2021;Liu2022,repair;transfer;nids,yes,candidate
+2025,Hybrid-CNNTree: A Convolutional Neural Network and Decision Tree Fusion Model for Wormhole Attack Detection,10.1109/access.2025.3626225,Engelen2021,split;transfer;nids,yes,candidate
+2025,R+R: From Claims to Crashes: A Systematic Re-evaluation of Graph-Based Network Intrusion Detection Systems,10.1109/acsac67867.2025.00050,Engelen2021,repair;transfer;nids,yes,candidate
+2025,Real-Time Detection of Multi-Stage Attacks Using Kill Chain State Machines,10.1109/cns66487.2025.11194951,Liu2022,cost;nids,yes,candidate
+2025,Self-Supervised Transformer-based Contrastive Learning for Intrusion Detection Systems,10.48550/arxiv.2505.08816,Engelen2021;Liu2022,transfer;cost;nids,yes,candidate
+2024,An Adversarial Robustness Benchmark for Enterprise Network Intrusion Detection,10.1007/978-3-031-57537-2_1,Lanvin2022;Liu2022,repair;transfer;nids,yes,candidate
+2024,Evaluating ML-based anomaly detection across datasets of varied integrity: A case study,10.1016/j.comnet.2024.110617,Engelen2021;Lanvin2022;Liu2022,repair;transfer;nids,yes,candidate
+2024,Machine Learning in Network Intrusion Detection: A Cross-Dataset Generalization Study,10.1109/access.2024.3472907,Engelen2021;Lanvin2022;Rosay2022;Liu2022,repair;transfer;nids,yes,candidate
+2024,Quality Analysis in IDS Dataset: Impact on Model Generalization,10.1109/cns62487.2024.10735570,Liu2022,repair;transfer;nids,yes,candidate
+2024,Reliable feature selection for adversarially robust cyber-attack detection,10.1007/s12243-024-01047-z,Lanvin2022;Liu2022,repair;transfer;fs;nids,yes,candidate
+2023,Errors in the CICIDS2017 Dataset and the Significant Differences in Detection Performances It Makes,10.1007/978-3-031-31108-6_2,Engelen2021;Rosay2022,repair;split;nids,yes,candidate
+2027,Auditable feature-importance allocation for low-false-positive NetFlow anomaly detection,10.1016/j.jisa.2026.104752,Cantone2024,,no,excluded: not network intrusion detection by keyword
+2027,Cross-dataset transfer behaviour of hybrid network intrusion detectors: A benchmark with evolutionary hyperparameter optimisation,10.1016/j.patrec.2026.12.011,Engelen2021;Cantone2024,transfer;nids,no,excluded: no matching combination
+2027,Discrimination recovery and threshold reliability in cross-domain network intrusion detection,10.1016/j.jisa.2026.104758,Cantone2024,nids,no,excluded: no matching combination
+2027,"Feature engineering paradigms for modern malware detection: A structured review of representations, benchmarks, and adversarial robustness",10.1016/j.array.2026.101527,Liu2022,,no,excluded: not network intrusion detection by keyword
+2027,How evaluation protocol choices inflate intrusion detection accuracy: A three-dataset systematic study,10.1016/j.cose.2026.105218,Engelen2021,nids,no,excluded: no matching combination
+2027,RobustSec: Robustness evaluation of tabular network intrusion detectors under schema-constrained threat models,10.1016/j.softx.2026.103271,Engelen2021,nids,no,excluded: no matching combination
+2026,A Backbone-Conditioned Pareto Analysis Framework for Preference-Aware IDS Defense Selection,10.3390/bdcc10110365,Cantone2024,nids,yes,excluded: no matching combination
+2026,A CTI-Utility Assessment Approach for Integrating Vulnerability Intelligence into Flow-Based NIDS,10.3390/jcp6060224,Lanvin2022,split;nids,yes,excluded: no matching combination
+2026,A Comparative Evaluation of Shap and Lime for Explainable Machine Learning-Based Intrusion Detection,10.1109/NMITCON70171.2026.11754383,Engelen2021,fs;nids,yes,excluded: no matching combination
+2026,A Comparative Study of Machine Learning Approaches for Network Intrusion Detection Using Multi-Source Document Merging on the CIC-IDS2017 Dataset,10.1109/ICICKE70053.2026.11795891,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,A Comparative Study on the Performance of Explainable Artificial Intelligence-Based Intrusion Detection Systems,10.58873/sict.v5i1.46,Rosay2022,fs;nids,yes,excluded: no matching combination
+2026,A Configurable Rule-Based Platform for Attack-Triggered PCAP Segmentation and Session-Level Multi-Protocol Feature Extraction,10.3390/app162110907,Lanvin2022,split;nids,yes,excluded: no matching combination
+2026,"A Controlled Virtual Environment for High-Quality, Realistic, and Accurately Labeled Data Generation in Network Security",10.34726/hss.2026.133086,Lanvin2022,nids,yes,excluded: no matching combination
+2026,A Deployment-Oriented and Resource-Efficient Neuro-Symbolic Framework for Explainable DDoS Detection in Operational Technology Networks,2608.16769,Engelen2021;Liu2022,split,yes,excluded: not network intrusion detection by keyword
+2026,A Dual-Model Framework for Detecting IPv4 Fragmentation-Consistent Traffic Patterns in Flow-Level Datasets,10.3390/network6030055,Engelen2021,repair;nids,yes,excluded: no matching combination
+2026,A First-Principles Evaluation of Graph-Based Network Intrusion Detection Systems,10.1145/3830454.3846576,Liu2022,nids,yes,excluded: no matching combination
+2026,A Generative-AI Methodology for Threat Intelligence and Adversary Simulation in Network Intrusion Detection,10.1109/gaiss66401.2026.11779726,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,A HYBRID DEEP LEARNING FRAMEWORK FOR ENHANCED THREAT DETECTION IN WIRELESS SENSOR NETWORKS,10.70917/ijcisim-2026-2223,Pekar2024,nids,yes,excluded: no matching combination
+2026,A Health Index for Online Monitoring of Multi-Class SVM Cyberattack Classifiers,10.1109/milcom67113.2026.11819918,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2026,A Hybrid Federated Transfer Learning Framework for Intelligent Intrusion Detection in IoT Networks,10.59628/jast.v4i11.3527,Engelen2021,repair;nids,yes,excluded: no matching combination
+2026,A Hybrid Graph Attention and Transformer-Based Intrusion Detection Framework for Secure Vehicular Networks,10.1109/ACCESS.2026.3759612,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,A Hybrid LSTM-GNN-Q-Learning Model for Zero-Day Attack Detection: Evaluation on CICIDS2017 with Simulated Zero-Day Setting,10.63158/journalisi.v8i3.1670,Engelen2021,nids,yes,excluded: no matching combination
+2026,A Hybrid Rule-Based and Machine Learning Approach for Network Intrusion Detection and Traffic Analysis,10.55248/gengpi.07.1126.39055,Rosay2022,nids,yes,excluded: no matching combination
+2026,A Leakage-Controlled Fail-Closed Protocol for Prospective-Replay Evaluation of Adaptive Network Intrusion Detection,10.21203/rs.3.rs-11247634/v1,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,A Lightweight Agentic Self-Adaptive Intrusion Detection System for Flow-Based Network Traffic,10.1109/compsac69091.2026.00383,Rosay2021,transfer;nids,yes,excluded: no matching combination
+2026,A Lightweight Hybrid CNN-CBAM With Transfer Learning for Real-Time DDoS Detection in IIoT Edge Gateways,10.1109/ojcoms.2026.3760500,Lanvin2022;Engelen2021,transfer,yes,excluded: not network intrusion detection by keyword
+2026,A Lightweight and Explainable Machine Learning Framework Network Intrusion Detection and Monitoring,10.55041/ijsrem.istcesd047,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,"A Multi-Layer Security Architecture for Smart-City IoT with Measured Limits: Edge Intrusion Detection, Screened Federated Learning and Ledger-Anchored Model Provenance",10.3390/smartcities9100171,Cantone2024,nids,yes,excluded: no matching combination
+2026,A No-Defense Defense Against Gradient-Based Adversarial Attacks on ML-NIDS: Is Less More?,10.1109/cns69863.2026.11720893,Liu2022,nids,yes,excluded: no matching combination
+2026,A Novel Hybrid Evolutionary Transformer-Long Short-Term Memory Model for Unified Anomaly Detection in IoT and Cyber-Physical Networks,10.32604/cmc.2026.081311,Engelen2021;Liu2022;Rosay2021,nids,yes,excluded: no matching combination
+2026,A PLATFORM FOR AUTOMATED GENERATION OF LABELED NETWORK TRAFFIC DATASETS FOR TRAINING INTRUSION DETECTION SYSTEMS,10.34219/2078-8320-2026-16-4-164-176,Lanvin2022,repair;nids,yes,excluded: no matching combination
+2026,A Practical Enhancement for Intrusion Detection Systems With Validation-Gated Mixture-of-Experts (VG-MoE),10.1109/cai68641.2026.11536604,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,A Real-World Dataset to Enhance Intrusion Detection in SDN-IoT Systems,10.1007/978-981-95-6857-4_4,Liu2022,nids,no,excluded: no matching combination
+2026,A Reliability-Aware Edge–Cloud Framework for Early Intrusion Detection in IoT Networks,10.3390/electronics15163506,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,A Reliable Stream Learning Model for Network Intrusion Detection Systems,10.5753/jbcs.2026.5608,Liu2022,nids,yes,excluded: no matching combination
+2026,"A Review of CNN-LSTM-Based Network Intrusion Detection: Architecture Evolution, Evaluation Evidence, and Application Challenges",10.70267/cai.v3n7.2736,Lanvin2022,nids,yes,excluded: no matching combination
+2026,A Robust LightGBM-Based Machine Learning Framework for Network Outlier Detection,10.65630/ijrretas.2026.v12i71-14,Engelen2021,transfer;fs;nids,yes,excluded: no matching combination
+2026,A SCALABLE MACHINE LEARNING PIPELINE FOR DETECTING AND CATEGORIZING CYBERATTACKS IN LARGE-SCALE NETWORK FLOW DATA,10.5281/zenodo.24714227,Lanvin2022,,no,excluded: not network intrusion detection by keyword
+2026,A Synthetic PCAP Benchmark for Evaluating Temporal Learning in Sequence-Based Intrusion Detection,10.1109/CyMaEn69506.2026.11798523,Engelen2021;Liu2022,split;nids,yes,excluded: no matching combination
+2026,A Synthetic Telemetry Dataset Across the Seven OSI Layers with a Five-Level Criticality Scheme for Cyber Resilience Analysis,10.3390/data11120350,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,"A Systematic Review of Intrusion Detection Systems for Internet of Medical Things: Performance, Efficiency, Explainability, and Generalization",10.1145/3816026,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,A Traffic-Aware Adaptive Intrusion Detection System for Dynamic Network Conditions,10.2139/ssrn.6653559,Cantone2024,nids,yes,excluded: no matching combination
+2026,A Tri-Hybrid GWO-PSO-FA Framework for Feature Selection in Deep Learning-Based Intrusion Detection,10.48084/etasr.20253,Rosay2022,transfer;fs;nids,yes,excluded: no matching combination
+2026,A Two-Stage Hybrid Pipeline for Real-Time Network Anomaly Detection and Attack Classification: A Dependency-Free Java Implementation Evaluated under Cross-Dataset Domain Shift,10.1109/asyu71790.2026.11772389,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,A Unified Framework for Intelligent Cyber Attack Detection and Alert Correlation,10.48550/arxiv.2611.26824,Lanvin2022,nids,yes,excluded: no matching combination
+2026,A comprehensive analysis of explainable AI-driven machine learning techniques for network intrusion detection systems,10.1016/j.hcc.2026.100423,Rosay2021,transfer;nids,yes,excluded: no matching combination
+2026,"A comprehensive literature review on intrusion detection datasets for UAVs: taxonomy, challenges, future directions, and recommendations",10.1080/23742917.2026.2651709,Engelen2021,nids,yes,excluded: no matching combination
+2026,A fault diagnosis method for business management system based on convolutional neural network,10.3389/fphy.2026.1650701,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2026,A hybrid LightGBM and attention-based deep network for multi-class network intrusion detection across IoT datasets,10.1007/s43926-026-00575-5,Lanvin2022;Engelen2021;Cantone2024,split;nids,yes,excluded: no matching combination
+2026,A hybrid explainable intrusion detection system for fair and trustworthy cybersecurity,10.1016/j.compeleceng.2026.111218,Engelen2021,nids,no,excluded: no matching combination
+2026,A minimalistic yet effective domain adaptation strategy for IoMT network intrusion detection,10.1007/s43926-026-00288-9,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,A neuro-fuzzy agent for open-set intrusion recognition using a heterogeneous threat knowledge graph and feedback-gated prototype updates,10.1016/j.asoc.2026.116976,Liu2022,nids,no,excluded: no matching combination
+2026,A novel parallel multi-stage architecture for network intrusion detection,10.1080/23742917.2026.2744749,Rosay2022;Rosay2021,nids,yes,excluded: no matching combination
+2026,A novel perturb-ability score to mitigate evasion adversarial attacks on flow-based ML-NIDS,10.1016/j.jisa.2026.104409,Liu2022,fs;nids,yes,excluded: no matching combination
+2026,A practical and efficient anomaly detection scheme in network data security for edge devices,10.1016/j.asej.2026.104272,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2026,A survey on recent recurrent neural networks based intrusion detection systems,10.1016/j.asoc.2026.114761,Rosay2022,nids,no,excluded: no matching combination
+2026,A systematic review of DoS and DDoS attack detection in cloud environments: evolutionary trends and the emerging role of meta-learning for cross-domain adaptability,10.3389/frai.2026.1958096,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,A systematic review of deep learning based intrusion detection for Internet of Things networks,10.1007/s43926-026-00523-3,Engelen2021;Cantone2024,nids,yes,excluded: no matching combination
+2026,"A transfer-aware, deployment-oriented evaluation framework for NetFlow-based intrusion detection systems (TAN-IDS)",10.1371/journal.pone.0346801,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,ADAPT: Detection of Evolving Apts Across Domains via Continual Few-Shot Meta-Learning,10.1109/csr69374.2026.11759600,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2026,ADFR-iSAE Framework for Advanced Persistent Threat (APT) Attack Detection,2612.16289,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,AFC-MLC: Malicious Traffic Detection from Noisy Label via Activated Feature Constraints,10.1145/3819836.3819857,Liu2022,repair,yes,excluded: not network intrusion detection by keyword
+2026,AI & ML Based Host and Network Intrusion Detection System,10.5281/zenodo.24411806,Rosay2022,nids,yes,excluded: no matching combination
+2026,AI-Based Cyber Security Dashboard and Risk Management,10.48175/ijarsct-41838,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,AI-Based Intrusion Detection for Cybersecurity in Drone Communication,,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,AI-Driven Network Intrusion Detection System Using Machine Learning,10.17148/ijarcce.2026.15923,Cantone2024,nids,yes,excluded: no matching combination
+2026,AI-Enhanced Intelligent Network Intrusion Detection System for DDoS Attack,10.1109/icwite70404.2026.11764852,Cantone2024,fs;nids,yes,excluded: no matching combination
+2026,"AI-driven cybersecurity for industrial internet of things: architectures, challenges, datasets, and future research directions",10.3389/fdata.2026.1938279,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Adaptability Over Accuracy: Strengthening Intrusion Detection Systems for Zero-Day Attacks,10.1109/icisessc68634.2026.11542769,Cantone2024,nids,yes,excluded: no matching combination
+2026,Adapting the IDS-ML Framework for Automated Attack Detection on Edge Devices,10.3390/a19050417,Engelen2021,nids,yes,excluded: no matching combination
+2026,Adaptive Anomaly Detection in Evolving Network Environments,10.11575/prism/52339,Lanvin2022,nids,yes,excluded: no matching combination
+2026,Adaptive Real-Time Ransomware Detection Using Processor-Disk Behavior Analysis with Intelligent Threat Response Mechanisms,10.1109/icvadv67766.2026.11469838,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2026,Adaptive active-defense hardening of ML-based NIDS against RL-driven adversaries: A comparative analysis with static defenses,10.1016/j.jisa.2026.104496,Liu2022,nids,no,excluded: no matching combination
+2026,Adaptive and Uncertainty-Aware Intrusion Detection with Hybrid Meta-learning Under Proxy-Adversarial Exposure,10.1007/978-3-032-32767-3_4,Cantone2024,nids,no,excluded: no matching combination
+2026,Adaptive fusion of closed-world and open-set detectors for zero-day attack generalization in industrial IoT intrusion detection,10.1007/s10586-026-06631-7,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Advancing Multidisciplinary Research for Sustainable Innovation and Global Excellence,10.65647/msp/144/2026,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2026,Adversarial DNS Exfiltration: Framework and Defense Evaluation,10.1007/978-3-032-32578-5_9,Cantone2024,,no,excluded: not network intrusion detection by keyword
+2026,"Adversarial Machine Learning against Network Intrusion Detection: A Review of Threat Models, the Realizability Gap and Evaluation Practice",10.34739/si.2026.34.05,Engelen2021,nids,yes,excluded: no matching combination
+2026,Adversarial attacks against network intrusion detection systems: Bridging the gap between theoretical vulnerabilities and practical constraints,10.1016/j.iot.2026.101997,Liu2022;Cantone2024,nids,yes,excluded: no matching combination
+2026,AlertSAGE: Semantic-Aware Alert Graph Embedding for Cybersecurity Incident Discovery,10.1007/978-3-032-27993-4_29,Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,An Audit of Temporal and Acquisition Confounds in the TON_IoT Telemetry Datasets,10.47001/cjesr/2026.311004,Lanvin2022,split,yes,excluded: not network intrusion detection by keyword
+2026,An Empirical Study of Cross-Domain Generalization in Network Intrusion Detection,10.1007/978-981-92-6843-6_32,Cantone2024,transfer;nids,no,excluded: no matching combination
+2026,An Empirical Study on Configuration Robustness of Unsupervised IDs,10.1109/noms69089.2026.11668115,Liu2022,nids,yes,excluded: no matching combination
+2026,An Experimental Analysis of ML Techniques for Intrusion Detection Across Multiple Benchmark Datasets,10.1109/NETCRYPT70801.2026.11822754,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,An Explainable AI Audit of Temporal Signatures in Botnetand Multi-Vector Cyber-Attacks,10.21203/rs.3.rs-10291522/v1,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,An Explainable Machine Learning Framework for Network Intrusion Detection and Cybersecurity,10.1109/inc470839.2026.11828700,Rosay2022,fs;nids,yes,excluded: no matching combination
+2026,An Explainable Multi-Criteria Decision-Making Framework for Evaluating Malware Detection Models Across Heterogeneous Datasets,10.3390/mca31050184,Cantone2024,transfer,yes,excluded: not network intrusion detection by keyword
+2026,An Explainable XGBoost Intrusion Detection Framework for Multi-Class Cyber Attack Detection on the CICIDS2017 Benchmark Dataset,10.1109/ICECA70594.2026.11789810,Engelen2021,fs;nids,yes,excluded: no matching combination
+2026,An Intelligent Machine Learning Framework for Adaptive Cyber Threat Detection Across Multi-Cloud Computing Environments,10.64751/p95nnn95,Cantone2024,nids,yes,excluded: no matching combination
+2026,An Intelligent Machine Learning Framework for Real-Time Cyber Threat Detection in Network Traffic,10.55041/ijsmt.v2i3.053,Cantone2024,nids,yes,excluded: no matching combination
+2026,An Interpretable ANN-Based Intrusion Detection System Using SMOTE and Bayesian Optimization,10.18196/jrc.v7i1.26715,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,An Investigation of an Explainability-Driven Hybrid Model for Flow-Based Intrusion Detection,10.1109/sist61674.2026.11596335,Lanvin2022;Engelen2021,nids,yes,excluded: no matching combination
+2026,An Overview of Various Frame Works on Learning Based Adaptive Cyber Security on Software Defined Embedded Systems,10.65521/ijasret.v10i8.3938,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,An explainable stacking ensemble machine learning model for denial-of-service attack detection,10.64497/jssci.245,Rosay2022,fs;nids,yes,excluded: no matching combination
+2026,An interpretable intrusion detection system for software defined networks using feature optimization and temporal learning,10.1038/s41598-026-68732-y,Liu2022,fs;nids,yes,excluded: no matching combination
+2026,Analysis on Captured Traffic of Internet of Things Botnets Using T-Pot,10.1007/978-3-032-35579-9_11,Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,Ano2Rule: Rule-Based Global Interpretation for Unsupervised Anomaly Detection in Security,10.1109/TDSC.2026.3667688,Liu2022,nids,yes,excluded: no matching combination
+2026,Architecting Security: A Novel Sdn Ddos Data-Set For Enhanced Threat Intelligence and Mitigation,10.1109/ce2ct68422.2026.11756488,Pekar2024,nids,yes,excluded: no matching combination
+2026,"Artificial Intelligence for Intrusion Detection and Prevention: A Systematic Review of Methods, Challenges, and Future Directions",10.3390/network6040102,Engelen2021,nids,yes,excluded: no matching combination
+2026,Asymmetric Cross-Domain Generalization in Smart-City Intrusion Detection: A Dual-Dataset Machine Learning Benchmark,10.1109/ACCESS.2026.3761868,Engelen2021;Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Attention-LSTM with Model Interpretability in Intrusion Detection System,10.1109/acroset70960.2026.11742320,Cantone2024,nids,yes,excluded: no matching combination
+2026,Attention-based feature selection with hybrid deep learning models for network intrusion detection,10.1088/2631-8695/ae701e,Liu2022,transfer;fs;nids,yes,excluded: no matching combination
+2026,Auditing timing measurements and the benefits of browsing examples when training anonymous traffic classifiers,10.21203/rs.3.rs-11661576/v1,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2026,"AutoML for Network-Based Intrusion Detection: Evaluation Practice, Dataset Quality, and Deployment Constraints",10.3390/fi18080383,Lanvin2022,split;nids,yes,excluded: no matching combination
+2026,Autoencoder Versus CNN-1D for Network Traffic Intrusion Detection: A Reproducible Comparative Evaluation with Per-Class Analysis on CSE-CIC-IDS2018,10.3390/jcp6050183,Cantone2024,repair;nids,yes,excluded: no matching combination
+2026,Automated Neural Architecture Search for Robust and Interpretable Network Intrusion Detection Using CICIDS 2017,10.1109/ismartcomp69669.2026.11801849,Rosay2022;Engelen2021,nids,yes,excluded: no matching combination
+2026,Ağ saldırısı tespitinde değerlendirme ve açıklama güvenilirliği: Yüksek başarımın ve SHAP–LIME açıklamalarının birlikte sorgulanması,10.65206/pajes.1972642,Rosay2022;Cantone2024,fs;nids,yes,excluded: no matching combination
+2026,BARS: Benign-Anchored Ranking and Selection for False Alarm Reduction in Network Intrusion Detection,10.48550/arxiv.2607.13203,Lanvin2022,fs;nids,yes,excluded: no matching combination
+2026,BAg-IDS: A Blockchain-Enabled Agentic AI Architecture for Trustworthy Intrusion Detection,10.21203/rs.3.rs-10843028/v1,Lanvin2022,nids,yes,excluded: no matching combination
+2026,BHM-IDS: Behavior-Driven Hierarchy and Multi-Dataset Training for Cross-Dataset Generalization,10.3390/app16167885,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,BQEB SecBench: A Reproducible Cyber-Resilience Benchmark Framework for Intelligent Energy Systems,10.63412/gx3pc453,Engelen2021,split,yes,excluded: not network intrusion detection by keyword
+2026,BRIDGE and TCH-Net: Heterogeneous Benchmark and Multi-Branch Baseline for Cross-Domain IoT Botnet Detection,10.2139/ssrn.6590314,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,BaS-NIDS: A Network Intrusion Detection System Integrating Flow Behavior and Payload Semantics,10.1109/isctis70043.2026.11572201,Liu2022;Engelen2021,nids,yes,excluded: no matching combination
+2026,Benchmarking Heterogeneous AI Learning Paradigms for Intrusion Detection on CICIDS2017,10.1109/ICCST69642.2026.11833552,Engelen2021,nids,yes,excluded: no matching combination
+2026,"Benign-Only Training for Network Intrusion Detection: A Comparative Study of Isolation Forest, One-Class SVM, and Autoencoders",10.1109/radioelektronika71189.2026.11726544,Cantone2024,nids,yes,excluded: no matching combination
+2026,"Beyond Accuracy: Stable, Meaningful, and Actionable Explanations for Multi-Attack IDS",10.2139/ssrn.6603944,Pekar2024,,no,excluded: not network intrusion detection by keyword
+2026,Beyond the Black Box: Applying XAI to Supervised Multiclass Intrusion Detection,10.1109/southeastcon63549.2026.11476109,Liu2022,nids,yes,excluded: no matching combination
+2026,Beyond the Tesseract: Trustworthy Dataset Curation for Sound Evaluations of Android Malware Classifiers,10.1109/satml68715.2026.00052,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,Bidirectional Cross-Dataset Generalization and Label-Efficient Adaptation for 5G Network Intrusion Detection,10.5281/zenodo.21678600,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,"Bidirectional Cross-Dataset Transfer for Network Intrusion Detection: Feature-Space Auditing, Label Efficiency, and Model-Family Asymmetry",10.37385/jaets.v8i1.11215,Liu2022;Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Bidirectional Feature-Subset Transfer between Binary Intrusion Detection and Multiclass Attack Attribution in IoT Communication Networks,10.32520/stmsi.v15i11.7048,Liu2022,repair;nids,yes,excluded: no matching combination
+2026,Binary and Multiclass Cyberattack Classification on GeNIS Dataset,10.1007/978-3-032-20018-1_18,Engelen2021;Lanvin2022;Liu2022;Rosay2021,,no,excluded: not network intrusion detection by keyword
+2026,BloBS-FL: A Robust Architecture of Blockchain Based Decentralized Split Federated Learning,10.1109/comsnets67989.2026.11418208,Engelen2021,nids,yes,excluded: no matching combination
+2026,Blockchain-Enabled Automated Incident Response Driven by Artificial Intelligence,10.1109/ignite69592.2026.11706522,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2026,"Blockchain-Enabled Federated Learning: A Survey on System Design, Key Challenges, and Future Directions",10.3390/electronics15081572,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2026,BotDefendX: Extracting Explainable Intelligence from Encrypted Network Data,10.18280/ijsse.161016,Lanvin2022,,yes,excluded: not network intrusion detection by keyword
+2026,Breaking GNN-Based NIDS via Hard-Label Black-Box Flow Injection Attacks,10.1007/978-3-032-38702-8_13,Lanvin2022,nids,no,excluded: no matching combination
+2026,Bridging Training–Deployment Gap in Intrusion Detection With Source-Free Domain Adaptation,10.1109/tnsm.2026.3723866,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Building a supervised–unsupervised ensemble for intrusion detection systems using model calibration and decision fusion,10.1016/j.comnet.2026.112905,Rosay2022,nids,yes,excluded: no matching combination
+2026,CASCADED HYBRID ARCHITECTURE FOR NETWORK ANOMALY DETECTION BASED ON ISOLATION FOREST AND GAN AUTOENCODERS,10.23939/ictee2026.01.030,Engelen2021,nids,yes,excluded: no matching combination
+2026,CG-MSLC: Malicious Traffic Detection from Noisy Label and Imbalanced Data,10.1007/978-981-92-3551-3_30,Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,COMPARATIVE ANALYSIS OF DEEP AND MACHINE LEARNING METHODS FOR NETWORK INTRUSION DETECTION,10.28925/2663-4023.2026.32.1115,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,CT-Explain: Explaining Continuous-Time Dynamic Graph Neural Networks with Conformal Safety Certification for Human–AI Collaboration,10.1007/978-3-032-43720-4_7,Cantone2024,,no,excluded: not network intrusion detection by keyword
+2026,CUTIE: Component-specific Unsupervised Technique for In-node Examination,10.1016/j.comnet.2026.112339,Pekar2024,nids,yes,excluded: no matching combination
+2026,Calibrated Network Security Situation Prediction Based on Neural Granger Causal Representation and Bayesian Graph Neural Networks,10.1002/cpe.70760,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2026,"Calibration Granularity, Not Contamination: Diagnosing a TCN Anomaly Detector’s False Positive Advantage in Cross-Dataset IoT Traffic",10.3390/fi18090447,Cantone2024,repair;split;transfer;fs,yes,excluded: not network intrusion detection by keyword
+2026,Candidate Comparability Before Promotion: Conditional Validation in Adaptive Network Intrusion Detection,10.48550/arxiv.2609.04388,Engelen2021;Lanvin2022,nids,yes,excluded: no matching combination
+2026,"Causal-Enhanced Dynamic Bit Width Encoding for IoV Anomaly Detection: A Lightweight Framework That Achieves Stability, Interpretability, and Noise Robustness",10.1109/jiot.2026.3734716,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2026,Class-Aware Knowledge Distillation for Detecting Rare Attacks with Tiny IoT Intrusion Detection Models,10.56979/1102/2026/1676,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,Class-Conditional Shift and Label-Free Adaptation in Cross-Network IoT Intrusion Detection: An Empirical Study,10.3390/s26248030,Cantone2024,repair;nids,yes,excluded: no matching combination
+2026,Classification of Low-Observable Aerial Objects Using Micro-Doppler Signatures and Deep Learning,10.23919/irs70539.2026.11548920,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2026,Cloud Computing Security with Machine Learning-Based Intrusion Detection Systems,10.1109/chandicon70877.2026.11767511,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,CoLD: Collaborative Label Denoising Framework for Network Intrusion Detection,10.14722/ndss.2026.231950,Engelen2021,nids,yes,excluded: no matching combination
+2026,Comparative Analysis Network-Based Intrusion Detection Framework using Machine-Learning with Python and MERN Stack,10.1109/acroset70960.2026.11742506,Cantone2024,repair;nids,yes,excluded: no matching combination
+2026,Comparative Analysis of Machine Learning Algorithms for Real-Time Cyberattack Detection,10.5281/zenodo.25389138,Engelen2021;Cantone2024,nids,yes,excluded: no matching combination
+2026,Comparative Evaluation of Loss Function-Based Imbalance Mitigation Methods for Intrusion Detection,10.1109/lanman69841.2026.11623485,Cantone2024;Rosay2021,repair;nids,yes,excluded: no matching combination
+2026,Comparison of Temporal Flow Aggregation Strategies for Transformer-Based Network Intrusion Detection,10.1007/978-3-032-29251-3_15,Cantone2024,nids,no,excluded: no matching combination
+2026,ConCap: Practical Network Traffic Generation for (ML-and) Flow-based Intrusion Detection Systems,10.1109/satml68715.2026.00051,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2026,Confusion-Aware Explainable Alert Triage for Network Intrusion Detection,10.3390/app162110746,Engelen2021,nids,yes,excluded: no matching combination
+2026,Cost-Aware Confidence-Gated Two-Stage Network Intrusion Detection Under a Cross-File Cross-Class Stress Test,10.1007/978-981-92-6843-6_31,Cantone2024,nids,no,excluded: no matching combination
+2026,Cost-Aware Lightweight Deep Learning for Intrusion Detection: A Comparative Study on UNSW-NB15 and CIC-IDS2017,10.3390/electronics15081603,Pekar2024,nids,yes,excluded: no matching combination
+2026,Cross-Dataset Generalization in Intrusion Detection Systems Using Transfer Learning,10.1109/access.2026.3700037,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Cross-Dataset Generalization in Malware Traffic Classification: A Comparative Study with SHAP Explainability,10.67535/tsp.000003.018,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Cross-Dataset Generalization of Random Forest Classification Models for IoT Network Traffic Attack Detection,10.1007/978-3-032-29251-3_20,Cantone2024,transfer;nids,no,excluded: no matching combination
+2026,"Cross-Dataset Intrusion Detection under Benchmark Shift: Directed Transfer, Probability Calibration, and Alert Burden",10.66261/vx9swp16,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Cross-Dataset Semantic Discovery for Network Intrusion Detection Systems,10.1109/icccs69761.2026.11613514,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Cross-Dataset Temporal and Semantic Generalization of Intrusion Detection Models for the Future Internet,10.3390/fi18040194,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Cross-Domain Generalization Failure in Lightweight Intrusion Detection Models for IIoT Networks,10.2139/ssrn.7030580,Engelen2021;Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Cross-Plant Few-Shot Attack Recognition and Detection in Industrial Control Systems,10.3390/s26206360,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,"Cross-Temporal Long-Tailed Network Intrusion Detection: A Systematic Comparison of Margin-Based Losses, Prior-Adjusted Losses and Diffusion-Based Oversampling on CIC-IDS2017 and CSE-CIC-IDS2018",10.55708/js0512002,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2026,Cross-domain generalization for IoT intrusion detection with lightweight deep learning and knowledge transfer-aided genetic optimization,10.1016/j.jnca.2026.104605,Cantone2024,transfer;nids,no,excluded: no matching combination
+2026,Cross-domain generalization strategies for IoT cyberattack detection using flow-based features,10.1016/j.iot.2026.102044,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Cross-domain malware image classification using unified deep learning and domain adaptation models,10.1007/s11416-026-00625-0,Cantone2024,transfer,no,excluded: not network intrusion detection by keyword
+2026,Cross-network transferability of AI-based network intrusion detection systems in heterogeneous Internet of Things environments,10.1016/j.comnet.2026.112434,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,DDoSimu5G: A Simulator to Model D2D Botnet DDoS Traffic Loads on 5G Components,10.1145/3806789.3810250,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,DELP-Net: A Differentiable Entropy Layer Pyramid Network for End-to-End Low-Rate DoS Detection,10.3390/e28030328,Liu2022,nids,yes,excluded: no matching combination
+2026,DL-GovGuard: a deep learning-based cyber threat prediction framework for E-Governance portals,10.1007/s00521-026-12699-4,Cantone2024,,no,excluded: not network intrusion detection by keyword
+2026,DMR-HDM: Data augmentation method based on Dual-Modal Representation and Hierarchical Diffusion Model for network intrusion detection,10.1016/j.jnca.2026.104566,Engelen2021,nids,no,excluded: no matching combination
+2026,DSET: Dual-task self-supervised learning for few-shot encrypted malicious traffic detection,10.1016/j.jnca.2026.104602,Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,Deep Learning Model-Based Spatiotemporal Causality-Inspired Fusion for Cyber Attack Behavior Identification,10.1109/ticps.2026.3709779,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Deep Learning for Cyber Threat Detection and Mitigation in Healthcare-IoT,10.48550/arxiv.2608.00118,Rosay2022,nids,yes,excluded: no matching combination
+2026,"Deep Learning for Cybersecurity: A Structured Review of Threat Detection, Intrusion Prevention, and Emerging Challenges",10.29196/jubpas.v34i4.7038,Lanvin2022;Engelen2021,nids,yes,excluded: no matching combination
+2026,Deep Learning-Based Framework for Zero-Day Attack Detection in Encrypted Network Traffic Using Python,10.71229/0rxvc265,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,DeepChronos: Temporal Neuro-Symbolic Reasoning for Multi-Step Attack Detection,10.48550/arxiv.2611.12760,Cantone2024,nids,yes,excluded: no matching combination
+2026,DeepWeave: Weaving Neural and Symbolic Evidence for ML-Based Network Intrusion Detection System,10.48550/arxiv.2610.41541,Engelen2021;Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Denoising Adaptive Multi-Branch Architecture for Detecting Cyber Attacks in Industrial Internet of Services,10.3390/jcp6010026,Liu2022,transfer;nids,yes,excluded: no matching combination
+2026,Deployment-Oriented Network Intrusion Detection System Via Unsupervised Domain Adaptation,10.1109/tccn.2026.3741946,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Deployment-oriented evaluation of deep learning network intrusion detection systems,10.3389/frcmn.2026.1863367,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Design of Network Traffic Analysis Models Based on Deep Neural Networks,10.3390/fi18030152,Engelen2021,nids,yes,excluded: no matching combination
+2026,Design of a Unified Monitoring Tool for Detecting Anomalies in High Performance Computing Systems,10.1109/CCNC65079.2026.11366329,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,Designing a Resource-Efficient Convolutional Neural Network for DDoS Detection in 5G IoT Environments,10.1109/CloudCom71355.2026.00056,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,Detecting New Attacks under Concept Drift in Intrusion Detection Systems Using Autoencoder Networks and Gaussian Mixture Models,10.5220/0014420800004052,Liu2022,transfer;nids,yes,excluded: no matching combination
+2026,Detecting Novel Concepts in Data Streams: To Infinity and Beyond,10.20381/ruor-31748,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2026,Detecting Unknown Cyberattacks on Traffic Management Center in C-ITS,10.1109/mcom.001.2500291,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2026,Detection and Anticipation of Cyberattacks in Institutional Networks Using Machine Learning Techniques,10.38124/ijisrt/26sep1439,Engelen2021,nids,yes,excluded: no matching combination
+2026,Detection of Anomalies in Network Traffic through the Integration of User Behavioral Profiling and Deep Learning,,Rosay2022,nids,yes,excluded: no matching combination
+2026,Detection of Cyber Attacks Using Machine Learning: A Comparative Study of Supervised and Unsupervised Models on CICIDS2017,10.1007/978-3-032-40818-1_6,Rosay2022;Cantone2024,nids,no,excluded: no matching combination
+2026,Detection of attacks on computer networks using machine learning – predictive model,10.12913/22998624/226855,Cantone2024,nids,yes,excluded: no matching combination
+2026,Detecção de Intrusão em Múltiplos Domínios com NIDS Baseado em Saídas Antecipadas,10.5753/sbseg_estendido.2026.27999,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Development of an Automated Network Forensics Analysis Tool Using PCAP Data,10.14569/ijacsa.2026.0170780,Pekar2024;Cantone2024,cost,yes,excluded: not network intrusion detection by keyword
+2026,Distributional Drift in IoT Intrusion Detection Systems: Implications for Cross-Dataset Generalisation,10.3390/electronics15112307,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Divergent Failure Modes of Two Intrusion Detection Benchmarks Under A Common Audit,10.63090/eijdsml/3139.7344.0012,Rosay2022,split;nids,yes,excluded: no matching combination
+2026,Do Transformers Actually Help Intrusion Detection? A Temporal Sequence Evaluation on CIC-IDS2017,10.48550/arxiv.2606.11098,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Does Data Augmentation Improve Rare-Attack Detection? A Compute-Matched and Replicated Evaluation of SMOTE and CTGAN,10.1109/SIN71704.2026.11797188,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Does It Generalize? A Cross-Dataset Study of Graph-Based Insider Threat Detection Beyond CERT,10.14569/ijacsa.2026.0170991,Cantone2024,repair;split;transfer,yes,excluded: not network intrusion detection by keyword
+2026,"Does Phishing Detection Transfer? A Cross-Dataset Audit of Lexical URL Classifiers, Dataset Artifacts and Calibrated Abstention",10.14569/ijacsa.2026.0171197,Engelen2021,repair;split;transfer,yes,excluded: not network intrusion detection by keyword
+2026,"Does quantum kernel alignment transfer across network intrusion datasets? Cross-dataset consistency, direct transfer and high performance computing cost of entanglement-based feature maps",10.1007/s11227-026-08899-3,Cantone2024;Engelen2021,transfer;nids,no,excluded: no matching combination
+2026,Dual-Threshold Conformal Deferral for Trustworthy Security Alert Triage,10.3390/electronics15184084,Engelen2021;Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,DualGuard: An Adaptive Detection Framework for Concurrent Malicious and Normality Drifts in Network Traffic,10.1109/TIFS.2026.3744632,Liu2022,transfer;nids,yes,excluded: no matching combination
+2026,"Défense en profondeur et détection d’intrusion par apprentissage automatique dans les réseaux de dispositifs médicaux connectés (IoMT) : conception, émulation sous GNS3 et évaluation d’une architecture hybride Suricata–Random Forest",10.36948/ijfmr.2026.v08i06.93526,Engelen2021,nids,yes,excluded: no matching combination
+2026,Early Detection of Classifier Health Deterioration Under Zero-Day Cyberattacks,10.1109/icnccom69117.2026.11736219,Rosay2022,nids,yes,excluded: no matching combination
+2026,Edge weight concentration overcomes node degree blindness in graph based network intrusion detection,10.1007/s44354-026-00048-9,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Emerging Trends in AI-Driven Cybersecurity: Intelligent Threat Detection and Predictive Risk Management,10.5281/zenodo.25369066,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,Empirical Comparison of Centralized and Federated Learning for Intrusion Detection on Unseen Domains,10.23919/softcom70073.2026.11761118,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Enhance Malware Identification Technique Using Two Stage LGBM+GWO Optimization,10.1109/acroset70960.2026.11742346,Cantone2024,split;transfer,yes,excluded: not network intrusion detection by keyword
+2026,Enhancing Machine Learning for Anomaly Detection and Classification Using Entropy-Based Dataset Enrichment,10.17559/tv-20250827002928,Rosay2022,nids,yes,excluded: no matching combination
+2026,Enhancing Network Security Using Big Data Analytics and Machine Learning Models,10.1109/IECS69817.2026.11824241,Cantone2024,nids,yes,excluded: no matching combination
+2026,Enhancing Network and Endpoint Detection and Response Systems: A Grounded LLM-Assisted Contextual Analysis,,Cantone2024,cost,yes,excluded: not network intrusion detection by keyword
+2026,Enhancing intrusion detection generalization via diversity-driven multi-view ensemble learning in industrial systems,10.1016/j.future.2026.108458,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Ensuring Data Quality: a Verifiable Approach to Testbed Automation,10.1109/Cyber-AI70573.2026.11755190,Liu2022,nids,yes,excluded: no matching combination
+2026,Evading ML Network Intrusion Detection Systems for Modbus TCP with Problem-Space Perturbations,,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2026,Evaluación de Modelos de Aprendizaje Profundo y Series Temporales para la Detección de Amenazas en el Tráfico de Red,,Lanvin2022;Rosay2022,nids,yes,excluded: no matching combination
+2026,Evaluating 3DSPOPP from Visual Examples to Controlled Comparison for Network Attack Identification,10.1007/978-3-032-44234-5_12,Lanvin2022;Rosay2021,,no,excluded: not network intrusion detection by keyword
+2026,"Evaluating Detector-Assisted Traffic Control in Edge-IIoT Networks: Calibration, Artifacts, and Compact OVS/tc Executability",10.1016/j.iot.2026.102183,Engelen2021,repair,no,excluded: not network intrusion detection by keyword
+2026,Evaluating ML Algorithms for Internet of Things (IoT) Identity Attacks Using CICIDS2017 Dataset,10.1109/southeastcon63549.2026.11476485,Rosay2022,repair;nids,yes,excluded: no matching combination
+2026,Evaluating ML-based Intrusion Detection Systems: The Illusion of Model Efficacy,10.48550/arxiv.2609.02469,Lanvin2022;Liu2022;Cantone2024;Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,Evaluating meta-learning strategies for zero-day intrusion detection under data scarcity,10.1038/s41598-026-50116-x,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2026,Evaluating the robustness of explainable AI methods to adversarial attacks in intrusion and malware detection,10.1007/s44163-026-02587-0,Engelen2021,nids,yes,excluded: no matching combination
+2026,Evaluating transferability of machine learning models for DDoS detection,,Engelen2021;Lanvin2022,transfer;nids,yes,excluded: no matching combination
+2026,"Evasion adversarial attacks remain impractical against ML-based network intrusion detection systems, especially dynamic ones",10.1016/j.csa.2026.100140,Liu2022,repair;nids,yes,excluded: no matching combination
+2026,Evidence-Aware LLM-Assisted Autonomous Network Security and Defence,10.3390/computers15110837,Lanvin2022,repair,yes,excluded: not network intrusion detection by keyword
+2026,Evidence-Based Network Anomaly Detection via a Whitelist of Discretized Flow Signatures,10.2139/ssrn.7300329,Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,"Evidence-Bound Action Warrants for Agentic Security Operations: A Deterministic Gateway Enforcing Evidence Freshness, Calibrated Confidence, and Response Deadlines",10.3390/inventions11060128,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,Evidence-Constrained Semantic Blocks for Auditable Modbus IDS Evaluation,10.1109/eiecs72464.2026.11805402,Lanvin2022;Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Exact Polynomial-Degree Decomposition of a Network Intrusion Detector: Higher-Order Structure and the Reliability of Degree-Level Explanations,10.1109/access.2026.3753637,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Exact-Copy Invariance and Monotone Envelopes for the Artificial Age Score: Theory and Intrusion Detection Experiments,10.5281/zenodo.25267291,Engelen2021,nids,yes,excluded: no matching combination
+2026,Experimental evaluation of machine learning models for detecting cyber threats in network traffic,10.62660/bcstu/3.2026.158,Cantone2024,nids,yes,excluded: no matching combination
+2026,"Explainable AI (XAI) in Industrial Intrusion Detection: Stability, Agreement and Correctness of KernelSHAP and LIME Under a Data-Quality Audit",10.3390/make8120415,Lanvin2022,nids,yes,excluded: no matching combination
+2026,Exploring Feasibility of Diffusion-Based Traffic Generation for Small-Flow Attacks,10.23919/IFIPNetworking70592.2026.11579226,Engelen2021,nids,yes,excluded: no matching combination
+2026,FANCY-X: A nuclear power plant network testbed for cross-network cybersecurity evaluation and generalizability,10.1016/j.pnucene.2026.106444,Cantone2024,transfer,yes,excluded: not network intrusion detection by keyword
+2026,FLAccShield: Federated learning with accuracy-weighted aggregation for DDoS detection,10.52953/fnli6371,Engelen2021,nids,yes,excluded: no matching combination
+2026,FT-Transformer-Based IoT Network Attack Detection and Cross-Dataset Generalization Analysis,10.3390/electronics15122516,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,FTT-IDS: A Feature-Tokenizer Transformer with Conformal Triage for Shift-Aware Network Intrusion Detection,10.3390/fi18120700,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Feature Selection for Machine Learning-Based Multiclass Cyberattack Classification,10.62527/ijasce.8.2.303,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Feature-Space Adversarial Robustness Evaluation of Lightweight ML-Based Intrusion Detection for IoT and Healthcare-Sensing Networks,10.1109/access.2026.3732098,Engelen2021;Liu2022,transfer;nids,yes,excluded: no matching combination
+2026,Federated Detection of KNX Attacks with Network Flow Statistics in Industrial Environments,10.1109/CSR69374.2026.11760011,Engelen2021,nids,yes,excluded: no matching combination
+2026,Few-Shot Network Intrusion Detection Using Online Triplet Mining,10.3390/app16104589,Rosay2021,nids,yes,excluded: no matching combination
+2026,Flow-Based Analysis of Campus WiFi Traffic Anomalies Using Machine Learning,10.54783/ijsoc.v8i4.1872,Engelen2021;Liu2022;Cantone2024,repair;nids,yes,excluded: no matching combination
+2026,FlowMamba: Efficient and High-Fidelity Packet Attribute Generation for Network Flow Synthesis,10.48550/arxiv.2612.18308,Lanvin2022,nids,yes,excluded: no matching combination
+2026,"FlowTrace-IDB: An Integrated Benchmark for Network Intrusion Detection with Flow, Packet, and Label Alignment",10.1109/milcom67113.2026.11820239,Rosay2022;Engelen2021;Liu2022,repair;nids,yes,excluded: no matching combination
+2026,Forecasting Deployment‐Time Blind Spots in Language‐Model Intrusion Detection Agents: A Data‐Geometric Coverage Statistic and the Relay Condition That Carries It to the Agent,10.1111/exsy.70436,Lanvin2022,repair;nids,yes,excluded: no matching combination
+2026,Frequent Itemset Mining for Model Data Reduction,10.34190/iccws.21.1.4475,Liu2022,nids,yes,excluded: no matching combination
+2026,From Classical to Deep Learning: A Hybrid CNN–Ensemble Framework for Intrusion Detection in Internet of Medical Things,10.3390/computers15080512,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,From Hardening to Understanding: Adversarial Training vs. CF-Aug for Explainable Cyber-Threat Detection System,10.32604/cmc.2026.076608,Engelen2021,fs;nids,yes,excluded: no matching combination
+2026,From Intrusion Detection to Cyberattack Anticipation: A Critical Review of Self-Evolving AI for Pre-Attack Prediction in IoT-Enabled Critical Infrastructure,10.64388/irev10i3-1722890,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,From Risk Scores to Budget-Constrained Alert Streams: Temporal Evaluation of Flow-Level Network Intrusion Detection,10.3390/electronics15204854,Engelen2021,nids,yes,excluded: no matching combination
+2026,From Sensor to Server: Deployable Lightweight ML for IoT Intrusion Detection Across Network Layers,10.1109/jiot.2026.3680712,Cantone2024,nids,yes,excluded: no matching combination
+2026,Full-Lifecycle Dynamic Measurement Framework for Virtual Machines Using Kernel Integrity and Process Behavior,10.1109/cscwd68734.2026.11581496,Rosay2022,cost,yes,excluded: not network intrusion detection by keyword
+2026,GAN-DDA: An unsupervised hybrid intrusion detection system integrating GAN-based traffic modeling and dynamic dictionaries of IP addresses,10.1016/j.comnet.2026.112686,Liu2022,nids,no,excluded: no matching combination
+2026,GNN-Guided Selection of Benign-like Anomalies for Backdoor Attacks Against Network Intrusion Detection Systems,10.3390/electronics15194560,Engelen2021,repair;nids,yes,excluded: no matching combination
+2026,General Datasets Fusion and Validation for Machine Learning-Based APT Attack Detection,10.1109/ITNEC67763.2026.11750549,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,"Generalization-Aware and Explainable Machine Learning for Network Intrusion Detection: Feature Selection, Ensemble Learning, and Cross-Dataset Evaluation",10.1109/ETECOM71863.2026.11811259,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Generalização de sistemas de detecção de intrusão baseados em aprendizado de máquina,10.14393/ufu.te.2026.701,Lanvin2022,transfer;nids,yes,excluded: no matching combination
+2026,Genetic-Algorithm Feature Selection for Evaluating Self-Supervised Transformers and Gradient-Boosted Trees in Flow-Based Intrusion Detection,10.15849/ijasca.166,Engelen2021,fs;nids,yes,excluded: no matching combination
+2026,Get Out of DEDALE with RESCOUSSE: A New Dataset and Testbed for Evaluating the Detection of APT Attacks Among Network and System Logs,10.1007/978-3-032-16092-8_1,Engelen2021;Lanvin2022;Rosay2022;Liu2022,nids,yes,excluded: no matching combination
+2026,"Graph Neural Networks and Graph Autoencoders for intrusion detection systems: A systematic review, taxonomy and comparative analysis",10.1016/j.comnet.2026.112598,Liu2022,transfer;nids,yes,excluded: no matching combination
+2026,Green and Adaptive Intrusion Detection via Hybrid Transformer-Q Learning -inspired Based Feature Optimization,10.22266/ijies2026.1031.53,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Grounding Machine Learning and LLM-Based Risk Inference in a Shared SHACL Knowledge Layer: An NFCRM-1:2025 Case Study,10.1109/ACCESS.2026.3756028,Engelen2021,repair;nids,yes,excluded: no matching combination
+2026,Grouped Evaluation and Auditing of IoT Intrusion Detection Benchmarks,10.1109/ICECAI72248.2026.11808762,Engelen2021;Cantone2024,split;nids,yes,excluded: no matching combination
+2026,HAD: Hierarchical Adversarial Defense for Network Intrusion Detection,10.1109/TIFS.2026.3750723,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2026,HAMAD: Hybrid Attention-based Multi-scale Anomaly Detection Framework for Network Traffic Classification,10.1109/reccap69368.2026.11724225,Pekar2024,nids,yes,excluded: no matching combination
+2026,HOIDS: Concept drift aware hybrid online intrusion detection system,10.1016/j.jnca.2026.104556,Liu2022,transfer;nids,no,excluded: no matching combination
+2026,Hi-Fi Flow: Real-Time High-Granularity Flow Feature Extraction for Robust Network Monitoring,10.1109/dsn69566.2026.00052,Rosay2021,,yes,excluded: not network intrusion detection by keyword
+2026,Hierarchical Adversarially-Driven Escalation System (HADES) for Network Intrusion Detection,10.32604/cmes.2026.086180,Cantone2024,nids,yes,excluded: no matching combination
+2026,"How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection? Stability, Faithfulness and Manipulability",10.48550/arxiv.2612.24426,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2026,Human-Centric Trust Calibration and Adaptive Explainability in AI-Driven Security Operations,10.3390/fi18110643,Cantone2024,nids,yes,excluded: no matching combination
+2026,Hybrid Content- and Session-Based Anomaly Detection for Web Server Logs,10.3390/fi18100511,Cantone2024,repair;transfer,yes,excluded: not network intrusion detection by keyword
+2026,"Hybrid Deep Architectures in Contrastive Latent Space: Performance Analysis of VAE-MLP, VAE-MoTE, and VAE-GAT for IoT Botnet Detection",10.3390/iot7020041,Liu2022,nids,yes,excluded: no matching combination
+2026,"Hybrid Deep Learning Behavioral Detection of MITM, Spoofing, and Flooding Attacks in IoT Networks.",10.31642/jokmc/2018/130207,Engelen2021,nids,yes,excluded: no matching combination
+2026,Hybrid Intrusion Detection System for Software-Defined Networks,10.3390/app16126122,Liu2022,nids,yes,excluded: no matching combination
+2026,Hybrid Intrusion Detection for Zero-Day Attack Recognition Using Cross-Dataset Network Traffic Analysis,10.1109/icsseecc69062.2026.11722152,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Hybrid Stacked MemoryNet–CNN with Reciprocal Points Learning for Open-Set Recognition in Unknown DDoS Attack Detectio,10.70917/ijcisim-2026-3236,Liu2022,transfer;nids,yes,excluded: no matching combination
+2026,Hybrid deep learning framework with ensemble feature selection and engineering for network intrusion detection,10.1016/j.asoc.2026.115175,Rosay2022,fs;nids,no,excluded: no matching combination
+2026,I2C-GRPO: Insight Importance Checklist for Reinforcement Learning in a Multi-Agent DDoS Alert Triage Workflow,2611.17534,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2026,"IEC 60870-5-104 Intrusion Detection Systems: A Systematic Survey, Realism Taxonomy, and Evaluation Framework",10.1109/aieee71113.2026.11577057,Cantone2024,nids,yes,excluded: no matching combination
+2026,IP Composition Analysis as a Prerequisite for IDS Dataset Evaluation: Correcting File-Level Label Artifacts in SDN-MG25,10.3390/app16105064,Lanvin2022;Cantone2024,repair;nids,yes,excluded: no matching combination
+2026,"Information fusion in cloud intrusion detection: A fusion-carrier taxonomy and coded corpus, with an audit of decision and model-update fusion",10.1016/j.inffus.2026.104966,Lanvin2022;Engelen2021;Liu2022,nids,no,excluded: no matching combination
+2026,Intelligent Malware Detection and Alert Systems Using Machine Learning and Deep Learning,10.22214/ijraset.2026.79537,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2026,International Journal on Cybernetics & Informatics,10.5121/ijci,Liu2022,nids,yes,excluded: no matching combination
+2026,Interpretable and robust intrusion detection: A hybrid CBAM-CNN model with XAI techniques,10.1016/j.compeleceng.2026.111348,Liu2022,nids,no,excluded: no matching combination
+2026,Intrusion Detection Meets Post-Quantum Cryptography: A Deployment-Aware Framework for IoT and Vehicular Edge Security,10.3390/computers15110858,Lanvin2022,split;nids,yes,excluded: no matching combination
+2026,Intrusion Detection in Sensor-Cloud Networks: A Reproducible Multi-Seed Comparison of XGBoost and a CNN–LSTM–Transformer Model,10.3390/info17111109,Lanvin2022,split;nids,yes,excluded: no matching combination
+2026,Intrusion Prevention System Using Random Forest and Rate limiting for Distributed Denial-of-Service,10.30871/jaic.v10i5.13848,Rosay2021;Engelen2021,nids,yes,excluded: no matching combination
+2026,IoT Intrusion Detection: A Comprehensive Benchmark of Feature Selection and Machine Learning Models,10.1007/978-3-032-00972-2_52,Liu2022,fs;nids,no,excluded: no matching combination
+2026,KNOWML: Improving Generalization of ML-NIDS with Attack Knowledge Graphs,10.1109/eurosp68448.2026.00064,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,KOMPYUTER TARMOQLARIDA HUJUMLARNI SURROGAT SERVIS-GRAF VA SELF-SUPERVISED O'QITISH ASOSIDA ANIQLASH USULI,10.5281/zenodo.23137047,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2026,Knowing When to Abstain: Calibration and Selective Prediction for Machine-Learning Network Intrusion Detection,10.1109/UBMK71847.2026.11745305,Engelen2021,repair;nids,yes,excluded: no matching combination
+2026,Knowledge Graph-Based DDoS Attack Detection for UAV-Assisted Space–Air–Ground Integrated Networks,10.3390/drones10110844,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2026,Komparasi Metode Deteksi Intrusi Berbasis Machine Learning untuk Intrusion Detection System: Systematic Literature Review (2020–2025),10.31284/j.kernel.2026.v7i1.9155,Pekar2024;Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,LARO-IDS: Family-leakage-aware robust multi-objective optimization for model selection in IoT intrusion detection,10.36922/ijocta026270147,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,"LEAF: A Lightweight, Explainable, and Federated Attention Model for Trustworthy 5G Intrusion Detection Under a Leakage-Aware Benchmark",10.3390/jcp6060205,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,LFF-IDS: A LEAKAGE-FILTERED FLOW-BASED INTRUSION DETECTION SYSTEM FOR ENHANCING IOT NETWORK SECURITY,10.17977/um068.v6.i5.2026.3,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,LLM Enhanced Explainable Intrusion Detection System for Generating Actionable Security Insights,10.32604/cmc.2026.085403,Engelen2021,nids,yes,excluded: no matching combination
+2026,LLM-augmented semantic edge intelligence in wireless sensor networks and IoT: a review-led evidence synthesis and conceptual framework,10.1016/j.iot.2026.102137,Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,Language Model Embedding and Boosting Ensemble Learning for Malicious Intrusion Detection,10.1007/978-3-032-20897-2_70,Liu2022,nids,no,excluded: no matching combination
+2026,Large Language Models for DDoS Attack Detection: A Systematic Literature Review,10.1109/jiot.2026.3712446,Engelen2021,transfer,yes,excluded: not network intrusion detection by keyword
+2026,"Large‐Scale Benchmarking of Intrusion Detection Datasets With GPU‐Accelerated Data Pipelines, Complexity Analysis, and Model Evaluation",10.1155/int/9925751,Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2026,Leakage-free evaluation of residual graph convolutional networks for network intrusion detection,10.48550/arxiv.2611.04660,Engelen2021;Lanvin2022;Liu2022,split;nids,yes,excluded: no matching combination
+2026,Leaner but Weaker? Metaheuristic Feature Selection and the Adversarial Robustness of IoT Intrusion Detection,10.3390/s26237474,Engelen2021;Lanvin2022,fs;nids,yes,excluded: no matching combination
+2026,Lightweight Domain Adaptation for Endpoint Intrusion Detection: An Empirical Evaluation of Correlation Alignment,10.1109/CARS70730.2026.11826805,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Lightweight LSTM-Based Homogeneous Transfer Learning for Efficient On-Device IoT Intrusion Detection,10.3390/fi18030133,Liu2022,nids,yes,excluded: no matching combination
+2026,Lightweight Network Intrusion Detection on Edge Devices,10.2139/ssrn.6015074,Rosay2022,nids,no,excluded: no matching combination
+2026,Lightweight Network Intrusion Detection with Explainable Feature Reduction: Evaluating Predictive Performance and SHAP Explanation Consistency,10.1109/SIDE71744.2026.11810798,Engelen2021,transfer;fs;nids,yes,excluded: no matching combination
+2026,Limits of Web Attack Detection in Real-World Production Environments,10.3390/app162010340,Cantone2024,repair,yes,excluded: not network intrusion detection by keyword
+2026,Loss-Centric Cyber Resilience Evaluation and Automated Countermeasure Ranking Using Public Network Flow Data,10.1109/access.2026.3703083,Liu2022,cost,yes,excluded: not network intrusion detection by keyword
+2026,MANTIS: Multi-scale ANomaly and Threat Inspection System for Hierarchical Network Intrusion Detection,10.2139/ssrn.7657078,Cantone2024,nids,no,excluded: no matching combination
+2026,MASH-Bench: Diagnosing Cross-Source Failure in Mass-Shooting Risk Classification,10.48550/arxiv.2608.22460,Cantone2024,repair;transfer,yes,excluded: not network intrusion detection by keyword
+2026,MAWIFlow Benchmark: Realistic Flow-Based Evaluation for Network Intrusion Detection,10.5220/0014463900004061,Engelen2021;Cantone2024,repair;nids,yes,excluded: no matching combination
+2026,MERGE: Multi-Scenario Embedding for Robust Generalization in Network Anomaly Detection,10.1109/netsoft70012.2026.11603479,Cantone2024,transfer,yes,excluded: not network intrusion detection by keyword
+2026,MFSLC: Malicious Traffic Detection from Noisy Labels via Meta Fusion,10.1007/978-981-92-3441-7_44,Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,MITRE-CAPE-2026: A Novel Dataset for Cyber Attackers Profiling Enhancement,10.1109/iicc69623.2026.11582046,Rosay2022;Engelen2021,nids,yes,excluded: no matching combination
+2026,ML-Based Intrusion Detection on UNSW-NB15,10.5120/ijcae04de6503f89,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,ML4SOC: A Comprehensive Review on Machine Learning for Security Operations Centres,10.1145/3820494,Engelen2021,nids,yes,excluded: no matching combination
+2026,MORPH-IDS: A context-driven Multi-Agent Reinforcement Learning framework for drift-aware moving target defense in adversarial-robust intrusion detection,10.1016/j.comnet.2026.112541,Engelen2021,nids,no,excluded: no matching combination
+2026,Machine Learning Data Quality Assessment Pipeline,10.1109/smartindustrycon68821.2026.11492808,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2026,Machine Learning Methods for Network Attack Detection,10.1134/s0361768826700659,Lanvin2022,nids,yes,excluded: no matching combination
+2026,"Machine Learning for 5G Network Intrusion Detection: Attack-Family Holdout, Row-Order Sensitivity, and Cross-Label Ambiguity in 5G-NIDD",10.1109/ACCESS.2026.3757674,Engelen2021;Liu2022;Cantone2024,split;nids,yes,excluded: no matching combination
+2026,Machine Learning for Network Attacks Classification and Statistical Evaluation of Adversarial Learning Methodologies for Synthetic Data Generation,10.1109/iscc70364.2026.11739973,Cantone2024,nids,yes,excluded: no matching combination
+2026,Machine Learning in Botnet Intrusion Detection for IoT Botnets: A Literature Review in Context of the Evaluation,10.1145/3803291.3803381,Liu2022,nids,yes,excluded: no matching combination
+2026,Machine Learning-Based Intrusion Detection System for Network Security,10.51583/ijltemas.2026.150500056,Rosay2022,fs;nids,yes,excluded: no matching combination
+2026,Machine Learning-Based Network Traffic Anomaly Detection Using the CIC-IDS2017 Dataset,10.30812/upgrade.v3i2.6174,Rosay2022,nids,yes,excluded: no matching combination
+2026,Machine Learning-Driven Cyber Threat Prediction and Prevention: A Multi-Dataset Design and Comparative Evaluation,10.54216/jcim.180106,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Machine Learning-based Anomaly Detection in Industrial Control System Networks,10.34726/hss.2026.98525,Lanvin2022,nids,yes,excluded: no matching combination
+2026,"Machine learning for malware and intrusion detection: dataset design, cost-aware models, and research pitfalls",10.48336/163,Engelen2021;Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Machine learning-driven real-time network intrusion detection: An IT audit and cybersecurity control framework,10.1080/07366981.2026.2679646,Lanvin2022;Engelen2021,nids,yes,excluded: no matching combination
+2026,Macro-Guided Contrastive Learning for Lightweight LLM-Driven DDoS Detection,10.1109/ICAICI70322.2026.11780945,Liu2022,cost,yes,excluded: not network intrusion detection by keyword
+2026,Method for Detecting Denial-of-Service Attacks Based on Statistical Analysis of the Temporal Dynamics of Network Traffic,10.1109/acit69831.2026.11700137,Rosay2022,nids,yes,excluded: no matching combination
+2026,Metric-Wise Comparative Analysis of Hybrid CNN–SRU/LSTM and Lightweight CNN–MIL Frameworks for Deployment-Oriented Video Anomaly Detection,10.31449/inf.v50i13.14031,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2026,Mislabelled scanning in IoT-23 rewards the detectors that miss it,10.2139/ssrn.7669118,Pekar2024;Lanvin2022,repair,no,excluded: not network intrusion detection by keyword
+2026,Mitigating Cross-Domain Performance Degradation in Time-Series NIDS via LoRA,10.3390/electronics15132773,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams,10.1145/3774904.3792175,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2026,Multi-Class Network Intrusion Detection: Machine and Deep Learning Benchmark with Live Stream Deployment,10.1109/SIU71813.2026.11636987,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Multi-Scale Temporal Graph Neural Network with Stochastic Dynamics for Cloud and Industrial Network Intrusion Detection,10.1109/edm69524.2026.11632205,Cantone2024,nids,yes,excluded: no matching combination
+2026,"NA-CoLR: A Noise-Aware, Coherent and Self-Auditing Likelihood-Ratio Engine for Forensic Event Attribution Under Erroneous Reference Labels",10.14569/ijacsa.2026.0171096,Lanvin2022,repair;nids,yes,excluded: no matching combination
+2026,NETWATCH: A Hybrid AI Approach for Network Traffic Behavior Analysis System,10.22214/ijraset.2026.79715,Cantone2024,nids,yes,excluded: no matching combination
+2026,Navigating the Latent Manifold: Proactive Concept Drift Adaptation for Resilient NIDS,10.1145/3830454.3846612,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2026,NetFlowMeter: High-Performance Network Flow Feature Extraction,10.1007/978-3-032-36874-4_12,Rosay2021,,no,excluded: not network intrusion detection by keyword
+2026,"NetGuard: Real-Time Network Intrusion Detection Using Threat Intelligence, Stateful Analysis, and Ensemble Machine Learning",10.22214/ijraset.2026.80706,Rosay2022,nids,yes,excluded: no matching combination
+2026,Network Intrusion Response Systems: Towards Standardized Evaluation of Intrusion Response,10.1007/978-3-032-16092-8_7,Lanvin2022,nids,no,excluded: no matching combination
+2026,Network traffic classification from handcrafted features to foundation models: A comprehensive survey,10.1016/j.comnet.2026.112578,Engelen2021,nids,no,excluded: no matching combination
+2026,Normality in Anomaly: Rethinking Traffic Labels,10.1109/tdsc.2026.3688655,Engelen2021,nids,yes,excluded: no matching combination
+2026,Nxcap: A Unified Format for NIDS Benchmarking,10.1007/978-3-032-16092-8_4,Engelen2021,nids,no,excluded: no matching combination
+2026,ONE-MS-1: A Micro-Services Based Network Traffic Dataset,10.1007/978-3-032-27993-4_7,Lanvin2022,nids,no,excluded: no matching combination
+2026,"Observability-Driven, Sniffer-Free Intrusion Detection for RPL: Closing the Detection Ceiling With On-Mote Control-Plane Features",10.1109/ojcoms.2026.3717518,Cantone2024,nids,yes,excluded: no matching combination
+2026,Observational Indistinguishability and Integrity Blind Regions in Hybrid Quantum-Classical Workflows,10.48550/arxiv.2609.17150,Engelen2021,repair,yes,excluded: not network intrusion detection by keyword
+2026,On the Practicality of Evasion Adversarial Attacks Against ML-Based Network Intrusion Detection Systems: With Emphasis on Dynamic Systems,10.2139/ssrn.6598806,Liu2022,nids,no,excluded: no matching combination
+2026,On the Security Implications of PQC in TLS: Handshake Exhaustion and IDS Degradation,10.48550/arxiv.2607.12504,Rosay2022,nids,yes,excluded: no matching combination
+2026,Operational Architectures for Hybrid AI-Based Network Intrusion Detection: A Critical Review and Multi-Axial Taxonomy,10.3390/computers15100726,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Optimized Detection of Infected Traffic in Industrial IoT Using Cross-Dataset Validation,10.1007/978-3-032-31216-7_49,Cantone2024,transfer,no,excluded: not network intrusion detection by keyword
+2026,Overcoming eBPF Constraints: Towards Practical ML/NN-based Anomaly Detection,10.2197/ipsjjip.34.925,Rosay2021,repair,yes,excluded: not network intrusion detection by keyword
+2026,PAMS: Um Arcabouço para Detecção de Intrusão em Internet das Coisas,10.5753/sbseg.2026.29090,Pekar2024,transfer,yes,excluded: not network intrusion detection by keyword
+2026,PREDICTION OF ANOMALIES IN SOFTWARE-DEFINED NETWORKING,10.65164/788zsg39,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2026,PSAF-Net: a position-aware sparse encoding and structure-aware fusion network for open-set network intrusion detection,10.1093/comjnl/bxag046,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2026,PacAbide: Semi-Supervised Learning-Based Network Intrusion Detection via Packet-Abiding Transmission Augmentation,10.32604/cmes.2026.091215,Engelen2021;Liu2022,split;nids,yes,excluded: no matching combination
+2026,Packet-Level Early Detection of DoS and DDoS Attacks Using Source-Centric Temporal Graph Networks,10.1109/cyber-ai70573.2026.11755247,Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2026,Per-Attack-Type Evidence Aggregation for Interpreting Multi-Agent Ddos Detection,10.51699/cajitmf.v7i3.1320,Engelen2021,split;transfer,yes,excluded: not network intrusion detection by keyword
+2026,"Perbandingan Algoritma Random Forest, K-Nearest Neighbor dan Support Vector Machine Untuk Deteksi Anomali Trafik Jaringan Menggunakan Dataset CICIDS2017",,Rosay2022,fs;nids,yes,excluded: no matching combination
+2026,Performance Analysis of Classical and Quantum ML Models for Anomaly Detection,10.1109/ICSCCC69031.2026.11600090,Engelen2021,nids,yes,excluded: no matching combination
+2026,"PhiGraph Core 4.1: A Shadow-First Evidence Ledger, Transactional Scoped Storage, and GRDI for Software-Agent Operations",10.5281/zenodo.21689513,Liu2022,nids,yes,excluded: no matching combination
+2026,Plausible Is Not Faithful: Auditing LLM-Generated Explanations of Network Intrusion Alerts Against the Detector They Describe,10.5281/zenodo.24138876,Cantone2024,nids,yes,excluded: no matching combination
+2026,Poisoning-resistant signature sharing for hybrid intrusion detection using a permissioned blockchain ledger,10.3389/fbloc.2026.1960105,Engelen2021;Liu2022,split;nids,yes,excluded: no matching combination
+2026,Preprocessing and Feature Selection Techniques for Enhancing AI Model Performance on Intrusion Detection System Datasets,10.1007/978-3-032-07718-9_10,Liu2022,fs;nids,no,excluded: no matching combination
+2026,Pretraining for Differentially Private Federated Intrusion Detection in IoT: A Leakage-Controlled Evaluation,10.3390/jcp6060228,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Prior Shift in Disguise: Rethinking the Evaluation of Data Augmentation for Rare-Attack Network Intrusion Detection,10.48550/arxiv.2612.00810,Lanvin2022;Rosay2022;Engelen2021;Liu2022,split;nids,yes,excluded: no matching combination
+2026,Proactive Federated Anomaly Detection in Consumer Electronic Ecosystems via Adaptive Learning and Lightweight Auditability,10.1109/tce.2026.3701812,Cantone2024,nids,yes,excluded: no matching combination
+2026,Prospective Evaluation of Machine-Learning Intrusion Detection for IEC-104 Microgrid Communications,10.17762/jidmis.v3.5724,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,Prospective Worst-Attack Reliability Floors for Flow-Based Machine-Learning Intrusion Detection under Forward-Time Shift,10.28989/avitec.v9i1.4296,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,ProtoMark: A transfer prototype network with Markov-enhanced features for few-shot intrusion detection,10.1016/j.asoc.2026.114806,Engelen2021,nids,no,excluded: no matching combination
+2026,QSAFE-Net: A Quantum Self-attention Flow Encoder Network for Cross-dataset Big Data Intrusion Detection in Cloud Environments,10.22266/ijies2026.0731.48,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Quantifying hidden communication paths in enterprise networks: A graph-based security analysis for zero-trust architectures,10.1016/j.array.2026.101531,Liu2022,repair;nids,yes,excluded: no matching combination
+2026,Quantum machine learning for intrusion detection systems: a methodological survey with feasibility analysis and a NISQ-aware framework,10.1007/s44443-026-01492-x,Engelen2021,nids,yes,excluded: no matching combination
+2026,RADAR: Representation-based Anomaly Detection with Adaptive Realignment for Cross-Domain Network Intrusion Detection,10.1109/infinitys69204.2026.11666285,Cantone2024,nids,yes,excluded: no matching combination
+2026,RC-PORT-IDS: Resource-constrained two-stage model-portfolio planning with observable-state recourse for edge intrusion detection,10.36922/ijocta026400309,Cantone2024,split;nids,yes,excluded: no matching combination
+2026,Real-Time Threat Detection and Human-in-the-Loop Response for Low-Cost SOC Automation,10.1109/InC470839.2026.11828780,Engelen2021,nids,yes,excluded: no matching combination
+2026,Recording-Aware Evaluation of Multimodal OT Intrusion Detection,10.48550/arXiv.2610.24128,Engelen2021,nids,yes,excluded: no matching combination
+2026,Recursive Stochastic Tensor Estimation for Cyber-Affected Traffic Distribution Analysis: A Non-Stationary Markov Chain Approach,10.34257/gjcstd259806,Liu2022,nids,yes,excluded: no matching combination
+2026,Relational Modelling for Automotive Cybersecurity: Structural Transition and Graph-Topology-Based CAN Intrusion Detection,10.3390/s26102964,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Reliable Intrusion Detection via Conformalized Tabular Foundation Models,10.1109/csr69374.2026.11759915,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Research on Deep Learning-Based Cybersecurity for Power Systems,10.1145/3801228.3801339,Engelen2021,nids,yes,excluded: no matching combination
+2026,Research on Incremental Network Intrusion Detection Based on Hunting Algorithm and Class Balance Strategy,10.21203/rs.3.rs-9068469/v1,Rosay2022;Rosay2021,transfer;nids,yes,excluded: no matching combination
+2026,Resource-predictable Machine Learning-based Detection of Volumetric DDoS Attacks,10.5445/ir/1000195071,Rosay2022,,no,excluded: not network intrusion detection by keyword
+2026,Rethinking the Evaluation of Spam Botnet Detection: Duplicate-Aware and Source-Host-Disjoint Protocols,10.1109/ICITISEE73069.2026.11804217,Engelen2021,split,yes,excluded: not network intrusion detection by keyword
+2026,Revisiting Network Intrusion Detection: Benchmark Performance Analysis and Emerging Challenges,10.17762/jidmis.v3.5885,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Rigorous Evaluation of Machine Learning Intrusion Detection for Water Treatment Systems on SWaT Network Traffic,10.3390/app16147206,Cantone2024,nids,yes,excluded: no matching combination
+2026,Robust Federated Learning via Byzantine Filtering over Encrypted Updates,10.48550/arxiv.2602.05410,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2026,Robust Network Intrusion Detection Against Constraint-Aware Adversarial Evasion,10.1109/ISMSIT70758.2026.11807167,Engelen2021;Liu2022,repair;nids,yes,excluded: no matching combination
+2026,Robust Statistical Anomaly Detection for Interpretable Intrusion Monitoring in Complex Network Systems,10.58429/pgjsrt.v5n4a240,Rosay2022,nids,yes,excluded: no matching combination
+2026,Robustness of Machine Learning-Based Network Intrusion Detection to Temporal Distribution Shift: A Permutation-Importance Analysis on CICIDS2017,10.26706/ijceae.7.5.20261014,Cantone2024,fs;nids,yes,excluded: no matching combination
+2026,"Rows Are Not Samples: Duplicate Records, Evaluation Bias, and Ranking Distortion in Standard Tabular Benchmarks",10.5281/zenodo.23119064,Engelen2021,repair;split;transfer,yes,excluded: not network intrusion detection by keyword
+2026,SEED: Semi-supervised Continual MalwarE Detection for Tackling ConcEpt Drift on a BuDget,10.48550/arxiv.2605.24903,Liu2022,transfer,yes,excluded: not network intrusion detection by keyword
+2026,SENTINEL-X: Evaluating Context-Aware SOC Alert Decision Reliability Under Cross-Environment and Temporal Distribution Shifts,,Cantone2024,transfer,yes,excluded: not network intrusion detection by keyword
+2026,SHAP Explanation Stability and Calibration as Governance Metrics in AI-Assisted Intrusion Detection Systems,10.1109/UBMK71847.2026.11745391,Engelen2021,fs;nids,yes,excluded: no matching combination
+2026,SHAP-Guided Feature Selection for Cross-Dataset Generalization in Network Intrusion Detection Systems,10.1109/access.2026.3703481,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,SPAGAE: Separating representations for cyber-attack detection with deep dual decoders,10.1016/j.adhoc.2026.104512,Engelen2021;Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,ST-GAT: A Leakage-Free Spatio-Temporal Graph Attention Framework for Robust Network Intrusion Detection,2611.19109,Liu2022,split;nids,yes,excluded: no matching combination
+2026,SWIDS: When Does Sliding-Window Temporal Context Help Flow-Based Intrusion Detection?,10.1109/asyu71790.2026.11772262,Lanvin2022;Engelen2021;Liu2022,split;nids,yes,excluded: no matching combination
+2026,"Scale, Structure, and Stability: When Does LLM-Based Data Augmentation Improve Temporal Robustness in Web Intrusion Detection?",10.3390/electronics15071344,Cantone2024,repair;nids,yes,excluded: no matching combination
+2026,Scaling and Validating a Distributed Training and Retraining Pipeline for Network Intrusion Detection,10.3390/electronics15184074,Engelen2021;Liu2022,split;nids,yes,excluded: no matching combination
+2026,Secure MANET Routing under Black-Hole Attacks Using Multi-Factor Ant Colony Search and Cross-Dataset Deep Q Detection,10.22247/ijcna/2026/55,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Selective encryption of sensitive fields in structured logs: Quantifying security–utility–performance tradeoffs,10.1016/j.jisa.2026.104550,Engelen2021;Rosay2022,,no,excluded: not network intrusion detection by keyword
+2026,Semantic Feature Transferability for Federated Intrusion Detection in Heterogeneous IoMT Environments,10.48550/arxiv.2612.21385,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Semantic group network learning for enterprise and internet of things intrusion detection,10.11591/eei.v15i6.14022,Cantone2024,nids,yes,excluded: no matching combination
+2026,Sequence Construction as a Primary Design Factor in Flow-Based Intrusion Detection: A Cross-Year Evaluation on the Locked Shields Datasets,10.2139/ssrn.6597680,Cantone2024,nids,no,excluded: no matching combination
+2026,Sequence-Level DDoS Detection Using Transformer Encoders on Aggregated Network Traffic,10.3390/computers15060399,Engelen2021;Cantone2024,nids,yes,excluded: no matching combination
+2026,Sharp Target-Domain Certificates for Quantum-Kernel Advantage under Distribution Shift,10.48550/arxiv.2610.00080,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2026,Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms,10.48550/arxiv.2612.06885,Engelen2021,repair;nids,yes,excluded: no matching combination
+2026,SoK: How Are Flows Labeled? A Lifecycle Audit of Encrypted Traffic Classification Benchmarks,10.48550/arxiv.2609.02140,Engelen2021;Lanvin2022;Liu2022,,yes,excluded: not network intrusion detection by keyword
+2026,SoK: Reshaping Research on Network Intrusion Detection Systems,10.1145/3779208.3807488,Engelen2021;Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2026,SpeciNet-IDS: A False-Alarm-Aware Intrusion Detection System for Reliable Network Security,10.14445/22315381/ijett-v74i9p117,Lanvin2022,nids,yes,excluded: no matching combination
+2026,Stream Assembly Is an Uncontrolled Treatment in Streaming Intrusion-Detection Benchmarks,10.48550/arxiv.2605.24696,Engelen2021;Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2026,Synthetic Network Traffic Generation for Intrusion Detection Systems: a Systematic Literature Review,10.1007/978-3-032-16092-8_6,Lanvin2022,nids,yes,excluded: no matching combination
+2026,Systematic Literature Review: Artificial Intelligence untuk Klasifikasi pada Sistem Manajemen Jaringan Berbasis Web,10.55382/jurnalpustakarobotsister.v4i2.2253,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2026,TFS-Net: Time–Frequency Signal Modeling for Few-Shot Low-Rate DoS Detection,10.1109/lsp.2026.3707816,Liu2022,transfer,yes,excluded: not network intrusion detection by keyword
+2026,TITAN: Three-Tier Intrusion-Detection Tree-Based Adaptive Network for Industrial Internet of Things,10.21203/rs.3.rs-10165604/v1,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,TLS-Aware Anomaly Detection for Encrypted IoT Traffic Using a β-Variational Autoencoder with ANOVA–Mutual Information Feature Selection,10.3390/fi18060310,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,TRUSTLab dataset: a real-world CICFlowMeter dataset for IoT/edge intrusion detection,10.3389/fcomp.2026.1803271,Pekar2024,split;nids,yes,excluded: no matching combination
+2026,Tarmoq hujumlarini aniqlashda mashinaviy o'qitish modellarini amaliy integratsiyalash: texnologiyalar va muammolar,10.5281/zenodo.25487710,Lanvin2022,,yes,excluded: not network intrusion detection by keyword
+2026,"Temporal Fragility in Network Intrusion Detection: Evaluation Methodology, Threshold Calibration, and Structured Feature Modeling",10.5281/zenodo.20083723,Rosay2021,split;nids,yes,excluded: no matching combination
+2026,The Cybersecurity Dataset Observatory: Which Data for AI in Cybersecurity?,10.48550/arxiv.2611.20812,Rosay2022;Engelen2021;Liu2022,repair;nids,yes,excluded: no matching combination
+2026,The Sign of Directional Flow Asymmetry Depends on the Benign Reference and the Measurement Pipeline: Preregistered Tests and Robustness Audits in Network Intrusion Detection,10.5281/zenodo.24239091,Lanvin2022;Rosay2022;Cantone2024,nids,yes,excluded: no matching combination
+2026,The University of Maryland’s Cyber Events Database 2.0: A Systematic Framework for Analyzing Global Cyber Threats,10.34190/eccws.25.1.4697,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2026,Toward Adaptive and Robust Machine Learning Based Network Intrusion Detection Systems,10.70675/a92fd46czec04z49a9zbc64zc60b39d0d77f,Liu2022;Cantone2024,nids,yes,excluded: no matching combination
+2026,Toward Adversarial Robust and Edge-Deployable Network Intrusion Detection: An Attention-Augmented Architecture with Data Validation,10.68648/ijte-q-2026-49-03-012,Cantone2024,nids,yes,excluded: no matching combination
+2026,Toward Generalization and Interpretable Deep Learning-Based Intrusion Detection System for Heterogeneous Network Environments,10.1109/access.2026.3675887,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2026,Toward Robust Detection of Malicious Encrypted Traffic Using Only Low-Quality Training Data,10.1109/ton.2026.3690471,Engelen2021,nids,yes,excluded: no matching combination
+2026,Towards Robust Cross-Dataset Pothole Detection Through Multi-Dataset Pretraining,10.59395/ijadis.v7i2.1551,Cantone2024,transfer,yes,excluded: not network intrusion detection by keyword
+2026,Towards Robust and Generalisable Machine Learning-Based Network Intrusion Detection Systems,10.17638/03198124,Liu2022;Cantone2024;Rosay2021,transfer;nids,no,excluded: no matching combination
+2026,Towards threat-intelligence-ready behavioural intrusion and malware-related detection in edge-enabled IoT networks: a systematic review of threat coverage and deployment-aware benchmarking,10.1007/s44443-026-01257-6,Lanvin2022,nids,yes,excluded: no matching combination
+2026,Traffic-Aware Adaptive Intrusion Detection System for Dynamic Network Conditions,10.64643/ijirtv12i12-202562-459,Cantone2024,nids,yes,excluded: no matching combination
+2026,Traffic-Aware Randomized Smoothing for LLM-Based Network Intrusion Detection,10.48550/arXiv.2607.13801,Engelen2021,nids,yes,excluded: no matching combination
+2026,"Transformers and Large Language Models for Dynamic Cyber Defence: A Survey of Adaptive Defence, Moving Target Defence, and Security by Design",10.2139/ssrn.7302410,Engelen2021;Liu2022,,no,excluded: not network intrusion detection by keyword
+2026,Trinity-Controller ADWIN: An Accuracy Guided Sensitivity Control Framework for Streaming Intrusion Detection,10.63158/journalisi.v8i1.1421,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Trust-weighted weak supervision for label-efficient intrusion detection in cloud environments: A botnet-focused study,10.1016/j.jnca.2026.104630,Pekar2024;Lanvin2022;Engelen2021;Liu2022;Cantone2024,nids,yes,excluded: no matching combination
+2026,Trustworthy AI-Powered Intrusion Detection for the Internet of Medical Things (IoMT): A Review,10.3390/s26165182,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,Tuning Network Flows to Actual Network Environment by Simulation,10.1109/CloudCom71355.2026.00067,Engelen2021,split;nids,yes,excluded: no matching combination
+2026,Uncertainty-Aware Network Intrusion Detection Using Fokker-Planck Moment Propagation and Stochastic Dynamics in Temporal Graph Neural Networks,10.1109/edm69524.2026.11632112,Cantone2024,nids,yes,excluded: no matching combination
+2026,Understanding Encrypted Network Anomalies with LLMs: A Post-Hoc Cognitive Framework,10.1007/978-981-95-6857-4_18,Rosay2022,,no,excluded: not network intrusion detection by keyword
+2026,Understanding the adversary: A survey of adversarial machine learning in network intrusion detection,10.1016/j.cosrev.2026.100995,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2026,Use of Splunk and Machine Learning to Detect Suspicious Network Activity,,Lanvin2022,nids,yes,excluded: no matching combination
+2026,V5GIDS: An ETSI NFV MANO-Aligned Federated Intrusion Detection Framework for 5G Networks,10.1007/s10922-026-10106-w,Rosay2022,nids,no,excluded: no matching combination
+2026,"VX-One: Typed, Calibrated Decision Heads for Real-Time Perimeter Triage",10.48550/arxiv.2610.30090,Engelen2021;Lanvin2022,nids,yes,excluded: no matching combination
+2026,"VeloGuard: Real-time SYN-flood detection with a 2.5 MB attention-BiLSTM, and where it breaks under unseen attacks and networks",10.1016/j.array.2026.101437,Cantone2024,nids,yes,excluded: no matching combination
+2026,When AI Investigators Cannot Trust Their Tools: Conflict-Aware Evidence Verification for Cyber Threat Investigation,10.48550/arxiv.2610.41191,Liu2022,repair;nids,yes,excluded: no matching combination
+2026,When Benign Is Unverified: Label-Signal Mismatch and Abstention-First Triage in Graph-Based Memory Forensics,2611.01225,Engelen2021,repair,yes,excluded: not network intrusion detection by keyword
+2026,Windowed Flow Operators for Intrusion Detection: Frozen Validation and Behavioral Corroboration Limits,10.2139/ssrn.7044187,Engelen2021,nids,no,excluded: no matching combination
+2026,X-ScaleAD: Benign-Anchored Cross-Scale Anomaly Detection for IoT Traffic,10.1109/ignite69592.2026.11706125,Rosay2022,nids,yes,excluded: no matching combination
+2026,XBiLSTM-Fusion-IDS:A Multi-Path Extended LSTM Fusion Network For High Performance Network Intrusion Detection,10.1109/icirca69024.2026.11570348,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,XION: Interpreting Network Traffic Anomalies via Dependency Violations,10.48550/arxiv.2608.26831,Lanvin2022;Engelen2021,nids,yes,excluded: no matching combination
+2026,Zero-Shot Cross-Domain Intrusion Detection Using DeepSeek: A Structured-to-Text Approach,10.1109/icsit70359.2026.11766103,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2026,eXplainable Artificial Intelligence for Transparent Optimization of Deep Learning-Based Intrusion Detection Systems,10.1007/s10922-026-10084-z,Liu2022,nids,yes,excluded: no matching combination
+2026,flowlint: Auditing network intrusion detection datasets from the feature table alone,10.48550/arxiv.2612.12931,Lanvin2022;Rosay2021;Engelen2021;Liu2022,repair;nids,yes,excluded: no matching combination
+2026,pcapML: Making Network Traffic Datasets Reproducible,10.1145/3822163.3827923,Engelen2021,nids,yes,excluded: no matching combination
+2026,УДОСКОНАЛЕННЯ МЕТОДУ ВИЯВЛЕННЯ АТАК НА MQTT-СЕГМЕНТ IoT-МЕРЕЖІ РОЗУМНОГО БУДИНКУ З АДАПТАЦІЄЮ ДО НОВОЇ МЕРЕЖІ ЗА ЛЕГІТИМНИМ ТРАФІКОМ,,Cantone2024,split,yes,excluded: not network intrusion detection by keyword
+2026,“What is the Problem Space?” Defining Host-space Adversarial Perturbations against Network Intrusion Detection Systems,10.1145/3779208.3807482,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2025,A Big Data Framework for Scalable and Cross-Dataset Capable Machine Learning in Network Intrusion Detection Systems,10.1109/access.2025.3589872,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,A Class Incremental Learning Framework for DDoS Detection,10.1109/cisdb64969.2025.11010305,Rosay2022;Rosay2021,nids,yes,excluded: no matching combination
+2025,A Comparative Analysis of Machine Learning Models for Intrusion Detection using the CSE-CIC-IDS2018 Dataset,10.37933/nipes/7.4.2025.si98,Cantone2024,nids,yes,excluded: no matching combination
+2025,A Federated Intrusion Detection System for Edge Environments Using Multi-Index Hashing and Attention-Based KNN,10.3390/sym17091580,Rosay2022,nids,yes,excluded: no matching combination
+2025,A Framework for Drift Detection and Adaptation in AI-driven Anomaly and Threat Detection Systems,10.1007/s10207-025-01118-9,Liu2022,,no,excluded: not network intrusion detection by keyword
+2025,A Generalized and Real-Time Network Intrusion Detection System Through Incremental Feature Encoding and Similarity Embedding Learning,10.3390/s25164961,Lanvin2022,transfer;nids,yes,excluded: no matching combination
+2025,A Lightweight Deep Attention Network for Efficient Anomaly Traffic Detection in Resource-Constrained IoT Environments,10.1109/AIAHPC66801.2025.11290455,Engelen2021,nids,yes,excluded: no matching combination
+2025,A Literature Review on Integrating Hybrid Intrusion Detection Systems,10.1109/ICORIS67789.2025.11296114,Engelen2021,fs;nids,yes,excluded: no matching combination
+2025,A Multimodal Framework for Advanced Cybersecurity Threat Detection Using GAN-Driven Data Synthesis,10.3390/app15158730,Rosay2022,nids,yes,excluded: no matching combination
+2025,A Network Traffic Anomaly Detection Method Based on Deep Learning,10.1109/icecai66283.2025.11170532,Rosay2022,nids,yes,excluded: no matching combination
+2025,A New Hope for DARPA OpTC,10.1109/acsacw69556.2025.00064,Engelen2021;Lanvin2022;Rosay2022;Liu2022,repair;nids,yes,excluded: no matching combination
+2025,A Novel Dataset and a Hybrid Ensemble Approach for Anomaly Detection in Enterprise-Access-Logs for Anomaly Detection,10.1109/icdsaai65575.2025.11011761,Engelen2021;Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,A Repair-Time Trigger for Cyberattack Classifiers,10.1109/milcom64451.2025.11310778,Rosay2022,nids,yes,excluded: no matching combination
+2025,A Research Survey on Network Intrusion Detection for AIoT,10.1007/978-981-96-4509-1_4,Rosay2022,nids,no,excluded: no matching combination
+2025,A Review of Ensemble Learning Techniques and Public Dataset for Intrusion Detection Systems,10.1109/wispnet64060.2025.11004877,Cantone2024,nids,yes,excluded: no matching combination
+2025,A Review of Machine Learning and Transfer Learning Strategies for Intrusion Detection Systems in 5G and Beyond,10.3390/math13071088,Engelen2021,nids,yes,excluded: no matching combination
+2025,A Scalable Multi-Datasource IDS Dataset with Technique and Lifecycle Labels Based on MITRE ATT&CK,10.1109/DSC65356.2025.11260881,Engelen2021,fs;nids,yes,excluded: no matching combination
+2025,A Spatio-temporal Feature Traceability Framework for Network Intrusion Detection and Its Actionable interpretation visualization,10.1109/emie67682.2025.11369367,Cantone2024,fs;nids,yes,excluded: no matching combination
+2025,A Survey of Data Stream-Based Intrusion Detection Systems,10.1109/access.2025.3561105,Engelen2021,nids,yes,excluded: no matching combination
+2025,A Systematic Literature Review on AI-Based Methods for Malware Detection,10.62019/m1m8ja69,Liu2022,nids,yes,excluded: no matching combination
+2025,A Two-Layer BiLSTM distillation-based method for network intrusion detection,10.21203/rs.3.rs-7316391/v1,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2025,A Two-Stage Machine Learning Framework for Scalable and Accurate Network Intrusion Detection,10.1109/mswim67937.2025.11309060,Cantone2024,nids,yes,excluded: no matching combination
+2025,A Wavelet-Based Derivative-Aware Transformer for Network Intrusion Detection,10.1109/iccwamtip68645.2025.11352641,Cantone2024,nids,yes,excluded: no matching combination
+2025,A network intrusion detection method based on contrastive learning and Bayesian Gaussian Mixture Model,10.1186/s42400-025-00364-7,Liu2022,repair;nids,yes,excluded: no matching combination
+2025,A pattern-aware LSTM-based approach for APT detection leveraging a realistic dataset for critical infrastructure security,10.1016/j.future.2025.108308,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2025,A recurrent neural network for network-based intrusion detection,10.7717/peerj-cs.3306,Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,"A review on intrusion detection datasets: tools, processes, and features",10.1016/j.comnet.2025.111177,Engelen2021;Lanvin2022;Rosay2022;Liu2022;Rosay2021,nids,yes,excluded: no matching combination
+2025,A security data detection and management method in digital library network based on deep learning,10.3389/fphy.2024.1492114,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,A systematic modelling of intrusion detection in IoT using a hybrid machine learning approach,10.1007/s11276-025-04019-w,Liu2022,nids,no,excluded: no matching combination
+2025,A-NIDS: Adaptive Network Intrusion Detection System Based on Clustering and Stacked CTGAN,10.1109/tifs.2025.3551643,Engelen2021,nids,yes,excluded: no matching combination
+2025,ADHS-EL: Dynamic ensemble learning with adversarial augmentation for accurate and robust network intrusion detection,10.1007/s44443-025-00015-4,Engelen2021,nids,yes,excluded: no matching combination
+2025,AI-Driven Cyber Resilience Framework for Protecting Critical Financial Infrastructure,10.29284/eqag9g05,Rosay2022,split;nids,yes,excluded: no matching combination
+2025,ALM: A Two-Stage Traffic Anomaly Detection and Analysis System via the Large Language Model,10.1109/noms57970.2025.11073622,Liu2022,nids,yes,excluded: no matching combination
+2025,Accelerating Intrusion Detection Dataset Analysis- A Framework Using AutoGen Agents for CIC-IDS 2017,10.52783/jisem.v10i5s.758,Engelen2021,nids,yes,excluded: no matching combination
+2025,Adaptive Continuous Adversarial Training (ACAT) to Enhance ML-NIDS Robustness,10.1109/icc52391.2025.11160917,Liu2022,nids,yes,excluded: no matching combination
+2025,Adaptive DDoS Attack Detection: Entropy-Based Model With Dynamic Threshold and Suspicious IP Reevaluation,10.1109/access.2025.3553144,Rosay2021,,yes,excluded: not network intrusion detection by keyword
+2025,Adaptive Semi-Supervised Algorithm for Intrusion Detection and Unknown Attack Identification,10.3390/app15041709,Rosay2022,nids,yes,excluded: no matching combination
+2025,Advanced IDS: a comparative study of datasets and machine learning algorithms for network flow-based intrusion detection systems,10.1007/s10489-025-06422-4,Engelen2021;Lanvin2022;Liu2022;Rosay2021,nids,yes,excluded: no matching combination
+2025,Advanced Machine Learning Approaches for Detecting and Mitigating DDoS Attacks in SDN,10.1109/assic64892.2025.11157979,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,Advancing LLM-Based Security Automation With Customized Group Relative Policy Optimization for Zero-Touch Networks,10.1109/jsac.2025.3643844,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,Advancing Predictive Security for Consumer Applications in Beyond 5G/6G Networks With Annotated Datasets,10.1109/tce.2025.3567151,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,Adversarial Robustness of Network IDS (Structured Data),10.29304/jqcsm.2025.17.42554,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,An Energy-Efficient Intrusion Detection Offloading Based on DNN for Edge Computing,10.5753/ctd.2026.19705,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2025,An Enhanced Federated Learning Framework for Intrusion Detection in SDN Using Local Interpretable Model-Agnostic Explanations,10.1109/iceei68459.2025.11331224,Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,Application Layer Protocol Identification Method Based on ResNet,10.3390/a18010052,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,Apprentissage machine réutilisable et adaptable pour la sécurité réseau,10.70675/596c24b6z723fz4517z9ac2z6023de22234e,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,Attack-Type Performance Analysis of ML-Based Anomaly Detection,10.1109/IDAP68205.2025.11222133,Engelen2021,nids,yes,excluded: no matching combination
+2025,BLADE: Behavior-Level Anomaly Detection Using Network Traffic in Web Services,10.1109/msn69125.2025.00037,Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2025,BPSO-IDS: Scalarized Multi-Objective Feature Selection for Intrusion Detection,10.1109/ICCIT68739.2025.11491682,Engelen2021,fs;nids,yes,excluded: no matching combination
+2025,Bakshi: Elevating Cybersecurity with a Two-Stage Multi-class Classification for Malware and Network Intrusion Detection,10.1007/978-981-96-1267-3_15,Lanvin2022,nids,no,excluded: no matching combination
+2025,Behavioral Irregularity Signatures in Low-Power IoT Sensor Streams: A Lightweight Cross-Dataset Investigation of Anomaly Patterns in Real Environmental Networks,10.5281/zenodo.22944840,Cantone2024,transfer,yes,excluded: not network intrusion detection by keyword
+2025,Boosting Malicious Traffic Detection Accuracy with Stacked Feature Fusion and Attention Mechanism,10.1109/ICPADS67057.2025.11323024,Engelen2021,nids,yes,excluded: no matching combination
+2025,BotWard: A resilient framework for detecting and mitigating botnets in complex social networks through pseudo-random nickname identification,10.1007/s12083-025-02110-9,Lanvin2022;Liu2022,,no,excluded: not network intrusion detection by keyword
+2025,Bridging the Cyber Insurance Gap: A Threatoptimized Random Forest Model for Network Intrusion Detection and Risk Quantification,10.1109/icbats66542.2025.11258181,Pekar2024,fs;nids,yes,excluded: no matching combination
+2025,CANDICE: An explainable and intelligent framework for network intrusion detection,10.1016/j.future.2025.108059,Engelen2021,nids,no,excluded: no matching combination
+2025,COBRA: Counterfactual oversampling framework for imbalanced structured data classification,10.1016/j.eswa.2025.130764,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2025,CasinoLimit: An Offensive Dataset Labeled with MITRE ATT&CK Techniques,10.1109/raid67961.2025.00039,Lanvin2022;Liu2022,repair;transfer,yes,excluded: not network intrusion detection by keyword
+2025,Clouseau: A Hierarchical Multi-Agent Approach for Autonomous Attack Investigation,10.1109/acsac67867.2025.00051,Engelen2021;Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,CoAt-Set: Transformed coordinated attack dataset for collaborative intrusion detection simulation,10.1016/j.dib.2025.111354,Liu2022,repair;nids,yes,excluded: no matching combination
+2025,Commander: A robust cross-machine multi-phase Advanced Persistent Threat detector via provenance analytics,10.1016/j.jisa.2025.104057,Liu2022,nids,yes,excluded: no matching combination
+2025,Comparative Analysis of Perturbation Techniques in LIME for Intrusion Detection Enhancement,10.3390/make7010021,Liu2022,nids,yes,excluded: no matching combination
+2025,Comparative Study of Web Attack Detection on WAF: Gradient Boosting and Neural Networks for HTTP Traffic Classification,10.1109/codit66093.2025.11321491,Rosay2022,nids,yes,excluded: no matching combination
+2025,Comparison of feature extraction tools for network traffic data,10.48550/arxiv.2501.13004,Engelen2021;Rosay2022,nids,yes,excluded: no matching combination
+2025,Conformal prediction for labelling and updating online models in the presence of concept drift in cybersecurity,10.1016/j.jisa.2025.104120,Liu2022,transfer,yes,excluded: not network intrusion detection by keyword
+2025,Constraint-Based Network Topology Generation for Evaluating Federated Intrusion Detection Systems,10.1007/978-3-032-16092-8_5,Engelen2021,nids,no,excluded: no matching combination
+2025,Continual Learning in Machine Intelligence: A Comparative Analysis of Model Performance,10.33140/jdaedm.02.01.01,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2025,Contrastive Self-Supervised Network Intrusion Detection Using Augmented Negative Pairs,10.1109/csr64739.2025.11129979,Rosay2021,repair;nids,yes,excluded: no matching combination
+2025,"Cross-Dataset Transformer-IDS with Calibration and AUC Optimization (Evaluated on NSL-KDD, UNSW-NB15, CIC-IDS2017)",10.32604/jcs.2025.071627,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,Cross-Domain Adversarial Alignment for Network Anomaly Detection Through Behavioral Embedding Enrichment,10.3390/computers14110450,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2025,Cross-Domain Semantic Fusion Framework for Network Intrusion Detection,10.1007/978-981-96-9958-2_8,Cantone2024,nids,no,excluded: no matching combination
+2025,Cyber Threat Detection: A Machine Learning Approach,10.1007/978-3-032-00071-2_22,Lanvin2022,,no,excluded: not network intrusion detection by keyword
+2025,CyberCScope: Mining Skewed Tensor Streams and Online Anomaly Detection in Cybersecurity Systems,10.1145/3701716.3715476,Liu2022,nids,yes,excluded: no matching combination
+2025,Cyberattacks intrusion detection using machine learning and artificial intelligence,,Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,DIMK-GCN: A Dynamic Interactive Multi-Channel Graph Convolutional Network Model for Intrusion Detection,10.3390/electronics14071391,Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2025,DISTR: Detecting multi-stage IoT botnets through contextual traffic and causal analytics,10.1016/j.cose.2025.104531,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2025,DM-IDS—A Network Intrusion Detection Method Based on Dual-Modal Fusion,10.1109/tnsm.2025.3565614,Engelen2021,nids,yes,excluded: no matching combination
+2025,Data-driven Evaluation of Network Intrusion Detection Systems,10.70675/f16e8d82zb8d3z4eebza7e9ze987df956418,Lanvin2022;Rosay2022,nids,yes,excluded: no matching combination
+2025,Datasets for distributed denial-of-service detection in healthcare internet of things environments,10.1016/j.dib.2025.112222,Rosay2022,nids,yes,excluded: no matching combination
+2025,Deep Feature Fusion via Transfer Learning for Multi-Class Network Intrusion Detection,10.3390/app15094851,Cantone2024,nids,yes,excluded: no matching combination
+2025,Deep Learning for Network Anomaly Detection Under Data Contamination: Evaluating Robustness and Mitigating Performance Degradation,10.1007/978-3-031-82362-6_5,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,Deep Learning from Imperfectly Labeled Malware Data,10.1145/3719027.3765197,Liu2022,repair;transfer,yes,excluded: not network intrusion detection by keyword
+2025,DeepRed: a deep learning-powered command and control framework for multi-stage red teaming against ML-based network intrusion detection systems,,Liu2022,nids,yes,excluded: no matching combination
+2025,Demystifying Network Foundation Models,10.52202/085713-4769,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,Descriptor: Firewall Attack Detections and Extractions (FADE),10.1109/ieeedata.2025.3572866,Rosay2022;Liu2022,nids,yes,excluded: no matching combination
+2025,Detecção de Intrusão em Redes Modernas,10.32915/pleiade.v19i49.1193,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2025,Detecção de hardware trojans em descrições de hardware de código aberto utilizando aprendizado de máquina.,10.11606/t.3.2025.tde-06052025-090853,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2025,Distributed Detection of DDoS Attack on 5G Network Slices,10.21203/rs.3.rs-6449209/v1,Engelen2021,nids,yes,excluded: no matching combination
+2025,Drift Robust Evaluation of Machine Learning Intrusion Detection Methods on CSE-CIC-IDS2028 Dataset,10.1109/icdsca67083.2025.11349773,Liu2022;Cantone2024,nids,yes,excluded: no matching combination
+2025,Drift-Based Dataset Stability Benchmark,10.48550/arxiv.2512.23762,Lanvin2022;Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,Dual Adaptive Windows Toward Concept-Drift in Online Network Intrusion Detection,10.1007/978-3-031-97626-1_15,Liu2022,nids,no,excluded: no matching combination
+2025,Détection d'anomalies dans les réseaux informatiques par apprentissage profond,10.71892/11143/1287,Liu2022,nids,yes,excluded: no matching combination
+2025,Détection efficace des intrusions sous contraintes de réseaux d’entreprise modernes,,Lanvin2022;Rosay2022;Liu2022;Cantone2024,nids,yes,excluded: no matching combination
+2025,ENIDSGAN: An Efficient GAN-Based Framework for Adversarial Robustness Evaluation in ML-Based Network Intrusion Detection Systems,10.1109/aiot66900.2025.00080,Lanvin2022,nids,yes,excluded: no matching combination
+2025,Early-Stage Anomaly Detection: A Study of Model Performance on Complete vs. Partial Flows,10.1109/eurospw67616.2025.00024,Engelen2021;Pekar2024;Lanvin2022,,yes,excluded: not network intrusion detection by keyword
+2025,Efficient In-Network Traffic Classification Using Programmable Switches With AdaFlow,10.1109/tnsm.2025.3607406,Engelen2021,nids,yes,excluded: no matching combination
+2025,Enhanced Intrusion Detection using SHAP-based feature selection and SMOTE,10.5564/jimdt.v7i1.4840,Cantone2024,fs;nids,yes,excluded: no matching combination
+2025,Enhancing False Alarm Reduction in Network Traffic Anomaly Detection Using Ensemble Machine Learning,10.1109/isemantic67418.2025.11292221,Pekar2024;Engelen2021,transfer;fs;nids,yes,excluded: no matching combination
+2025,Enhancing Intrusion Classification System Using Lite-CNN Modelling,10.32628/ijsrst25125249,Cantone2024,nids,yes,excluded: no matching combination
+2025,Enhancing Network Intrusion Detection: A Real-time Adaptive Framework for Temporal Evasion Attack Generation and Mitigation,10.1109/lcn65610.2025.11146329,Liu2022,nids,yes,excluded: no matching combination
+2025,Enhancing Network Security: Machine Learning Meets Anomaly Detection,10.1109/iwcmc65282.2025.11059683,Pekar2024,nids,yes,excluded: no matching combination
+2025,Evaluating Adversarial Robustness of AI Intrusion Detection Systems Using Automated Traffic Generation,10.21203/rs.3.rs-8316582/v1,Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,Evaluating Large Language Models for Anomaly Detection with Cost-Efficient Sampling: A Generalized Framework,10.1109/blackseacom65655.2025.11193960,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2025,Evaluating and enhancing intrusion detection systems in IoMT: The importance of domain-specific datasets,10.1016/j.iot.2025.101631,Cantone2024,repair;nids,yes,excluded: no matching combination
+2025,Evaluating the Generalization Gaps of Intrusion Detection Systems Across DoS Attack Variants,10.3390/jcp5040085,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,Evaluating the Generalization of Machine Learning and Deep Learning Models for Intrusion Detection Systems,10.1109/inista68122.2025.11249659,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,Evaluation of Machine Learning Intrusion Detection Systems Resiliency to Network Traffic Evolution,10.23919/softcom66362.2025.11197417,Engelen2021,nids,yes,excluded: no matching combination
+2025,Expectations Versus Reality: Evaluating Intrusion Detection Systems in Practice,10.1109/dsn-s65789.2025.00042,Engelen2021;Liu2022;Cantone2024,nids,yes,excluded: no matching combination
+2025,Experimental Insights on Continual Learning for Network Intrusion Detection,10.1109/icdmw69685.2025.00186,Liu2022,nids,yes,excluded: no matching combination
+2025,Explainable and Transferable Adversarial Attack for ML-Based Network Intrusion Detectors,10.1109/tdsc.2025.3560486,Engelen2021;Liu2022,transfer;fs;nids,yes,excluded: no matching combination
+2025,Exposing and Mitigating Adversarial AI Threats in IoT/5G Intrusion Detection Systems Using Random Forest and Feature Reduction,10.1109/ICCST63435.2025.11293874,Engelen2021,transfer;fs;nids,yes,excluded: no matching combination
+2025,Feature Selection via Class-wise Mean Deviation,10.1109/icmla66185.2025.00100,Lanvin2022,fs;nids,yes,excluded: no matching combination
+2025,Feature-Centric Malicious Traffic Classification via Multi-Layer Operator Nesting Framework,10.1109/iscipt67144.2025.11264897,Rosay2022,split;nids,yes,excluded: no matching combination
+2025,Fed-CLIDS: Network intrusion detection system based on federated meta-continuous learning,10.1109/IJCNN64981.2025.11228189,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2025,Federated Learning-Based Intrusion Detection in IoT Networks: Performance Evaluation and Data Scaling Study,10.3390/jsan14040078,Rosay2022,nids,yes,excluded: no matching combination
+2025,Federated detection of open charge point protocol 1.6 cyberattacks,10.20517/ces.2025.04,Engelen2021,nids,yes,excluded: no matching combination
+2025,Flow Exporter Impact on Intelligent Intrusion Detection Systems,10.5220/0013131900003899,Engelen2021;Lanvin2022;Rosay2022;Liu2022;Rosay2021,transfer;nids,yes,excluded: no matching combination
+2025,Flow-based Behavioral Analysis with Machine Learning for SSH Lateral Movement Detection,10.1109/ICCCA66364.2025.11325417,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2025,Formally Verifying Robustness and Generalisation of Network Intrusion Detection Models,10.1145/3672608.3707927,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2025,Generalizable Multi-Model Fusion for Multi-Class DoS Detection Using Cognitive Diversity and Rank-Score Analysis,10.1145/3749374,Rosay2022,transfer,yes,excluded: not network intrusion detection by keyword
+2025,Generalization Performance of Internet of Things Intrusion Detection System Built on Impact-based Dataset Using TabNet Architecture,10.1109/icodsa67155.2025.11157290,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,Generative Active Adaptation for Drifting and Imbalanced Network Intrusion Detection,10.1145/3830389,Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,Generative Adversarial Networks for Improving Detection of Network Intrusions in IoT Environments,10.1109/icdcece65353.2025.11035844,Rosay2022,fs;nids,yes,excluded: no matching combination
+2025,"Graph Attention Neural Network for Botnet Detection: Evaluating Autoencoder, VAE and PCA-Based Dimension Reduction",10.48550/arXiv.2505.17357,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,Graph Neural Network-Based Edge Classification Approach for Detection of Cybersecurity Attacks,10.1109/CAI64502.2025.00174,Engelen2021,nids,yes,excluded: no matching combination
+2025,Hardware Trojan Detection in Open-Source Hardware Designs Using Machine Learning,10.1109/access.2025.3546156,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+2025,How Dataset Diversity Affects Generalization in ML-Based NIDS,10.1007/978-3-032-07884-1_14,Lanvin2022;Liu2022,transfer;nids,no,excluded: no matching combination
+2025,Hybrid AI for Predictive Cyber Risk Assessment: Federated Graph-Transformer Architecture With Explainability,10.1109/access.2025.3588076,Rosay2022,nids,yes,excluded: no matching combination
+2025,Hybrid AI-Based Framework for Generating Realistic Attack-Related Network Flow Data for Cybersecurity Digital Twins,10.3390/app152111574,Engelen2021,nids,yes,excluded: no matching combination
+2025,Hybrid Deep Learning Framework for Proactive and Interpretable Intrusion Detection,10.1109/cicn67655.2025.11367850,Liu2022,nids,yes,excluded: no matching combination
+2025,Hybrid Quantum-Classical Autoencoders for Unsupervised Network Intrusion Detection,10.48550/arXiv.2512.05069,Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,Hyperparameter optimization of XGBoost and hybrid CnnSVM for cyber threat detection using modified Harris hawks algorithm,10.7717/peerj-cs.3169,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2025,IGSA-SAC: a novel approach for intrusion detection using improved gravitational search algorithm and soft actor-critic,10.3389/fcomp.2025.1574211,Engelen2021,nids,yes,excluded: no matching combination
+2025,Impact of Balancing Techniques on NIDS Classification Performance: A Comparative Analysis,10.1109/iccai65301.2025.11279325,Liu2022,nids,yes,excluded: no matching combination
+2025,Impact of Target Network-Specific Data on the Performance of Machine-Learning-Based Intrusion Detection System Models,10.1109/icsc65596.2025.11140289,Liu2022;Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,In-Network Attack Detection Using Disaggregated Inference & Online Learning,10.1109/globecom59602.2025.11432439,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,Information Security Risk Assessment Method based on digital watermarking and copy detection,10.61091/jcmcc127b-252,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2025,Integration of metaheuristic based feature selection with ensemble representation learning models for privacy aware cyberattack detection in IoT environments,10.1038/s41598-025-05545-5,Pekar2024,fs;nids,yes,excluded: no matching combination
+2025,Interpreting Intrusion Detection Features using Coalition-based Game Theory and Machine Learning,10.1109/icicv64824.2025.11085799,Liu2022,fs;nids,yes,excluded: no matching combination
+2025,Intrusion Detection System using Machine Learning in Cybersecurity,10.48175/ijarsct29946,Cantone2024,nids,yes,excluded: no matching combination
+2025,Intrusion detection and classification using deep belief networks with feature reduction,10.1007/s10586-025-05659-5,Cantone2024,nids,no,excluded: no matching combination
+2025,"Intrusion detection systems in IoT: A detailed review of threat categories, detection strategies, and future technologies",10.1016/j.jisa.2025.104291,Engelen2021;Rosay2022;Liu2022,nids,no,excluded: no matching combination
+2025,Key Applications and Challenges of Virtual Software Simulation Technology in Data Resource Searching Schemes,10.1109/icsadl65848.2025.10933047,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,LSTM-AU: Dynamic Thresholding and Explainable Autoencoding for Cyber Defense,10.36287/ijmsit.9.2.5,Cantone2024,nids,yes,excluded: no matching combination
+2025,Language-Guided Feature Selection for DDoS and Intrusion Detection on CICIDS2017,10.51903/jtie.v4i1.531,Engelen2021,fs;nids,yes,excluded: no matching combination
+2025,LightIDS: a lightweight neural network-based intrusion detection system,10.1007/s11227-025-08158-x,Rosay2022,nids,no,excluded: no matching combination
+2025,Lightweight Traffic Classification: A Simple Baseline Matching Deep Learning Performance,10.23919/tma66427.2025.11096965,Lanvin2022,transfer;nids,yes,excluded: no matching combination
+2025,META: Multi-classified encrypted traffic anomaly detection with fine-grained flow and interaction analysis,10.1016/j.comcom.2025.108333,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2025,MIDES: A multi-layer Intrusion Detection System using ensemble machine learning,10.1016/j.ijin.2025.09.001,Liu2022,nids,yes,excluded: no matching combination
+2025,Machine Learning-Based Cyber Threat Detection Using DDoS Traffic,,Cantone2024,transfer;fs;nids,yes,excluded: no matching combination
+2025,Machine Learning-Based Multilabel Classification for Web Application Firewalls: A Comparative Study,10.3390/electronics14214172,Rosay2022,nids,yes,excluded: no matching combination
+2025,Mapping the Landscape of Generative AI in Network Monitoring and Management,10.1109/tnsm.2025.3543022,Engelen2021,nids,yes,excluded: no matching combination
+2025,Marine Predator Optimized BiLSTM Framework for Real-Time Intrusion Detection in IoT Environments,10.31185/wjps.898,Engelen2021,fs;nids,yes,excluded: no matching combination
+2025,Meta Asynchronous Advantage Actor-Critic Adaptive Dynamic Defense Model Based on Adversarial Training,10.21203/rs.3.rs-7512292/v1,Rosay2022,nids,yes,excluded: no matching combination
+2025,Mitigating Unknown DDOS Attacks with RPL: A Computationally Efficient IDS Framework,10.1109/access65134.2025.11135873,Liu2022,nids,yes,excluded: no matching combination
+2025,Multi-Head Attention Enhanced Parallel Dilated Convolution and Residual Learning for Network Traffic Anomaly Detection,10.32604/cmc.2024.058396,Rosay2021,nids,yes,excluded: no matching combination
+2025,Multi-Stage Attack Traffic Detection Using Self-Supervised Learning,10.1109/ISDFS65363.2025.11011943,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,MultiCIDS: Anomaly-based collective intrusion detection by deep learning on IoT/CPS multivariate time series,10.1016/j.iot.2025.101519,Liu2022,nids,yes,excluded: no matching combination
+2025,NOCTOWL: Adaptive Tree-Based Model for Network Anomaly Detection Under Delayed and Sampled Label Availability,10.1109/access.2025.3633419,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2025,Network Intrusion Detection Model Based on Bidirectional LSTM and Attention Mechanism,10.1109/ICSP65755.2025.11087193,Engelen2021,nids,yes,excluded: no matching combination
+2025,Network Intrusion Detection System with Time-Based Sequential Cluster Models using LSTM and GRU,10.12962/j24068535.v23i1.a1241,Liu2022,split;nids,yes,excluded: no matching combination
+2025,Network Security Anomaly Node Detection Based on Graph Neural Network and Attention Mechanism,10.1007/s10922-025-09947-8,Engelen2021,nids,yes,excluded: no matching combination
+2025,"Network intrusion datasets: A survey, limitations, and recommendations",10.1016/j.cose.2025.104510,Engelen2021;Lanvin2022;Liu2022;Rosay2021,nids,yes,excluded: no matching combination
+2025,Now You See Me / Now You Don’t: Constrained Adversarial Attacks in Network Intrusion Detection Across Datasets and Machine Learning Models,10.1109/lcn65610.2025.11146065,Liu2022,transfer;fs;nids,yes,excluded: no matching combination
+2025,OB-IDS: Optimized BERT-based Intrusion Detection System,10.1109/blackseacom65655.2025.11193891,Rosay2022,nids,yes,excluded: no matching combination
+2025,On the Effect of Ruleset Tuning and Data Imbalance on Explainable Network Security Alert Classifications: A Case-Study on DeepCASE,10.1109/eurospw67616.2025.00009,Liu2022;Engelen2021,nids,yes,excluded: no matching combination
+2025,OptiGuard-GNN Cybersecurity Model: Leveraging Multi-Criteria Optimization and Graph Neural Networks for Enhanced Detection of Distributed Denial of Service Attacks,10.22266/ijies2025.0831.50,Engelen2021,fs;nids,yes,excluded: no matching combination
+2025,Optimizing HTTP Traffic Classification in Web Application Firewalls: A Comparative Analysis of Random Forest and SVM,10.1109/cscs66924.2025.00032,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,O’MINE: A Novel Collaborative DDoS Detection Mechanism for Programmable Data-Planes,10.1109/eurosp63326.2025.00049,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2025,PRELIMINARY STUDY ON ARTIFICIAL INTELLIGENCE METHODS FOR CYBERSECURITY THREAT DETECTION INCOMPUTER NETWORKS BASED ON RAWDATA PACKETS,10.7494/csci.2025.26.si.7079,Engelen2021,nids,yes,excluded: no matching combination
+2025,PerQoDA: strength of association between data and labels as a measure of dataset quality in network traffic classification,10.1007/s10489-025-06925-0,Lanvin2022;Liu2022,nids,no,excluded: no matching combination
+2025,Poster: Randomness Unmasked: Towards Reproducible and Fair Evaluation of Shift-Aware Deep Learning NIDS,10.1145/3719027.3760743,Engelen2021,nids,yes,excluded: no matching combination
+2025,PrivFlow-NIDS: Privacy-Preserving Network Intrusion Detection Through Federated Learning and Normalizing Flows,10.1007/978-3-031-94802-2_7,Liu2022,nids,no,excluded: no matching combination
+2025,ProtoMAML: A Hybrid Meta-Learning Approach Integrating Prototypical Networks for Data-Efficient DDoS Attack Detection,10.1109/iwcmc65282.2025.11059701,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,R-CICIDS2017: Making the IDS Benchmark Realistic for Quantized Models in IoT Deployments,10.1109/ispacs68724.2025.11382697,Lanvin2022,nids,yes,excluded: no matching combination
+2025,RANDOM FOREST AND MEMORY MODELS IN INTRUSION DETECTION,,Cantone2024,nids,yes,excluded: no matching combination
+2025,Real Time Anomaly Detection in SDN Using Deep Learning on Edge Enabled Architectures,10.1109/iccit65724.2025.11167362,Rosay2022,nids,yes,excluded: no matching combination
+2025,Real-Time DDoS Detection Using a Docker-Based Machine Learning Testbed,10.1007/978-3-032-09694-4_24,Liu2022,,no,excluded: not network intrusion detection by keyword
+2025,ResDNViT: A hybrid architecture for Netflow-based attack detection using a residual dense network and Vision Transformer,10.1016/j.eswa.2025.127504,Liu2022,nids,yes,excluded: no matching combination
+2025,Research on Deep Analysis of Distributed Large-Scale Industrial Control Traffic and Intelligent Detection of Unknown Attacks,10.1109/icepg67373.2025.11466849,Rosay2021,,yes,excluded: not network intrusion detection by keyword
+2025,Research on Intelligent Classification Algorithm for Attack Detection Based on Pre-trained Fusion Network with Bimodal Features,10.1007/978-981-95-3072-4_2,Cantone2024,,no,excluded: not network intrusion detection by keyword
+2025,Revolutionizing Network Security Stacked Generalization for Malicious Traffic Detection,10.4018/979-8-3373-3541-4.ch012,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,RoTO: Robust Topology Obfuscation Against Tomography Inference Attacks,10.48550/arxiv.2508.12852,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2025,Robust Intrusion Detection With Combinatorial Fusion and Generative Artificial Intelligence,10.1109/mc.2024.3524302,Rosay2021,nids,yes,excluded: no matching combination
+2025,RustiFlow: Bridging the Gap Between Security Research and Practice Using eBPF-Based Network Flow Extraction,10.1109/eurospw67616.2025.00030,Liu2022;Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2025,SAFE-NID: Self-Attention with Normalizing-Flow Encodings for Network Intrusion Detection,,Engelen2021;Liu2022,nids,no,excluded: no matching combination
+2025,SGAN-RL: Fusion classification method for network intrusion detection based on data augmentation,10.3233/jifs-241805,Rosay2022,split;nids,yes,excluded: no matching combination
+2025,SOFA: Service-Oriented Fine-Grained Attack Traffic Detection With Meta Learning,10.1109/ton.2025.3648394,Liu2022;Rosay2021;Engelen2021,nids,yes,excluded: no matching combination
+2025,SYN Flood Attacks in Wireless Local Area Networks (WLANs): Dataset and Analysis,10.1109/uemcon67449.2025.11267661,Lanvin2022,nids,yes,excluded: no matching combination
+2025,Sample analysis and multi-label classification for malicious sample datasets,10.1016/j.comnet.2024.110999,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2025,Security anomaly detection for enterprise management network based on attention mechanism,10.3389/fphy.2025.1538605,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,Self-Supervised Learning of Graph Representations for Network Intrusion Detection,10.52202/085713-3653,Liu2022,nids,yes,excluded: no matching combination
+2025,Sustainable Learning-Based Intrusion Detection System for VANETs,10.1109/tits.2025.3562226,Engelen2021,nids,yes,excluded: no matching combination
+2025,T-Sanitation: contrastive masked auto-encoder-based few-shot learning for malicious traffic detection,10.1007/s11227-025-07104-1,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2025,TADAM: Learning Timed Automata from Noisy Observations,10.1137/1.9781611978520.10,Lanvin2022,,yes,excluded: not network intrusion detection by keyword
+2025,TATA: Benchmark NIDS Test Sets Assessment and Targeted Augmentation,10.1007/978-3-032-07884-1_2,Engelen2021;Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2025,TCN-Based DDoS Detection and Mitigation in 5G Healthcare-IoT: A Frequency Monitoring and Dynamic Threshold Approach,10.1109/access.2025.3531659,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,The Choice of Training Data and the Generalizability of Machine Learning Models for Network Intrusion Detection Systems,10.3390/app15158466,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,Time series dataset for network security situational awareness,10.1016/j.dib.2025.112386,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2025,Topic adversarial neural network for cross-topic cyberbullying detection,10.7717/peerj-cs.2942,Liu2022,transfer,yes,excluded: not network intrusion detection by keyword
+2025,Toward Open-World Network Intrusion Detection via Open Recognition and Inspection,10.1109/tifs.2025.3608666,Engelen2021,nids,yes,excluded: no matching combination
+2025,Toward Realistic Adversarial Attacks in IDS: A Novel Feasibility Metric for Transferability,10.48550/arxiv.2504.08480,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,Towards Practical Quantum Kernels for Network Intrusion Detection,10.1609/aaaiss.v7i1.36903,Liu2022,nids,yes,excluded: no matching combination
+2025,USB-IDS-TC: A Flow-Based Intrusion Detection Dataset of DoS Attacks in Different Network Scenarios,10.5220/0013248600003899,Liu2022,transfer;nids,yes,excluded: no matching combination
+2025,Uma Abordagem Baseada em Big Data para Detecção de Intrusões com Aprendizado de Máquina sobre Dados de Múltiplos Domínios,10.5753/sbseg_estendido.2025.10831,Cantone2024,transfer;nids,yes,excluded: no matching combination
+2025,Uncertainty-Aware Adaptive Intrusion Detection Using Hybrid CNN-LSTM with cWGAN-GP Augmentation and Human-in-the-Loop Feedback,10.3390/safety11040120,Cantone2024,nids,yes,excluded: no matching combination
+2025,Verify All Traffic: Towards Zero-Trust In-Network Intrusion Detection Against Multipath Routing,10.1109/jsac.2025.3560045,Engelen2021;Liu2022;Rosay2021,nids,yes,excluded: no matching combination
+2025,Weakly-Supervised Learning for Botnet Traffic Analysis and Adversarial Robustness Assessment,10.70675/7fca9424za1b4z4c54zb725zda40a7d71b66,Lanvin2022,nids,yes,excluded: no matching combination
+2025,When Simple Model Just Works: Is Network Traffic Classification in Crisis?,10.48550/arxiv.2506.08655,Lanvin2022,repair;nids,yes,excluded: no matching combination
+2025,When the weakest model sees the threat: An explainable ensemble learning system for detecting network attacks,10.1016/j.comnet.2025.111730,Lanvin2022,,no,excluded: not network intrusion detection by keyword
+2025,unFlowS: An Unsupervised Construction Scheme of Flow Spectrum for Network Traffic Detection,10.1109/tifs.2025.3550060,Engelen2021,nids,yes,excluded: no matching combination
+2024,A Comparison of Neural-Network-Based Intrusion Detection against Signature-Based Detection in IoT Networks,10.3390/info15030164,Engelen2021,nids,yes,excluded: no matching combination
+2024,A Critical Assessment of Interpretable and Explainable Machine Learning for Intrusion Detection,10.48550/arxiv.2407.04009,Rosay2021,nids,yes,excluded: no matching combination
+2024,A DPI-Based Network Traffic Feature Vector Optimization Model,10.1007/978-3-031-53555-0_50,Rosay2022,nids,no,excluded: no matching combination
+2024,A Lightweight Deep Learning Model for Efficient Traffic Anomaly Detection in Resource-Constrained Power System Networks,10.1109/SGEI63936.2024.10914276,Engelen2021,nids,yes,excluded: no matching combination
+2024,A Network-Based Intrusion Detection System Based on Widely Used Cybersecurity Datasets and State of the Art ML Techniques,10.1007/978-3-031-63211-2_22,Pekar2024,nids,no,excluded: no matching combination
+2024,A Novel Approach to Network Traffic Analysis: the HERA tool,10.1109/trustcom63139.2024.00255,Lanvin2022;Liu2022;Rosay2021;Engelen2021,nids,yes,excluded: no matching combination
+2024,A Novel Hybrid Fusion Model for Intrusion Detection Systems Using Benchmark Checklist Comparisons,10.58496/mjcs/2024/024,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2024,A Tale of Two Methods: Unveiling the Limitations of GAN and the Rise of Bayesian Networks for Synthetic Network Traffic Generation,10.1109/eurospw61312.2024.00036,Lanvin2022,nids,yes,excluded: no matching combination
+2024,A comprehensive survey on deep learning‐based intrusion detection systems in Internet of Things (IoT),10.1111/exsy.13726,Rosay2022;Liu2022,nids,yes,excluded: no matching combination
+2024,A convolutional autoencoder architecture for robust network intrusion detection in embedded systems,10.1016/j.sysarc.2024.103283,Lanvin2022,transfer;nids,yes,excluded: no matching combination
+2024,A multi-information fusion anomaly detection model based on convolutional neural networks and AutoEncoder,10.1038/s41598-024-66760-0,Engelen2021,nids,yes,excluded: no matching combination
+2024,AI-Driven Precision Agriculture Applications: Enhancing Productivity and Sustainability in Field Crops,,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2024,AdaFlow: Efficient In-Network Traffic Classification using Programmable Switches,10.23919/IFIPNetworking62109.2024.10619766,Engelen2021,nids,yes,excluded: no matching combination
+2024,Advances in Cybersecurity: Challenges and Solutions,10.3390/books978-3-7258-1898-3,Lanvin2022;Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2024,"Advancing Network Intrusion Detection : Datasets, Testbeds, Alert Explanations, and False Positives Reduction",10.70675/af0e8562z3bb0z4f00z9da6zbb79885a5237,Lanvin2022;Rosay2022;Liu2022,repair;nids,yes,excluded: no matching combination
+2024,An Attack Traffic Identification Method Based on Temporal Spectrum,10.48550/arxiv.2411.07510,Pekar2024,nids,yes,excluded: no matching combination
+2024,Analysis of Statistical Distribution Changes of Input Features in Network Traffic Classification Domain,10.1109/noms59830.2024.10575630,Liu2022,nids,yes,excluded: no matching combination
+2024,"Anomaly Detection in Industrial Networks: Current State, Classification, and Key Challenges",10.1109/jsen.2024.3512857,Pekar2024,,yes,excluded: not network intrusion detection by keyword
+2024,Anomaly Detection in Network Traffic Data Using Deep Learning,10.1109/iccda64887.2024.10867389,Pekar2024,nids,yes,excluded: no matching combination
+2024,Aplicação de aprendizagem de máquina para desenvolvimento de um framework para identificação de comportamentos maliciosos em rede,,Rosay2022,nids,yes,excluded: no matching combination
+2024,Applying self-supervised learning to network intrusion detection for network flows with graph neural network,10.1016/j.comnet.2024.110495,Engelen2021,nids,yes,excluded: no matching combination
+2024,Automated Machine Learning Configuration to Learn Intrusion Detectors on Attack-Free Datasets,10.1109/lcn60385.2024.10639690,Liu2022,transfer;nids,yes,excluded: no matching combination
+2024,Bad Design Smells in Benchmark NIDS Datasets,10.1109/eurosp60621.2024.00042,Engelen2021;Liu2022,transfer;nids,yes,excluded: no matching combination
+2024,Boosting Accuracy in Intrusion Detection Systems: A Comprehensive Examination of Dimensionality Reduction and Classification Methods,10.1109/NMITCON62075.2024.10698893,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2024,ChronosGuard: A Hierarchical Machine Learning Intrusion Detection System for Modern Clouds,10.23919/cnsm62983.2024.10814370,Liu2022,nids,yes,excluded: no matching combination
+2024,ChronosGuards: A Hierarchical Machine Learning Intrusion Detection System for Modern Clouds,10.23919/CNSM62983.2024.10814370,Liu2022,nids,yes,excluded: no matching combination
+2024,Cloud Anomaly Detection Strategy with a Hybrid Approach: Evaluation and Future Improvements,10.1109/ECTE-Tech62477.2024.10850955,Liu2022,nids,yes,excluded: no matching combination
+2024,Comparative Evaluation of Bio-Inspired Feature Selection Methods in Intrusion Detection,10.1109/iccr61006.2024.10532795,Rosay2022,fs;nids,yes,excluded: no matching combination
+2024,Detection of Novel Cyberattacks Using Multi-Binary Classifiers,10.1109/cascon62161.2024.10838188,Liu2022,nids,yes,excluded: no matching combination
+2024,Detection of Slowloris Attacks using Machine Learning Algorithms,10.1145/3605098.3635919,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2024,Detection of cyberattack in Industrial Control Networks using multiple adaptive local kernel learning,10.1016/j.cose.2024.104152,Liu2022,,no,excluded: not network intrusion detection by keyword
+2024,Development Cyber Risk Assessment for Intrusion Detection Using Enhanced Random Forest,10.37936/ecti-cit.2024184.256185,Lanvin2022,nids,yes,excluded: no matching combination
+2024,Development of a Neural Network Module for Detecting Network Threats in Traffic Based on Convolutional and Recurrent Neural Networks,10.1109/elcon61730.2024.10468509,Rosay2021,repair;nids,yes,excluded: no matching combination
+2024,DiffuPac: Contextual Mimicry in Adversarial Packets Generation via Diffusion Model,10.52202/079017-4253,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2024,Dissect Black Box: Interpreting for Rule-Based Explanations in Unsupervised Anomaly Detection,10.52202/079017-2675,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2024,ELIDS: Ensemble Feature Selection for Lightweight IDS against DDoS Attacks in Resource-Constrained IoT Environment,10.1016/j.future.2024.05.013,Engelen2021,fs,no,excluded: not network intrusion detection by keyword
+2024,Effective IDS under constraints of modern enterprise networks: revisiting the OpTC dataset,10.1109/ciot63799.2024.10757066,Rosay2022;Liu2022;Engelen2021,repair;nids,yes,excluded: no matching combination
+2024,End-to-End Network Intrusion Detection Based on Contrastive Learning,10.3390/s24072122,Liu2022,nids,yes,excluded: no matching combination
+2024,Evasion Adversarial Attacks Perturbations in Network Security,10.1109/wf-iot62078.2024.10811295,Liu2022,nids,yes,excluded: no matching combination
+2024,Examining the Future of Agricultural Production and Production Models in Terms of Sustainability,,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2024,Exploration recommendations for the investigation of security incidents,10.70675/9636d242zcc9az4123zb15az1da22873de14,Lanvin2022;Liu2022,,yes,excluded: not network intrusion detection by keyword
+2024,Exploring Feature Importance and Explainability Towards Enhanced ML-Based DoS Detection in AI Systems,10.1109/vtc2024-fall63153.2024.10757473,Rosay2022;Rosay2021,fs,yes,excluded: not network intrusion detection by keyword
+2024,Exploring the effect of training-time randomness on the performance of deep neural networks for intrusion detection,10.1007/s00500-023-09552-4,Engelen2021,nids,no,excluded: no matching combination
+2024,Feature Selection Techniques in Intrusion Detection: A Comprehensive Review,10.25195/ijci.v50i1.462,Rosay2022,fs;nids,yes,excluded: no matching combination
+2024,Flow timeout matters: Investigating the impact of active and idle timeouts on the performance of machine learning models in detecting security threats,10.1016/j.future.2024.107641,Engelen2021;Liu2022,,no,excluded: not network intrusion detection by keyword
+2024,FlowChronicle: Synthetic Network Flow Generation through Pattern Set Mining,10.1145/3696407,Lanvin2022,nids,yes,excluded: no matching combination
+2024,"GothX: a generator of customizable, legitimate and malicious IoT network traffic",10.1145/3675741.3675753,Engelen2021,nids,yes,excluded: no matching combination
+2024,Heterogeneous GNN with Express Edges for Intrusion Detection in Cyber-Physical Systems,10.1109/icnc59896.2024.10556029,Engelen2021,nids,yes,excluded: no matching combination
+2024,Hybrid Classifier for Detecting Zero-Day Attacks on IoT Networks,10.58496/mjcs/2024/016,Rosay2022,nids,yes,excluded: no matching combination
+2024,IDRandom-Forest: Advanced Random Forest for Real-Time Intrusion Detection,10.1109/access.2024.3443408,Rosay2022,nids,yes,excluded: no matching combination
+2024,"Improving Generalization of ML-Based IDS With Lifecycle-Based Dataset, Auto-Learning Features, and Deep Learning",10.1109/tmlcn.2024.3402158,Liu2022,transfer;nids,yes,excluded: no matching combination
+2024,Improving IDS Performance with XGBoost Hyperparameter Optimization and Real-Time Analysis,10.1109/ucc63386.2024.00037,Liu2022;Engelen2021,nids,yes,excluded: no matching combination
+2024,Improving intrusion detection in distributed systems with federated learning,10.70675/c3ca371czd144z4ffaz8b23z6c839baabd07,Lanvin2022,nids,yes,excluded: no matching combination
+2024,Increasing Detection Rate for Imbalanced Malicious Traffic using Generative Adversarial Networks,10.1145/3655693.3655703,Liu2022,nids,yes,excluded: no matching combination
+2024,Incremental federated learning for traffic flow classification in heterogeneous data scenarios,10.1007/s00521-024-10281-4,Engelen2021;Lanvin2022;Liu2022,fs,yes,excluded: not network intrusion detection by keyword
+2024,Influential Features Analysis And AI-Driven Accuracy Enhancement: A Study Case For DDoS Detection,10.55579/jaec.202484.466,Rosay2022,nids,yes,excluded: no matching combination
+2024,Internet of Things intrusion detection: Research and practice of NSENet and LSTM fusion models,10.1016/j.eij.2024.100476,Rosay2022,transfer;nids,yes,excluded: no matching combination
+2024,Introducing Perturb-ability Score (PS) to Enhance Robustness Against Evasion Adversarial Attacks on ML-NIDS,10.48550/arXiv.2409.07448,Liu2022,nids,no,excluded: no matching combination
+2024,"Introducing a Comprehensive, Continuous, and Collaborative Survey of Intrusion Detection Datasets",10.1145/3675741.3675754,Lanvin2022,repair;nids,yes,excluded: no matching combination
+2024,Intrusion Detection Simplified: A Feature-free Approach to Traffic Classification Using Transformers,10.1109/acsacw65225.2024.00011,Lanvin2022;Rosay2022;Liu2022;Engelen2021,nids,yes,excluded: no matching combination
+2024,K-GetNID: Knowledge-Guided Graphs for Early and Transferable Network Intrusion Detection,10.1109/tifs.2024.3431932,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2024,Kullanıcı davranışına dayalı saldırı tespit sistemleri için sentetik veri oluşturulması,,Rosay2022,nids,yes,excluded: no matching combination
+2024,"LAPAID: A Lightweight, Adaptive and Perspicacious Active Intrusion Detection Method on Network Traffic Streams",10.1109/TrustCom63139.2024.00179,Engelen2021,nids,yes,excluded: no matching combination
+2024,LIRAD: lightweight tree-based approaches on resource constrained IoT devices for attack detection,10.1007/s10586-024-04792-x,Liu2022,,no,excluded: not network intrusion detection by keyword
+2024,Learn-IDS: Bridging Gaps between Datasets and Learning-Based Network Intrusion Detection,10.3390/electronics13061072,Engelen2021;Liu2022,transfer;nids,yes,excluded: no matching combination
+2024,Lightweight Intrusion Detection for IoD Infrastructure using Deep Learning,,Engelen2021,nids,yes,excluded: no matching combination
+2024,MFWDD: Model-based Feature Weight Drift Detection Showcased on TLS and QUIC Traffic,10.23919/cnsm62983.2024.10814630,Lanvin2022;Liu2022,transfer;nids,yes,excluded: no matching combination
+2024,Machine Learning Metrics for Network Datasets Evaluation,10.1007/978-3-031-56326-3_22,Lanvin2022,,no,excluded: not network intrusion detection by keyword
+2024,Marina: Realizing ML-Driven Real-Time Network Traffic Monitoring at Terabit Scale,10.1109/tnsm.2024.3382393,Engelen2021,nids,yes,excluded: no matching combination
+2024,Mateen: Adaptive Ensemble Learning for Network Anomaly Detection,10.1145/3678890.3678901,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2024,Measuring the Complexity of Benchmark NIDS Datasets via Spectral Analysis,10.1109/eurospw61312.2024.00043,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2024,Multiple Kernel Transfer Learning for Enhancing Network Intrusion Detection in Encrypted and Heterogeneous Network Environments,10.3390/electronics14010080,Liu2022,transfer;nids,yes,excluded: no matching combination
+2024,Network Attack Classification with a Shallow Neural Network for Internet and Internet of Things (IoT) Traffic,10.3390/electronics13163318,Rosay2022;Rosay2021,nids,yes,excluded: no matching combination
+2024,Network Traffic Generation for Evaluation of Intrusion Detection Tools: Machine learning based generation of synthetic network flows,,Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2024,Network-Shield: Exploring the Efficacy of GRU Model in Intrusion Detection Using CIC-IDS 2018 Dataset,10.1145/3723178.3723318,Liu2022,nids,yes,excluded: no matching combination
+2024,Open-Set Recognition in Unknown DDoS Attacks Detection With Reciprocal Points Learning,10.1109/access.2024.3388149,Liu2022,nids,yes,excluded: no matching combination
+2024,Optimizing Security Performance: Leveraging Multiclass Algorithms and Dimensionality Reduction for Enhanced Accuracy,10.1109/NMITCON62075.2024.10699188,Engelen2021,nids,yes,excluded: no matching combination
+2024,PANACEA: a neural model ensemble for cyber-threat detection,10.1007/s10994-023-06470-2,Engelen2021,nids,yes,excluded: no matching combination
+2024,PASA: Attack Agnostic Unsupervised Adversarial Detection Using Prediction & Attribution Sensitivity Analysis,10.1109/eurosp60621.2024.00010,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2024,PHM-Based Modeling for Cyberattack Classifier Performance,10.36001/phmconf.2024.v16i1.4177,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2024,Performance Evaluation and Comparison of Machine Learning Algorithms for Anomalous Login Behavior Detection in Enterprise Networks,,Rosay2022,nids,yes,excluded: no matching combination
+2024,Pitfalls in Machine Learning for Computer Security,10.1145/3643456,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2024,Poster: Unmasking Label Errors: A need for Robust Cybersecurity Benchmarks,10.1145/3658644.3691418,Liu2022,repair,yes,excluded: not network intrusion detection by keyword
+2024,Predicting F1-Scores of Classifiers in Network Intrusion Detection Systems,10.1109/icccn61486.2024.10637544,Rosay2022,nids,yes,excluded: no matching combination
+2024,ProGen: Projection-Based Adversarial Attack Generation Against Network Intrusion Detection,10.1109/tifs.2024.3402155,Engelen2021,nids,yes,excluded: no matching combination
+2024,Proteus: A Difficulty-Aware Deep Learning Framework for Real-Time Malicious Traffic Detection,10.1109/ICNP61940.2024.10858520,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2024,Rasd: Semantic Shift Detection and Adaptation for Network Intrusion Detection,10.1007/978-3-031-65175-5_2,Engelen2021,nids,yes,excluded: no matching combination
+2024,ReCDA: Concept Drift Adaptation with Representation Enhancement for Network Intrusion Detection,10.1145/3637528.3672007,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2024,Real-Time Intrusion Detection via Machine Learning Approaches,,Liu2022,nids,no,excluded: no matching combination
+2024,Relative Frequency-Rank Encoding for Unsupervised Network Anomaly Detection,10.1109/tnet.2024.3391396,Engelen2021,nids,yes,excluded: no matching combination
+2024,ResNeSt-biGRU: An Intrusion Detection Model Based on Internet of Things,10.32604/cmc.2024.047143,Rosay2022,split;nids,yes,excluded: no matching combination
+2024,Rules Refine the Riddle: Global Explanation for Deep Learning-Based Anomaly Detection in Security Applications,10.1145/3658644.3670375,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2024,SKT-IDS: Unknown attack detection method based on Sigmoid Kernel Transformation and encoder–decoder architecture,10.1016/j.cose.2024.104056,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2024,SOUL: A Semi-supervised Open-world continUal Learning method for Network Intrusion Detection,10.48550/arxiv.2412.00911,Liu2022,nids,yes,excluded: no matching combination
+2024,SPIDER: A Semi-Supervised Continual Learning-based Network Intrusion Detection System,10.1109/infocom52122.2024.10621428,Liu2022,nids,yes,excluded: no matching combination
+2024,Survey: Intrusion Detection System in Software-Defined Networking,10.1109/access.2024.3493384,Engelen2021,nids,yes,excluded: no matching combination
+2024,The Missing Link in Network Intrusion Detection: Taking AI/ML Research Efforts to Users,10.1109/access.2024.3406939,Engelen2021,nids,yes,excluded: no matching combination
+2024,Towards Real-Time Network Intrusion Detection With Image-Based Sequential Packets Representation,10.1109/tbdata.2024.3403394,Engelen2021,nids,yes,excluded: no matching combination
+2024,Trustable machine learning for intrusion detection systems,10.70675/e2fe5f32z19e5z41caz9b55z7b33b874c3c0,Lanvin2022;Liu2022,nids,yes,excluded: no matching combination
+2024,Uncertainty-Calibrated Explainable AI for Cybersecurity Alert Prioritization: Improving Detection Reliability and Human Decision-Making,10.63125/an0pcq39,Engelen2021,cost,yes,excluded: not network intrusion detection by keyword
+2024,Understanding the Process of Data Labeling in Cybersecurity,10.1145/3605098.3636046,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2024,Unravelling Network-Based Intrusion Detection: A Neutrosophic Rule Mining and Optimization Framework,10.1007/978-3-031-54129-2_4,Lanvin2022,nids,no,excluded: no matching combination
+2024,When Adversarial Perturbations meet Concept Drift: An Exploratory Analysis on ML-NIDS,10.1145/3689932.3694757,Liu2022;Engelen2021,transfer;nids,yes,excluded: no matching combination
+2024,ZeekFlow: Deep Learning-Based Network Intrusion Detection a Multimodal Approach,10.1007/978-3-031-54129-2_24,Engelen2021,nids,no,excluded: no matching combination
+2023,A Case Study with CICIDS2017 on the Robustness of Machine Learning against Adversarial Attacks in Intrusion Detection,10.1145/3600160.3605031,Engelen2021,nids,yes,excluded: no matching combination
+2023,A Comprehensive Survey on Ensemble Learning-Based Intrusion Detection Approaches in Computer Networks,10.1109/access.2023.3328535,Engelen2021,nids,yes,excluded: no matching combination
+2023,A Federated Network Intrusion Detection System with Multi-Branch Network and Vertical Blocking Aggregation,10.3390/electronics12194049,Liu2022,nids,yes,excluded: no matching combination
+2023,A Multi-Class Intrusion Detection System Based on Continual Learning,10.1109/csr57506.2023.10224974,Rosay2021,repair;nids,yes,excluded: no matching combination
+2023,A new two-phase intrusion detection system with Naïve Bayes machine learning for data classification and elliptic envelop method for anomaly detection,10.1016/j.dajour.2023.100233,Engelen2021,nids,yes,excluded: no matching combination
+2023,A soft actor-critic reinforcement learning algorithm for network intrusion detection,10.1016/j.cose.2023.103502,Engelen2021;Lanvin2022;Liu2022,nids,no,excluded: no matching combination
+2023,Adversarial Evasion Attacks Practicality in Networks: Testing the Impact of Dynamic Learning,10.48550/arXiv.2306.05494,Liu2022,,no,excluded: not network intrusion detection by keyword
+2023,An Ensemble Learning Approach for Automated Network Attack Detection and Classification,10.63345/ijrmeet.org.v11.i10.2,Engelen2021,transfer;fs;nids,yes,excluded: no matching combination
+2023,Analyzing Cyber Security Research Practices through a Meta-Research Framework,10.1145/3607505.3607523,Engelen2021;Liu2022,,yes,excluded: not network intrusion detection by keyword
+2023,Are Existing Out-Of-Distribution Techniques Suitable for Network Intrusion Detection?,10.1109/cns59707.2023.10288685,Engelen2021,nids,yes,excluded: no matching combination
+2023,Assessing the Impact of a Supervised Classification Filter on Flow-based Hybrid Network Anomaly Detection,10.48550/arXiv.2310.06656,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2023,Augmented Memory Replay-based Continual Learning Approaches for Network Intrusion Detection,10.52202/075280-0750,Liu2022,nids,yes,excluded: no matching combination
+2023,Auto-tuning of Hyper-parameters for Detecting Network Intrusions via Meta-learning,10.1109/NOMS56928.2023.10154381,Engelen2021,nids,yes,excluded: no matching combination
+2023,Automated Threat Detection and Risk Mitigation for ICS (Industrial Control Systems) Employing Deep Learning in Cybersecurity Defence,10.14741/ijcet/v.13.6.11,Rosay2022,nids,yes,excluded: no matching combination
+2023,"CERBERE: Cybersecurity Exercise for Red and Blue team Entertainment, REproducibility",10.1109/bigdata59044.2023.10386953,Lanvin2022;Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2023,CPS-GUARD: Intrusion detection for cyber-physical systems and IoT devices using outlier-aware deep autoencoders,10.1016/j.cose.2023.103210,Engelen2021,nids,yes,excluded: no matching combination
+2023,Castles Built on Sand: Observations from Classifying Academic Cybersecurity Datasets with Minimalist Methods,10.5220/0011853300003482,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2023,Consolidating Packet-Level Features for Effective Network Intrusion Detection: A Novel Session-Level Approach,10.1109/access.2023.3335600,Engelen2021,split;nids,yes,excluded: no matching combination
+2023,DUEN: Dynamic ensemble handling class imbalance in network intrusion detection,10.1016/j.eswa.2023.120420,Engelen2021,nids,no,excluded: no matching combination
+2023,Deep learning for encrypted traffic classification in the face of data drift: An empirical study,10.1016/j.comnet.2023.109648,Engelen2021,transfer,yes,excluded: not network intrusion detection by keyword
+2023,Detecting APT through graph anomaly detection,,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2023,Developing Transparent IDS for VANETs Using LIME and SHAP: An Empirical Study,10.32604/cmc.2023.044650,Engelen2021,fs;nids,yes,excluded: no matching combination
+2023,Efficient Data Fusion using the Tsetlin Machine,10.48550/arXiv.2310.17207,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2023,Efficient Network Representation for GNN-Based Intrusion Detection,10.1007/978-3-031-33488-7_20,Engelen2021,split;nids,yes,excluded: no matching combination
+2023,Enhancing ML-Based DoS Attack Detection Through Combinatorial Fusion Analysis,10.1109/cns59707.2023.10288981,Rosay2021,,yes,excluded: not network intrusion detection by keyword
+2023,Enhancing ML-Based DoS Attack Detection with Feature Engineering : IEEE CNS 23 Poster,10.1109/cns59707.2023.10288689,Rosay2022;Rosay2021,fs;nids,yes,excluded: no matching combination
+2023,Enhancing the Security by Analyzing the Behaviour of Multiple Classification Algorithms with Dimensionality Reduction to Obtain Better Accuracy,10.1109/mysurucon59703.2023.10396971,Engelen2021,nids,yes,excluded: no matching combination
+2023,False Positive Identification in Intrusion Detection Using XAI,10.1109/TLA.2023.10172140,Engelen2021,repair;nids,yes,excluded: no matching combination
+2023,Faulty use of the CIC-IDS 2017 dataset in information security research,10.1007/s11416-023-00509-7,Engelen2021;Rosay2022;Liu2022,,no,excluded: not network intrusion detection by keyword
+2023,Fed-ANIDS: Federated learning for anomaly-based network intrusion detection systems,10.1016/j.eswa.2023.121000,Engelen2021;Liu2022,nids,no,excluded: no matching combination
+2023,Federated Explainability for Network Anomaly Characterization,10.1145/3607199.3607234,Engelen2021,nids,yes,excluded: no matching combination
+2023,FlowTransformer: A Transformer Framework for Flow-based Network Intrusion Detection Systems,10.1016/j.eswa.2023.122564,Liu2022,nids,yes,excluded: no matching combination
+2023,Generalizing intrusion detection for heterogeneous networks: A stacked-unsupervised federated learning approach,10.1016/j.cose.2023.103106,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2023,Generative Pattern Dissemination for Collaborative Intrusion Detection,10.1109/CIoT57267.2023.10084911,Engelen2021,nids,yes,excluded: no matching combination
+2023,Gotham Testbed: A Reproducible IoT Testbed for Security Experiments and Dataset Generation,10.1109/tdsc.2023.3247166,Engelen2021,nids,yes,excluded: no matching combination
+2023,Hybrid Detection Technique for IP Packet Header Modifications Associated with Store-and-Forward Operations,10.3390/app131810229,Liu2022,nids,yes,excluded: no matching combination
+2023,Impacto da criptografia da camada de transporte em análises de fluxos com aprendizado de máquina,10.5753/sbseg.2023.233560,Rosay2021,,yes,excluded: not network intrusion detection by keyword
+2023,Improved Supervised and Unsupervised Metaheuristic-Based Approaches to Detect Intrusion in Various Datasets,10.32604/cmes.2023.027581,Rosay2022,fs;nids,yes,excluded: no matching combination
+2023,Improving the Detection of Unknown DDoS Attacks through Continual Learning,10.1109/CSR57506.2023.10224989,Engelen2021,nids,yes,excluded: no matching combination
+2023,Interpreting Unsupervised Anomaly Detection in Security via Rule Extraction,10.52202/075280-2718,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2023,Is There a Trojan! : Literature Survey and Critical Evaluation of the Latest ML Based Modern Intrusion Detection Systems in IoT Environments,10.5121/ijci.2023.120306,Liu2022,nids,yes,excluded: no matching combination
+2023,Machine Learning Algorithms for Raw and Unbalanced Intrusion Detection Data in a Multi-Class Classification Problem,10.3390/app13127328,Lanvin2022;Rosay2022,nids,yes,excluded: no matching combination
+2023,Machine Learning on Public Intrusion Datasets: Academic Hype or Concrete Advances in NIDS?,10.1109/dsn-s58398.2023.00038,Engelen2021;Lanvin2022;Liu2022;Rosay2021,nids,yes,excluded: no matching combination
+2023,Mitigating denial of service attacks in fog-based wireless sensor networks using machine learning techniques,10.1007/s42488-023-00100-1,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2023,Multi-Layered Filtration Framework for Efficient Detection of Network Attacks Using Machine Learning,10.3390/s23135829,Rosay2022,nids,yes,excluded: no matching combination
+2023,NF-NIDS: Normalizing Flows for Network Intrusion Detection Systems,10.1109/wincom59760.2023.10322987,Liu2022;Engelen2021,nids,yes,excluded: no matching combination
+2023,New Denial of Service Attacks Detection Approach Using Hybridized Deep Neural Networks and Balanced Datasets,10.32604/csse.2023.039111,Rosay2022,fs;nids,yes,excluded: no matching combination
+2023,Poster: Vulcan -- Repurposing Accessibility Features for Behavior-based Intrusion Detection Dataset Generation,10.1145/3576915.3624404,Engelen2021,nids,yes,excluded: no matching combination
+2023,Reproducing Random Forest Efficacy in Detecting Port Scanning,10.48550/arxiv.2302.09317,Lanvin2022,,yes,excluded: not network intrusion detection by keyword
+2023,Review on the Feasibility of Adversarial Evasion Attacks and Defenses for Network Intrusion Detection Systems,10.48550/arxiv.2303.07003,Engelen2021,nids,yes,excluded: no matching combination
+2023,SafetyMed: A Novel IoMT Intrusion Detection System Using CNN-LSTM Hybridization,10.3390/electronics12173541,Rosay2022,nids,yes,excluded: no matching combination
+2023,Security and Efficiency Enhancement for Split Learning: A Machine Learning based Malicious Clients Detection Approach,10.1109/pimrc56721.2023.10293879,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2023,SoK: Pragmatic Assessment of Machine Learning for Network Intrusion Detection,10.1109/eurosp57164.2023.00042,Engelen2021;Liu2022,nids,yes,excluded: no matching combination
+2023,Successful intrusion detection with a single deep autoencoder: theory and practice,10.1007/s11219-023-09636-2,Rosay2021;Engelen2021,nids,no,excluded: no matching combination
+2023,The Role of Machine Learning in Cybersecurity,10.1145/3545574,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2023,Towards Attack-Resistant Service Function Chain Migration: A Model-Based Adaptive Proximal Policy Optimization Approach,10.1109/tdsc.2023.3237604,Rosay2022,repair;nids,yes,excluded: no matching combination
+2023,Towards Understanding Alerts raised by Unsupervised Network Intrusion Detection Systems,10.1145/3607199.3607247,Lanvin2022;Rosay2022;Liu2022,nids,yes,excluded: no matching combination
+2023,Towards a better labeling process for network security datasets,10.48550/arxiv.2305.01337,Liu2022;Engelen2021,repair,yes,excluded: not network intrusion detection by keyword
+2023,Utilizing Autoencoder to Improve the Robustness of Intrusion Detection Systems Against Adversarial Attacks,10.1109/globecom54140.2023.10437529,Rosay2022,nids,yes,excluded: no matching combination
+2023,netFound: Principled Design for Network Foundation Models,10.48550/arxiv.2310.17025,Liu2022,,yes,excluded: not network intrusion detection by keyword
+2022,An Empirical Analysis of IDS Approaches in Container Security,10.1109/SRMC57347.2022.00007,Engelen2021,nids,yes,excluded: no matching combination
+2022,An XAI-based adversarial training approach for cyber-threat detection,10.1109/dasc/picom/cbdcom/cy55231.2022.9927842,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2022,Analysis and Detection against Network Attacks in the Overlapping Phenomenon of Behavior Attribute,10.1016/j.cose.2022.102867,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2022,Curse of Feature Selection: a Comparison Experiment of DDoS Detection Using Classification Techniques,10.1109/ispa-bdcloud-socialcom-sustaincom57177.2022.00040,Rosay2022,fs,yes,excluded: not network intrusion detection by keyword
+2022,DDoS Detection Using Active and Idle Features of Revised CICFlowMeter and Statistical Approaches,10.1109/icoase56293.2022.10075591,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2022,DFAID: Density‐aware and feature‐deviated active intrusion detection over network traffic streams,10.1016/j.cose.2022.102719,Engelen2021,nids,no,excluded: no matching combination
+2022,Defending against adversarial machine learning attacks using hierarchical learning: A case study on network traffic attack classification,10.1016/j.jisa.2022.103398,Engelen2021,nids,yes,excluded: no matching combination
+2022,Détection d’intrusions dans les objets connectés par des techniques d’apprentissage automatique : étude dans les domaines de l’éducation et des voitures connectées,10.70675/5f3de499z803az4902z9e9dzcfba0bd6608f,Rosay2022;Rosay2021,nids,yes,excluded: no matching combination
+2022,ELAT: Ensemble Learning with Adversarial Training in defending against evaded intrusions,10.1016/j.jisa.2022.103348,Engelen2021,nids,yes,excluded: no matching combination
+2022,EarlyCrow: Detecting APT Malware Command and Control over HTTP(S) Using Contextual Summaries,10.1007/978-3-031-22390-7_18,Engelen2021,nids,yes,excluded: no matching combination
+2022,Error Prevalence in NIDS datasets: A Case Study on CIC-IDS-2017 and CSE-CIC-IDS-2018,10.1109/cns56114.2022.9947235,Engelen2021;Rosay2022,repair;nids,yes,excluded: no matching combination
+2022,Evaluating Standard Feature Sets Towards Increased Generalisability and Explainability of ML-Based Network Intrusion Detection,10.1016/j.bdr.2022.100359,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2022,Evaluation of Machine Learning Techniques for Traffic Flow-Based Intrusion Detection,10.3390/s22239326,Engelen2021;Rosay2022,fs;nids,yes,excluded: no matching combination
+2022,Intrusion detection system over real-time data traffic using machine learning methods with feature selection approaches,10.1007/s10207-022-00616-4,Engelen2021,fs;nids,no,excluded: no matching combination
+2022,Learn to adapt: Robust drift detection in security domain,10.1016/j.compeleceng.2022.108239,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2022,Makine öğrenme yöntemleri ile ağ trafik analizi,10.28948/ngumuh.1113956,Rosay2022,,yes,excluded: not network intrusion detection by keyword
+2022,Network Intrusion Detection: A Comprehensive Analysis of CIC-IDS2017,10.5220/0010774000003120,Engelen2021,repair;nids,yes,excluded: no matching combination
+2022,Open-World Network Intrusion Detection,10.1007/978-3-030-98795-4_11,Engelen2021,nids,no,excluded: no matching combination
+2022,Research and implementation of malicious traffic detection based on machine learning,10.1109/CIS58238.2022.00035,Engelen2021,nids,yes,excluded: no matching combination
+2022,SoK: The Impact of Unlabelled Data in Cyberthreat Detection,10.1109/eurosp53844.2022.00010,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2022,Transferability of machine learning models learned from public intrusion detection datasets: the CICIDS2017 case study,10.1007/s11219-022-09587-0,Engelen2021,transfer;nids,no,excluded: no matching combination
+2022,XAI to Explore Robustness of Features in Adversarial Training for Cybersecurity,10.1007/978-3-031-16564-1_12,Engelen2021,,no,excluded: not network intrusion detection by keyword
+2021,INSOMNIA: Towards Concept-Drift Robustness in Network Intrusion Detection,10.1145/3474369.3486864,Engelen2021,transfer;nids,yes,excluded: no matching combination
+2020,Dos and Don'ts of Machine Learning in Computer Security,2010.09470,Engelen2021,,yes,excluded: not network intrusion detection by keyword
+2007,Editorial,,Cantone2024,,yes,excluded: not network intrusion detection by keyword
+,A Structural Analysis of Intrusion Detection System Datasets and Practical Implications,,Cantone2024,nids,no,excluded: no matching combination
+,AN EFFECTIVE IDS FRAMEWORK FOR IOT USING FEATURE SELECTION AND CLASSIFICATION MODEL,,Liu2022,fs,no,excluded: not network intrusion detection by keyword
+,Computer and Decision Making An International Journal,,Engelen2021,,no,excluded: not network intrusion detection by keyword
+,Edinburgh Research Explorer Measuring the complexity of benchmark NIDS datasets via spectral analysis,,Engelen2021;Liu2022,nids,no,excluded: no matching combination
+,Institution-Speciﬁc Local AI for Network Defense: An Early Exploration of Intrusion Detection and Graduated Response with a Local Decision Model and Retrieval-Augmented Decision-Making (RAD),,Engelen2021,nids,no,excluded: no matching combination
+,Intrusion Detection in High-Performance Computing,,Engelen2021,nids,no,excluded: no matching combination
+,Machine Learning vs Deep Learning for Identifying DDoS Traffic,,Liu2022,,no,excluded: not network intrusion detection by keyword
+,Safeguarding Network Intrusion Detection Models from Zero-day Attacks and Concept Drift,,Engelen2021;Liu2022,transfer;nids,no,excluded: no matching combination
+,This paper is included in the Proceedings of the 31st USENIX Security Symposium.,,Engelen2021,,no,excluded: not network intrusion detection by keyword
+,University of Birmingham Defending against adversarial machine learning attacks using hierarchical learning,,Engelen2021,,no,excluded: not network intrusion detection by keyword
+,and Adaptation for Network Intrusion Detection,,Engelen2021,nids,no,excluded: no matching combination
+,denial-Neutrosophic Optimization and Intelligent Systems,,Engelen2021,,no,excluded: not network intrusion detection by keyword
+,netFound: A Domain-specific Foundation Model for Network Security,,Liu2022,,no,excluded: not network intrusion detection by keyword

@@ -72,3 +72,6 @@ Thumbs.db
 # Local work folders (paper revision with copyrighted paper texts; local Claude settings)
 revision/
 .claude/
+
+# Keep: small list that Implementation_Plan/Phase1_Literature_Check.md links to
+!Implementation_Plan/phase1_screening.csv
