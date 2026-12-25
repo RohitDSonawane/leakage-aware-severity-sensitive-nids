@@ -1,0 +1,1174 @@
+{
+ "pairs": 88025,
+ "clock_offset_s": {
+  "p01": 10800.5244462,
+  "median": 10830.044278,
+  "p99": 10859.35704812
+ },
+ "protocols": {
+  "TCP": {
+   "flows": 5273,
+   "compared": 5273,
+   "features": {
+    "Dst Port": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 443.0,
+     "median_R17": 443.0,
+     "better_match": null
+    },
+    "Protocol": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 6.0,
+     "median_R17": 6.0,
+     "better_match": null
+    },
+    "Flow Duration": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 17547082.0,
+     "median_R17": 17547082.0,
+     "better_match": null
+    },
+    "Total Fwd Packet": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 10.0,
+     "median_R17": 10.0,
+     "better_match": null
+    },
+    "Total Bwd packets": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 9.0,
+     "median_R17": 9.0,
+     "better_match": null
+    },
+    "Total Length of Fwd Packet": {
+     "agree_pct": 27.86,
+     "all_zero_O17L": false,
+     "median_O17L": 820.0,
+     "median_R17": 769.0,
+     "better_match": null
+    },
+    "Total Length of Bwd Packet": {
+     "agree_pct": 27.52,
+     "all_zero_O17L": false,
+     "median_O17L": 3788.0,
+     "median_R17": 3776.0,
+     "better_match": null
+    },
+    "Fwd Packet Length Max": {
+     "agree_pct": 98.39,
+     "all_zero_O17L": false,
+     "median_O17L": 395.0,
+     "median_R17": 395.0,
+     "better_match": null
+    },
+    "Fwd Packet Length Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd Packet Length Mean": {
+     "agree_pct": 27.86,
+     "all_zero_O17L": false,
+     "median_O17L": 58.875,
+     "median_R17": 56.33333333333333,
+     "better_match": null
+    },
+    "Fwd Packet Length Std": {
+     "agree_pct": 29.7,
+     "all_zero_O17L": false,
+     "median_O17L": 114.2465729,
+     "median_R17": 115.60842886022374,
+     "better_match": null
+    },
+    "Bwd Packet Length Max": {
+     "agree_pct": 95.03,
+     "all_zero_O17L": false,
+     "median_O17L": 1460.0,
+     "median_R17": 1460.0,
+     "better_match": null
+    },
+    "Bwd Packet Length Min": {
+     "agree_pct": 94.52,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Packet Length Mean": {
+     "agree_pct": 27.52,
+     "all_zero_O17L": false,
+     "median_O17L": 454.3846154,
+     "median_R17": 453.1428571428572,
+     "better_match": null
+    },
+    "Bwd Packet Length Std": {
+     "agree_pct": 46.43,
+     "all_zero_O17L": false,
+     "median_O17L": 635.6995771,
+     "median_R17": 636.4930173309925,
+     "better_match": null
+    },
+    "Flow Bytes/s": {
+     "agree_pct": 18.72,
+     "all_zero_O17L": false,
+     "median_O17L": 284.5733927,
+     "median_R17": 272.2475589988004,
+     "better_match": null
+    },
+    "Flow Packets/s": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 1.045723748,
+     "median_R17": 1.0457237480203143,
+     "better_match": null
+    },
+    "Flow IAT Mean": {
+     "agree_pct": 97.67,
+     "all_zero_O17L": false,
+     "median_O17L": 1019627.864,
+     "median_R17": 1019627.8636363636,
+     "better_match": null
+    },
+    "Flow IAT Std": {
+     "agree_pct": 91.86,
+     "all_zero_O17L": false,
+     "median_O17L": 2606253.674,
+     "median_R17": 2606253.673982776,
+     "better_match": null
+    },
+    "Flow IAT Max": {
+     "agree_pct": 82.27,
+     "all_zero_O17L": false,
+     "median_O17L": 9994901.0,
+     "median_R17": 9994901.0,
+     "better_match": null
+    },
+    "Flow IAT Min": {
+     "agree_pct": 99.53,
+     "all_zero_O17L": false,
+     "median_O17L": 18.0,
+     "median_R17": 18.0,
+     "better_match": null
+    },
+    "Fwd IAT Total": {
+     "agree_pct": 82.36,
+     "all_zero_O17L": false,
+     "median_O17L": 12500000.0,
+     "median_R17": 12501096.0,
+     "better_match": null
+    },
+    "Fwd IAT Mean": {
+     "agree_pct": 97.44,
+     "all_zero_O17L": false,
+     "median_O17L": 1540910.643,
+     "median_R17": 1540910.6428571427,
+     "better_match": null
+    },
+    "Fwd IAT Std": {
+     "agree_pct": 92.03,
+     "all_zero_O17L": false,
+     "median_O17L": 2993875.734,
+     "median_R17": 2993875.733839426,
+     "better_match": null
+    },
+    "Fwd IAT Max": {
+     "agree_pct": 64.95,
+     "all_zero_O17L": false,
+     "median_O17L": 9990125.0,
+     "median_R17": 9990125.0,
+     "better_match": null
+    },
+    "Fwd IAT Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 238.0,
+     "median_R17": 238.0,
+     "better_match": null
+    },
+    "Bwd IAT Total": {
+     "agree_pct": 83.14,
+     "all_zero_O17L": false,
+     "median_O17L": 10100000.0,
+     "median_R17": 10130798.0,
+     "better_match": null
+    },
+    "Bwd IAT Mean": {
+     "agree_pct": 99.66,
+     "all_zero_O17L": false,
+     "median_O17L": 562417.2941,
+     "median_R17": 562417.2941176471,
+     "better_match": null
+    },
+    "Bwd IAT Std": {
+     "agree_pct": 95.2,
+     "all_zero_O17L": false,
+     "median_O17L": 2030804.985,
+     "median_R17": 2030804.985052688,
+     "better_match": null
+    },
+    "Bwd IAT Max": {
+     "agree_pct": 63.82,
+     "all_zero_O17L": false,
+     "median_O17L": 8000033.0,
+     "median_R17": 8000033.0,
+     "better_match": null
+    },
+    "Bwd IAT Min": {
+     "agree_pct": 99.96,
+     "all_zero_O17L": false,
+     "median_O17L": 48.0,
+     "median_R17": 48.0,
+     "better_match": null
+    },
+    "Fwd PSH Flags": {
+     "agree_pct": 13.67,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 3.0,
+     "better_match": [
+      "Fwd Packet Length Min",
+      99.98
+     ]
+    },
+    "Bwd PSH Flags": {
+     "agree_pct": 15.84,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 3.0,
+     "better_match": null
+    },
+    "Fwd URG Flags": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd URG Flags": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd Header Length": {
+     "agree_pct": 99.92,
+     "all_zero_O17L": false,
+     "median_O17L": 232.0,
+     "median_R17": 232.0,
+     "better_match": null
+    },
+    "Bwd Header Length": {
+     "agree_pct": 99.91,
+     "all_zero_O17L": false,
+     "median_O17L": 212.0,
+     "median_R17": 212.0,
+     "better_match": null
+    },
+    "Fwd Packets/s": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.549673741,
+     "median_R17": 0.5496737411509399,
+     "better_match": null
+    },
+    "Bwd Packets/s": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.50968197,
+     "median_R17": 0.5096819696639331,
+     "better_match": null
+    },
+    "Packet Length Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Packet Length Max": {
+     "agree_pct": 95.58,
+     "all_zero_O17L": false,
+     "median_O17L": 1460.0,
+     "median_R17": 1460.0,
+     "better_match": null
+    },
+    "Packet Length Mean": {
+     "agree_pct": 10.43,
+     "all_zero_O17L": false,
+     "median_O17L": 260.625,
+     "median_R17": 275.1714285714287,
+     "better_match": null
+    },
+    "Packet Length Std": {
+     "agree_pct": 9.75,
+     "all_zero_O17L": false,
+     "median_O17L": 505.5754571,
+     "median_R17": 519.8762321007729,
+     "better_match": null
+    },
+    "Packet Length Variance": {
+     "agree_pct": 9.46,
+     "all_zero_O17L": false,
+     "median_O17L": 255606.5429,
+     "median_R17": 270271.2967032967,
+     "better_match": null
+    },
+    "FIN Flag Count": {
+     "agree_pct": 80.28,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "SYN Flag Count": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 2.0,
+     "better_match": [
+      "Fwd Packet Length Min",
+      99.98
+     ]
+    },
+    "RST Flag Count": {
+     "agree_pct": 11.42,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 1.0,
+     "better_match": [
+      "CWR Flag Count",
+      99.98
+     ]
+    },
+    "PSH Flag Count": {
+     "agree_pct": 1.63,
+     "all_zero_O17L": false,
+     "median_O17L": 1.0,
+     "median_R17": 6.0,
+     "better_match": [
+      "RST Flag Count",
+      80.45
+     ]
+    },
+    "ACK Flag Count": {
+     "agree_pct": 6.9,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 18.0,
+     "better_match": [
+      "Fwd Packet Length Min",
+      99.96
+     ]
+    },
+    "URG Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "CWR Flag Count": {
+     "agree_pct": 99.94,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "ECE Flag Count": {
+     "agree_pct": 99.94,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Down/Up Ratio": {
+     "agree_pct": 32.37,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.9285714285714286,
+     "better_match": [
+      "Bwd RST Flags",
+      58.96
+     ]
+    },
+    "Average Packet Size": {
+     "agree_pct": 18.72,
+     "all_zero_O17L": false,
+     "median_O17L": 277.25,
+     "median_R17": 275.1714285714286,
+     "better_match": null
+    },
+    "Fwd Segment Size Avg": {
+     "agree_pct": 27.86,
+     "all_zero_O17L": false,
+     "median_O17L": 58.875,
+     "median_R17": 56.333333333333336,
+     "better_match": null
+    },
+    "Bwd Segment Size Avg": {
+     "agree_pct": 27.52,
+     "all_zero_O17L": false,
+     "median_O17L": 454.3846154,
+     "median_R17": 453.1428571428572,
+     "better_match": null
+    },
+    "Fwd Bytes/Bulk Avg": {
+     "agree_pct": 96.49,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd Packet/Bulk Avg": {
+     "agree_pct": 96.49,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd Bulk Rate Avg": {
+     "agree_pct": 96.49,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Bytes/Bulk Avg": {
+     "agree_pct": 77.64,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Packet/Bulk Avg": {
+     "agree_pct": 77.64,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Bulk Rate Avg": {
+     "agree_pct": 77.64,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Subflow Fwd Packets": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": 10.0,
+     "median_R17": 0.0,
+     "better_match": [
+      "Total Fwd Packet",
+      100.0
+     ]
+    },
+    "Subflow Fwd Bytes": {
+     "agree_pct": 12.06,
+     "all_zero_O17L": false,
+     "median_O17L": 820.0,
+     "median_R17": 29.0,
+     "better_match": [
+      "Total Length of Fwd Packet",
+      27.86
+     ]
+    },
+    "Subflow Bwd Packets": {
+     "agree_pct": 6.9,
+     "all_zero_O17L": false,
+     "median_O17L": 9.0,
+     "median_R17": 0.0,
+     "better_match": [
+      "Total Bwd packets",
+      100.0
+     ]
+    },
+    "Subflow Bwd Bytes": {
+     "agree_pct": 10.83,
+     "all_zero_O17L": false,
+     "median_O17L": 3788.0,
+     "median_R17": 204.0,
+     "better_match": [
+      "Total Length of Bwd Packet",
+      27.52
+     ]
+    },
+    "FWD Init Win Bytes": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 8192.0,
+     "median_R17": 8192.0,
+     "better_match": null
+    },
+    "Bwd Init Win Bytes": {
+     "agree_pct": 93.1,
+     "all_zero_O17L": false,
+     "median_O17L": 124.0,
+     "median_R17": 124.0,
+     "better_match": null
+    },
+    "Fwd Act Data Pkts": {
+     "agree_pct": 27.82,
+     "all_zero_O17L": false,
+     "median_O17L": 7.0,
+     "median_R17": 4.0,
+     "better_match": null
+    },
+    "Fwd Seg Size Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 20.0,
+     "median_R17": 20.0,
+     "better_match": null
+    },
+    "Active Mean": {
+     "agree_pct": 99.47,
+     "all_zero_O17L": false,
+     "median_O17L": 70290.8,
+     "median_R17": 70290.8,
+     "better_match": null
+    },
+    "Active Std": {
+     "agree_pct": 99.92,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Active Max": {
+     "agree_pct": 99.26,
+     "all_zero_O17L": false,
+     "median_O17L": 172522.0,
+     "median_R17": 172522.0,
+     "better_match": null
+    },
+    "Active Min": {
+     "agree_pct": 99.45,
+     "all_zero_O17L": false,
+     "median_O17L": 23035.0,
+     "median_R17": 23035.0,
+     "better_match": null
+    },
+    "Idle Mean": {
+     "agree_pct": 90.12,
+     "all_zero_O17L": false,
+     "median_O17L": 9388214.909,
+     "median_R17": 9388214.909090908,
+     "better_match": null
+    },
+    "Idle Std": {
+     "agree_pct": 96.28,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Idle Max": {
+     "agree_pct": 82.27,
+     "all_zero_O17L": false,
+     "median_O17L": 9994901.0,
+     "median_R17": 9994901.0,
+     "better_match": null
+    },
+    "Idle Min": {
+     "agree_pct": 93.13,
+     "all_zero_O17L": false,
+     "median_O17L": 7832813.0,
+     "median_R17": 7832813.0,
+     "better_match": null
+    }
+   }
+  },
+  "UDP": {
+   "flows": 82747,
+   "compared": 30000,
+   "features": {
+    "Dst Port": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 53.0,
+     "median_R17": 53.0,
+     "better_match": null
+    },
+    "Protocol": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 17.0,
+     "median_R17": 17.0,
+     "better_match": null
+    },
+    "Flow Duration": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 425.0,
+     "median_R17": 425.0,
+     "better_match": null
+    },
+    "Total Fwd Packet": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 2.0,
+     "median_R17": 2.0,
+     "better_match": null
+    },
+    "Total Bwd packets": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 2.0,
+     "median_R17": 2.0,
+     "better_match": null
+    },
+    "Total Length of Fwd Packet": {
+     "agree_pct": 99.98,
+     "all_zero_O17L": false,
+     "median_O17L": 74.0,
+     "median_R17": 74.0,
+     "better_match": null
+    },
+    "Total Length of Bwd Packet": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 198.0,
+     "median_R17": 198.0,
+     "better_match": null
+    },
+    "Fwd Packet Length Max": {
+     "agree_pct": 99.98,
+     "all_zero_O17L": false,
+     "median_O17L": 36.0,
+     "median_R17": 36.0,
+     "better_match": null
+    },
+    "Fwd Packet Length Min": {
+     "agree_pct": 99.98,
+     "all_zero_O17L": false,
+     "median_O17L": 36.0,
+     "median_R17": 36.0,
+     "better_match": null
+    },
+    "Fwd Packet Length Mean": {
+     "agree_pct": 99.98,
+     "all_zero_O17L": false,
+     "median_O17L": 36.0,
+     "median_R17": 36.0,
+     "better_match": null
+    },
+    "Fwd Packet Length Std": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Packet Length Max": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 98.0,
+     "median_R17": 98.0,
+     "better_match": null
+    },
+    "Bwd Packet Length Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 98.0,
+     "median_R17": 98.0,
+     "better_match": null
+    },
+    "Bwd Packet Length Mean": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 98.0,
+     "median_R17": 98.0,
+     "better_match": null
+    },
+    "Bwd Packet Length Std": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Flow Bytes/s": {
+     "agree_pct": 99.85,
+     "all_zero_O17L": false,
+     "median_O17L": 462311.5578,
+     "median_R17": 462311.5577889447,
+     "better_match": null
+    },
+    "Flow Packets/s": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 9411.764706,
+     "median_R17": 9411.764705882351,
+     "better_match": null
+    },
+    "Flow IAT Mean": {
+     "agree_pct": 99.88,
+     "all_zero_O17L": false,
+     "median_O17L": 141.6666667,
+     "median_R17": 141.66666666666669,
+     "better_match": null
+    },
+    "Flow IAT Std": {
+     "agree_pct": 99.76,
+     "all_zero_O17L": false,
+     "median_O17L": 223.2315689,
+     "median_R17": 223.231568854706,
+     "better_match": null
+    },
+    "Flow IAT Max": {
+     "agree_pct": 99.82,
+     "all_zero_O17L": false,
+     "median_O17L": 395.0,
+     "median_R17": 395.0,
+     "better_match": null
+    },
+    "Flow IAT Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 3.0,
+     "median_R17": 3.0,
+     "better_match": null
+    },
+    "Fwd IAT Total": {
+     "agree_pct": 99.82,
+     "all_zero_O17L": false,
+     "median_O17L": 3.0,
+     "median_R17": 3.0,
+     "better_match": null
+    },
+    "Fwd IAT Mean": {
+     "agree_pct": 99.76,
+     "all_zero_O17L": false,
+     "median_O17L": 3.0,
+     "median_R17": 3.0,
+     "better_match": null
+    },
+    "Fwd IAT Std": {
+     "agree_pct": 99.81,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd IAT Max": {
+     "agree_pct": 99.82,
+     "all_zero_O17L": false,
+     "median_O17L": 3.0,
+     "median_R17": 3.0,
+     "better_match": null
+    },
+    "Fwd IAT Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 3.0,
+     "median_R17": 3.0,
+     "better_match": null
+    },
+    "Bwd IAT Total": {
+     "agree_pct": 99.86,
+     "all_zero_O17L": false,
+     "median_O17L": 4.0,
+     "median_R17": 4.0,
+     "better_match": null
+    },
+    "Bwd IAT Mean": {
+     "agree_pct": 99.77,
+     "all_zero_O17L": false,
+     "median_O17L": 4.0,
+     "median_R17": 4.0,
+     "better_match": null
+    },
+    "Bwd IAT Std": {
+     "agree_pct": 99.82,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd IAT Max": {
+     "agree_pct": 99.85,
+     "all_zero_O17L": false,
+     "median_O17L": 4.0,
+     "median_R17": 4.0,
+     "better_match": null
+    },
+    "Bwd IAT Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 4.0,
+     "median_R17": 4.0,
+     "better_match": null
+    },
+    "Fwd PSH Flags": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd PSH Flags": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd URG Flags": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd URG Flags": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd Header Length": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": 64.0,
+     "median_R17": 16.0,
+     "better_match": [
+      "Total Length of Fwd Packet",
+      4.6
+     ]
+    },
+    "Bwd Header Length": {
+     "agree_pct": 0.46,
+     "all_zero_O17L": false,
+     "median_O17L": 64.0,
+     "median_R17": 16.0,
+     "better_match": [
+      "Total Length of Fwd Packet",
+      4.38
+     ]
+    },
+    "Fwd Packets/s": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 4705.882353,
+     "median_R17": 4705.882352941177,
+     "better_match": null
+    },
+    "Bwd Packets/s": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 3741.8180544999996,
+     "median_R17": 3741.818054534636,
+     "better_match": null
+    },
+    "Packet Length Min": {
+     "agree_pct": 99.98,
+     "all_zero_O17L": false,
+     "median_O17L": 36.0,
+     "median_R17": 36.0,
+     "better_match": null
+    },
+    "Packet Length Max": {
+     "agree_pct": 99.98,
+     "all_zero_O17L": false,
+     "median_O17L": 98.0,
+     "median_R17": 98.0,
+     "better_match": null
+    },
+    "Packet Length Mean": {
+     "agree_pct": 4.02,
+     "all_zero_O17L": false,
+     "median_O17L": 62.4,
+     "median_R17": 68.5,
+     "better_match": null
+    },
+    "Packet Length Std": {
+     "agree_pct": 3.93,
+     "all_zero_O17L": false,
+     "median_O17L": 31.76790834,
+     "median_R17": 33.48631561299829,
+     "better_match": null
+    },
+    "Packet Length Variance": {
+     "agree_pct": 3.93,
+     "all_zero_O17L": false,
+     "median_O17L": 1009.2,
+     "median_R17": 1121.3333333333333,
+     "better_match": null
+    },
+    "FIN Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "SYN Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "RST Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "PSH Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "ACK Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "URG Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "CWR Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "ECE Flag Count": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Down/Up Ratio": {
+     "agree_pct": 94.95,
+     "all_zero_O17L": false,
+     "median_O17L": 1.0,
+     "median_R17": 1.0,
+     "better_match": null
+    },
+    "Average Packet Size": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": 77.5,
+     "median_R17": 68.5,
+     "better_match": [
+      "Bwd Packet Length Min",
+      2.62
+     ]
+    },
+    "Fwd Segment Size Avg": {
+     "agree_pct": 99.98,
+     "all_zero_O17L": false,
+     "median_O17L": 36.0,
+     "median_R17": 36.0,
+     "better_match": null
+    },
+    "Bwd Segment Size Avg": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 98.0,
+     "median_R17": 98.0,
+     "better_match": null
+    },
+    "Fwd Bytes/Bulk Avg": {
+     "agree_pct": 94.53,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd Packet/Bulk Avg": {
+     "agree_pct": 94.53,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Fwd Bulk Rate Avg": {
+     "agree_pct": 94.53,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Bytes/Bulk Avg": {
+     "agree_pct": 99.81,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Packet/Bulk Avg": {
+     "agree_pct": 99.81,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Bwd Bulk Rate Avg": {
+     "agree_pct": 99.81,
+     "all_zero_O17L": true,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Subflow Fwd Packets": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": 2.0,
+     "median_R17": 0.0,
+     "better_match": [
+      "Total Fwd Packet",
+      100.0
+     ]
+    },
+    "Subflow Fwd Bytes": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": 74.0,
+     "median_R17": 18.0,
+     "better_match": [
+      "Total Length of Fwd Packet",
+      99.98
+     ]
+    },
+    "Subflow Bwd Packets": {
+     "agree_pct": 0.46,
+     "all_zero_O17L": false,
+     "median_O17L": 2.0,
+     "median_R17": 0.0,
+     "better_match": [
+      "Total Bwd packets",
+      100.0
+     ]
+    },
+    "Subflow Bwd Bytes": {
+     "agree_pct": 0.46,
+     "all_zero_O17L": false,
+     "median_O17L": 198.0,
+     "median_R17": 48.0,
+     "better_match": [
+      "Total Length of Bwd Packet",
+      100.0
+     ]
+    },
+    "FWD Init Win Bytes": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": -1.0,
+     "median_R17": 0.0,
+     "better_match": [
+      "ICMP Code",
+      100.0
+     ]
+    },
+    "Bwd Init Win Bytes": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": -1.0,
+     "median_R17": 0.0,
+     "better_match": [
+      "ICMP Code",
+      100.0
+     ]
+    },
+    "Fwd Act Data Pkts": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 1.0,
+     "median_R17": 1.0,
+     "better_match": null
+    },
+    "Fwd Seg Size Min": {
+     "agree_pct": 0.0,
+     "all_zero_O17L": false,
+     "median_O17L": 32.0,
+     "median_R17": 8.0,
+     "better_match": [
+      "Fwd Packet Length Min",
+      4.59
+     ]
+    },
+    "Active Mean": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Active Std": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Active Max": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Active Min": {
+     "agree_pct": 100.0,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Idle Mean": {
+     "agree_pct": 99.82,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Idle Std": {
+     "agree_pct": 99.99,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Idle Max": {
+     "agree_pct": 99.82,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    },
+    "Idle Min": {
+     "agree_pct": 99.82,
+     "all_zero_O17L": false,
+     "median_O17L": 0.0,
+     "median_R17": 0.0,
+     "better_match": null
+    }
+   }
+  }
+ }
+}

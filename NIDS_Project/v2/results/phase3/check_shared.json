@@ -1,0 +1,15 @@
+{
+ "conversations": 1343465,
+ "with_different_folds": 0,
+ "O17L_train_to_R17_test": {
+  "0": 0,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0
+ },
+ "R17_infiltration_portscan_groups": 64743,
+ "same_groups_in_O17L_by_label": {
+  "benign": 66272
+ }
+}

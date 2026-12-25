@@ -1,0 +1,2131 @@
+{
+ "dataset": "O17L",
+ "guarantees": {
+  "index rows line up with the raw files": 0,
+  "one conversation id per raw address pair": 0,
+  "P1: rows not tested exactly once over the five repeats": 0,
+  "P2 repeat 0: test flows sharing identical_features with training or validation": 0,
+  "P2 repeat 0: validation flows sharing identical_features with training": 0,
+  "P2 repeat 1: test flows sharing identical_features with training or validation": 0,
+  "P2 repeat 1: validation flows sharing identical_features with training": 0,
+  "P2 repeat 2: test flows sharing identical_features with training or validation": 0,
+  "P2 repeat 2: validation flows sharing identical_features with training": 0,
+  "P2 repeat 3: test flows sharing identical_features with training or validation": 0,
+  "P2 repeat 3: validation flows sharing identical_features with training": 0,
+  "P2 repeat 4: test flows sharing identical_features with training or validation": 0,
+  "P2 repeat 4: validation flows sharing identical_features with training": 0,
+  "P2: rows kept or dropped wrongly by deduplication": 0,
+  "P3 repeat 0: test flows sharing conversation with training or validation": 0,
+  "P3 repeat 0: validation flows sharing conversation with training": 0,
+  "P3 repeat 1: test flows sharing conversation with training or validation": 0,
+  "P3 repeat 1: validation flows sharing conversation with training": 0,
+  "P3 repeat 2: test flows sharing conversation with training or validation": 0,
+  "P3 repeat 2: validation flows sharing conversation with training": 0,
+  "P3 repeat 3: test flows sharing conversation with training or validation": 0,
+  "P3 repeat 3: validation flows sharing conversation with training": 0,
+  "P3 repeat 4: test flows sharing conversation with training or validation": 0,
+  "P3 repeat 4: validation flows sharing conversation with training": 0,
+  "P3: rows not tested exactly once over the five repeats": 0,
+  "P4 repeat 0: training or validation flows still active when the test begins": 0,
+  "P4 repeat 0: training flows still active when validation begins": 0,
+  "P4 repeat 1: training or validation flows still active when the test begins": 0,
+  "P4 repeat 1: training flows still active when validation begins": 0,
+  "P4 repeat 2: training or validation flows still active when the test begins": 0,
+  "P4 repeat 2: training flows still active when validation begins": 0,
+  "P4 repeat 3: training or validation flows still active when the test begins": 0,
+  "P4 repeat 3: training flows still active when validation begins": 0,
+  "P4 repeat 4: training or validation flows still active when the test begins": 0,
+  "P4 repeat 4: training flows still active when validation begins": 0,
+  "P5 repeat 0: training or validation flows touching the held-out host": 0,
+  "P5 repeat 1: training or validation flows touching the held-out host": 0,
+  "P5 repeat 2: training or validation flows touching the held-out host": 0,
+  "P5 repeat 3: training or validation flows touching the held-out host": 0,
+  "P5 repeat 4: training or validation flows touching the held-out host": 0,
+  "P6 repeat 0: test flows sharing features_without_port with training or validation": 0,
+  "P6 repeat 0: validation flows sharing features_without_port with training": 0,
+  "P6 repeat 1: test flows sharing features_without_port with training or validation": 0,
+  "P6 repeat 1: validation flows sharing features_without_port with training": 0,
+  "P6 repeat 2: test flows sharing features_without_port with training or validation": 0,
+  "P6 repeat 2: validation flows sharing features_without_port with training": 0,
+  "P6 repeat 3: test flows sharing features_without_port with training or validation": 0,
+  "P6 repeat 3: validation flows sharing features_without_port with training": 0,
+  "P6 repeat 4: test flows sharing features_without_port with training or validation": 0,
+  "P6 repeat 4: validation flows sharing features_without_port with training": 0,
+  "P6: rows not tested exactly once over the five repeats": 0,
+  "P7 repeat 0: training or validation flows of dos hulk": 0,
+  "P7 repeat 1: training or validation flows of dos goldeneye": 0,
+  "P7 repeat 2: training or validation flows of dos slowhttptest": 0,
+  "P7 repeat 3: training or validation flows of dos slowloris": 0,
+  "P7 repeat 4: training or validation flows of ftp patator": 0,
+  "P7 repeat 5: training or validation flows of ssh patator": 0
+ },
+ "overlap_pct_of_test_rows": {
+  "P1": {
+   "conversation": {
+    "Benign": 69.46,
+    "Bot": 60.12,
+    "Brute Force": 84.0,
+    "DDoS": 92.08,
+    "DoS": 100.0,
+    "Heartbleed": 100.0,
+    "Infiltration": 97.14,
+    "Port Scan": 0.46,
+    "Web Attack": 81.33,
+    "All": 69.41
+   },
+   "identical_features": {
+    "Benign": 9.75,
+    "Bot": 0.86,
+    "Brute Force": 37.13,
+    "DDoS": 0.01,
+    "DoS": 23.8,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 58.8,
+    "Web Attack": 2.48,
+    "All": 13.44
+   },
+   "features_without_port": {
+    "Benign": 19.47,
+    "Bot": 31.38,
+    "Brute Force": 37.13,
+    "DDoS": 0.01,
+    "DoS": 23.81,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 98.98,
+    "Web Attack": 2.48,
+    "All": 23.52
+   }
+  },
+  "P2": {
+   "conversation": {
+    "Benign": 68.52,
+    "Bot": 59.71,
+    "Brute Force": 52.09,
+    "DDoS": 92.22,
+    "DoS": 100.0,
+    "Heartbleed": 100.0,
+    "Infiltration": 92.14,
+    "Port Scan": 0.61,
+    "Web Attack": 78.63,
+    "All": 69.64
+   },
+   "identical_features": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 0.0,
+    "Web Attack": 0.0,
+    "All": 0.0
+   },
+   "features_without_port": {
+    "Benign": 10.92,
+    "Bot": 31.29,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.01,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 98.21,
+    "Web Attack": 0.0,
+    "All": 12.64
+   }
+  },
+  "P3": {
+   "conversation": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 0.0,
+    "Web Attack": 0.0,
+    "All": 0.0,
+    "Heartbleed": 0.0
+   },
+   "identical_features": {
+    "Benign": 9.72,
+    "Bot": 0.97,
+    "Brute Force": 37.01,
+    "DDoS": 0.01,
+    "DoS": 23.83,
+    "Infiltration": 0.0,
+    "Port Scan": 58.76,
+    "Web Attack": 2.43,
+    "All": 13.41,
+    "Heartbleed": 0.0
+   },
+   "features_without_port": {
+    "Benign": 19.44,
+    "Bot": 31.59,
+    "Brute Force": 37.01,
+    "DDoS": 0.01,
+    "DoS": 23.83,
+    "Infiltration": 0.0,
+    "Port Scan": 98.98,
+    "Web Attack": 2.43,
+    "All": 23.5,
+    "Heartbleed": 0.0
+   }
+  },
+  "P4": {
+   "conversation": {
+    "Benign": 24.73,
+    "Bot": 1.02,
+    "Brute Force": 0.02,
+    "DDoS": 57.02,
+    "DoS": 99.98,
+    "Heartbleed": 100.0,
+    "Infiltration": 100.0,
+    "Port Scan": 0.24,
+    "Web Attack": 0.96,
+    "All": 30.84
+   },
+   "identical_features": {
+    "Benign": 8.41,
+    "Bot": 0.33,
+    "Brute Force": 33.85,
+    "DDoS": 0.01,
+    "DoS": 24.94,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 8.17,
+    "Web Attack": 2.24,
+    "All": 9.5
+   },
+   "features_without_port": {
+    "Benign": 17.11,
+    "Bot": 19.46,
+    "Brute Force": 33.85,
+    "DDoS": 0.01,
+    "DoS": 24.94,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 48.6,
+    "Web Attack": 2.24,
+    "All": 18.96
+   }
+  },
+  "P5": {
+   "conversation": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "All": 0.0
+   },
+   "identical_features": {
+    "Benign": 5.73,
+    "Bot": 0.24,
+    "All": 5.67
+   },
+   "features_without_port": {
+    "Benign": 12.3,
+    "Bot": 22.02,
+    "All": 12.4
+   }
+  },
+  "P6": {
+   "conversation": {
+    "Benign": 69.49,
+    "Bot": 59.92,
+    "Brute Force": 84.47,
+    "DDoS": 92.07,
+    "DoS": 100.0,
+    "Heartbleed": 100.0,
+    "Infiltration": 92.14,
+    "Port Scan": 0.47,
+    "Web Attack": 78.85,
+    "All": 69.43
+   },
+   "identical_features": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 0.0,
+    "Web Attack": 0.0,
+    "All": 0.0
+   },
+   "features_without_port": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.0,
+    "Port Scan": 0.0,
+    "Web Attack": 0.0,
+    "All": 0.0
+   }
+  },
+  "P7": {
+   "conversation": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 4.57,
+    "DDoS": 0.0,
+    "DoS": 16.31,
+    "Infiltration": 0.0,
+    "Port Scan": 0.0,
+    "Web Attack": 0.0,
+    "All": 4.09
+   },
+   "identical_features": {
+    "Benign": 9.76,
+    "Bot": 0.51,
+    "Brute Force": 26.54,
+    "DDoS": 0.0,
+    "DoS": 18.94,
+    "Infiltration": 0.0,
+    "Port Scan": 58.53,
+    "Web Attack": 2.29,
+    "All": 12.58
+   },
+   "features_without_port": {
+    "Benign": 19.53,
+    "Bot": 32.91,
+    "Brute Force": 26.54,
+    "DDoS": 0.0,
+    "DoS": 18.94,
+    "Infiltration": 0.0,
+    "Port Scan": 98.94,
+    "Web Attack": 2.29,
+    "All": 22.22
+   }
+  }
+ },
+ "family_rows": {
+  "P1": [
+   {
+    "Benign": {
+     "train": 1363859,
+     "val": 454619,
+     "test": 454619
+    },
+    "DoS": {
+     "train": 151595,
+     "val": 50533,
+     "test": 50533
+    },
+    "Port Scan": {
+     "train": 95358,
+     "val": 31786,
+     "test": 31786
+    },
+    "DDoS": {
+     "train": 76817,
+     "val": 25605,
+     "test": 25605
+    },
+    "Brute Force": {
+     "train": 8301,
+     "val": 2767,
+     "test": 2767
+    },
+    "Web Attack": {
+     "train": 1308,
+     "val": 436,
+     "test": 436
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 393,
+     "test": 393
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363859,
+     "val": 454619,
+     "test": 454619
+    },
+    "DoS": {
+     "train": 151595,
+     "val": 50533,
+     "test": 50533
+    },
+    "Port Scan": {
+     "train": 95358,
+     "val": 31786,
+     "test": 31786
+    },
+    "DDoS": {
+     "train": 76817,
+     "val": 25605,
+     "test": 25605
+    },
+    "Brute Force": {
+     "train": 8301,
+     "val": 2767,
+     "test": 2767
+    },
+    "Web Attack": {
+     "train": 1308,
+     "val": 436,
+     "test": 436
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 393,
+     "test": 393
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 6,
+     "val": 3,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363858,
+     "val": 454620,
+     "test": 454619
+    },
+    "DoS": {
+     "train": 151597,
+     "val": 50531,
+     "test": 50533
+    },
+    "Port Scan": {
+     "train": 95358,
+     "val": 31786,
+     "test": 31786
+    },
+    "DDoS": {
+     "train": 76816,
+     "val": 25606,
+     "test": 25605
+    },
+    "Brute Force": {
+     "train": 8301,
+     "val": 2767,
+     "test": 2767
+    },
+    "Web Attack": {
+     "train": 1307,
+     "val": 437,
+     "test": 436
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 393,
+     "test": 393
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 6,
+     "val": 2,
+     "test": 3
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363857,
+     "val": 454620,
+     "test": 454620
+    },
+    "DoS": {
+     "train": 151599,
+     "val": 50531,
+     "test": 50531
+    },
+    "Port Scan": {
+     "train": 95358,
+     "val": 31786,
+     "test": 31786
+    },
+    "DDoS": {
+     "train": 76815,
+     "val": 25606,
+     "test": 25606
+    },
+    "Brute Force": {
+     "train": 8301,
+     "val": 2767,
+     "test": 2767
+    },
+    "Web Attack": {
+     "train": 1308,
+     "val": 435,
+     "test": 437
+    },
+    "Bot": {
+     "train": 1179,
+     "val": 394,
+     "test": 393
+    },
+    "Infiltration": {
+     "train": 21,
+     "val": 8,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363858,
+     "val": 454619,
+     "test": 454620
+    },
+    "DoS": {
+     "train": 151597,
+     "val": 50533,
+     "test": 50531
+    },
+    "Port Scan": {
+     "train": 95358,
+     "val": 31786,
+     "test": 31786
+    },
+    "DDoS": {
+     "train": 76816,
+     "val": 25605,
+     "test": 25606
+    },
+    "Brute Force": {
+     "train": 8301,
+     "val": 2767,
+     "test": 2767
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 436,
+     "test": 435
+    },
+    "Bot": {
+     "train": 1179,
+     "val": 393,
+     "test": 394
+    },
+    "Infiltration": {
+     "train": 21,
+     "val": 7,
+     "test": 8
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   }
+  ],
+  "P2": [
+   {
+    "Benign": {
+     "train": 1258027,
+     "val": 419343,
+     "test": 419344
+    },
+    "DoS": {
+     "train": 116246,
+     "val": 38750,
+     "test": 38752
+    },
+    "DDoS": {
+     "train": 76809,
+     "val": 25604,
+     "test": 25603
+    },
+    "Port Scan": {
+     "train": 54491,
+     "val": 18164,
+     "test": 18164
+    },
+    "Brute Force": {
+     "train": 5490,
+     "val": 1831,
+     "test": 1831
+    },
+    "Web Attack": {
+     "train": 1284,
+     "val": 429,
+     "test": 430
+    },
+    "Bot": {
+     "train": 1171,
+     "val": 391,
+     "test": 391
+    },
+    "Infiltration": {
+     "train": 21,
+     "val": 7,
+     "test": 8
+    },
+    "Heartbleed": {
+     "train": 6,
+     "val": 2,
+     "test": 3
+    }
+   },
+   {
+    "Benign": {
+     "train": 1258027,
+     "val": 419344,
+     "test": 419343
+    },
+    "DoS": {
+     "train": 116249,
+     "val": 38749,
+     "test": 38750
+    },
+    "DDoS": {
+     "train": 76809,
+     "val": 25603,
+     "test": 25604
+    },
+    "Port Scan": {
+     "train": 54491,
+     "val": 18164,
+     "test": 18164
+    },
+    "Brute Force": {
+     "train": 5490,
+     "val": 1831,
+     "test": 1831
+    },
+    "Web Attack": {
+     "train": 1286,
+     "val": 428,
+     "test": 429
+    },
+    "Bot": {
+     "train": 1171,
+     "val": 391,
+     "test": 391
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1258027,
+     "val": 419343,
+     "test": 419344
+    },
+    "DoS": {
+     "train": 116251,
+     "val": 38748,
+     "test": 38749
+    },
+    "DDoS": {
+     "train": 76810,
+     "val": 25603,
+     "test": 25603
+    },
+    "Port Scan": {
+     "train": 54492,
+     "val": 18163,
+     "test": 18164
+    },
+    "Brute Force": {
+     "train": 5491,
+     "val": 1830,
+     "test": 1831
+    },
+    "Web Attack": {
+     "train": 1287,
+     "val": 428,
+     "test": 428
+    },
+    "Bot": {
+     "train": 1172,
+     "val": 390,
+     "test": 391
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1258031,
+     "val": 419340,
+     "test": 419343
+    },
+    "DoS": {
+     "train": 116251,
+     "val": 38749,
+     "test": 38748
+    },
+    "DDoS": {
+     "train": 76810,
+     "val": 25603,
+     "test": 25603
+    },
+    "Port Scan": {
+     "train": 54492,
+     "val": 18164,
+     "test": 18163
+    },
+    "Brute Force": {
+     "train": 5493,
+     "val": 1829,
+     "test": 1830
+    },
+    "Web Attack": {
+     "train": 1287,
+     "val": 428,
+     "test": 428
+    },
+    "Bot": {
+     "train": 1173,
+     "val": 390,
+     "test": 390
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1258030,
+     "val": 419344,
+     "test": 419340
+    },
+    "DoS": {
+     "train": 116247,
+     "val": 38752,
+     "test": 38749
+    },
+    "DDoS": {
+     "train": 76810,
+     "val": 25603,
+     "test": 25603
+    },
+    "Port Scan": {
+     "train": 54491,
+     "val": 18164,
+     "test": 18164
+    },
+    "Brute Force": {
+     "train": 5492,
+     "val": 1831,
+     "test": 1829
+    },
+    "Web Attack": {
+     "train": 1285,
+     "val": 430,
+     "test": 428
+    },
+    "Bot": {
+     "train": 1172,
+     "val": 391,
+     "test": 390
+    },
+    "Infiltration": {
+     "train": 21,
+     "val": 8,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 6,
+     "val": 3,
+     "test": 2
+    }
+   }
+  ],
+  "P3": [
+   {
+    "Benign": {
+     "train": 1364189,
+     "val": 453775,
+     "test": 455133
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 394,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 8295,
+     "val": 2770,
+     "test": 2770
+    },
+    "DDoS": {
+     "train": 76669,
+     "val": 25667,
+     "test": 25691
+    },
+    "DoS": {
+     "train": 151633,
+     "val": 50552,
+     "test": 50476
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 16,
+     "val": 18,
+     "test": 2
+    },
+    "Port Scan": {
+     "train": 95344,
+     "val": 31800,
+     "test": 31786
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 435,
+     "test": 436
+    }
+   },
+   {
+    "Benign": {
+     "train": 1365371,
+     "val": 453951,
+     "test": 453775
+    },
+    "Bot": {
+     "train": 1178,
+     "val": 394,
+     "test": 394
+    },
+    "Brute Force": {
+     "train": 8301,
+     "val": 2764,
+     "test": 2770
+    },
+    "DDoS": {
+     "train": 76797,
+     "val": 25563,
+     "test": 25667
+    },
+    "DoS": {
+     "train": 151610,
+     "val": 50499,
+     "test": 50552
+    },
+    "Heartbleed": {
+     "train": 0,
+     "val": 11,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 13,
+     "val": 5,
+     "test": 18
+    },
+    "Port Scan": {
+     "train": 95366,
+     "val": 31764,
+     "test": 31800
+    },
+    "Web Attack": {
+     "train": 1307,
+     "val": 438,
+     "test": 435
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363481,
+     "val": 455665,
+     "test": 453951
+    },
+    "Bot": {
+     "train": 1178,
+     "val": 394,
+     "test": 394
+    },
+    "Brute Force": {
+     "train": 8305,
+     "val": 2766,
+     "test": 2764
+    },
+    "DDoS": {
+     "train": 77041,
+     "val": 25423,
+     "test": 25563
+    },
+    "DoS": {
+     "train": 151624,
+     "val": 50538,
+     "test": 50499
+    },
+    "Heartbleed": {
+     "train": 0,
+     "val": 0,
+     "test": 11
+    },
+    "Infiltration": {
+     "train": 24,
+     "val": 7,
+     "test": 5
+    },
+    "Port Scan": {
+     "train": 95378,
+     "val": 31788,
+     "test": 31764
+    },
+    "Web Attack": {
+     "train": 1305,
+     "val": 437,
+     "test": 438
+    }
+   },
+   {
+    "Benign": {
+     "train": 1362859,
+     "val": 454573,
+     "test": 455665
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 392,
+     "test": 394
+    },
+    "Brute Force": {
+     "train": 8304,
+     "val": 2765,
+     "test": 2766
+    },
+    "DDoS": {
+     "train": 76921,
+     "val": 25683,
+     "test": 25423
+    },
+    "DoS": {
+     "train": 151527,
+     "val": 50596,
+     "test": 50538
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 25,
+     "val": 4,
+     "test": 7
+    },
+    "Port Scan": {
+     "train": 95350,
+     "val": 31792,
+     "test": 31788
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 434,
+     "test": 437
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363391,
+     "val": 455133,
+     "test": 454573
+    },
+    "Bot": {
+     "train": 1182,
+     "val": 392,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 8300,
+     "val": 2770,
+     "test": 2765
+    },
+    "DDoS": {
+     "train": 76653,
+     "val": 25691,
+     "test": 25683
+    },
+    "DoS": {
+     "train": 151589,
+     "val": 50476,
+     "test": 50596
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 30,
+     "val": 2,
+     "test": 4
+    },
+    "Port Scan": {
+     "train": 95352,
+     "val": 31786,
+     "test": 31792
+    },
+    "Web Attack": {
+     "train": 1310,
+     "val": 436,
+     "test": 434
+    }
+   }
+  ],
+  "P4": [
+   {
+    "Benign": {
+     "train": 983258,
+     "val": 163063,
+     "test": 1051772
+    },
+    "Bot": {
+     "train": 520,
+     "val": 128,
+     "test": 1206
+    },
+    "Brute Force": {
+     "train": 5103,
+     "val": 1373,
+     "test": 6896
+    },
+    "DDoS": {
+     "train": 43033,
+     "val": 11417,
+     "test": 58391
+    },
+    "DoS": {
+     "train": 66848,
+     "val": 15086,
+     "test": 121005
+    },
+    "Heartbleed": {
+     "train": 3,
+     "val": 1,
+     "test": 5
+    },
+    "Infiltration": {
+     "train": 24,
+     "val": 1,
+     "test": 9
+    },
+    "Port Scan": {
+     "train": 11288,
+     "val": 3953,
+     "test": 65462
+    },
+    "Web Attack": {
+     "train": 654,
+     "val": 219,
+     "test": 1152
+    }
+   },
+   {
+    "Benign": {
+     "train": 1065051,
+     "val": 171635,
+     "test": 968919
+    },
+    "Bot": {
+     "train": 558,
+     "val": 188,
+     "test": 1156
+    },
+    "Brute Force": {
+     "train": 5785,
+     "val": 1383,
+     "test": 6221
+    },
+    "DDoS": {
+     "train": 43033,
+     "val": 11417,
+     "test": 58391
+    },
+    "DoS": {
+     "train": 81811,
+     "val": 17381,
+     "test": 106005
+    },
+    "Heartbleed": {
+     "train": 3,
+     "val": 1,
+     "test": 5
+    },
+    "Infiltration": {
+     "train": 24,
+     "val": 2,
+     "test": 8
+    },
+    "Port Scan": {
+     "train": 11288,
+     "val": 3953,
+     "test": 65462
+    },
+    "Web Attack": {
+     "train": 762,
+     "val": 225,
+     "test": 1031
+    }
+   },
+   {
+    "Benign": {
+     "train": 1125657,
+     "val": 189932,
+     "test": 888388
+    },
+    "Bot": {
+     "train": 616,
+     "val": 161,
+     "test": 1050
+    },
+    "Brute Force": {
+     "train": 6235,
+     "val": 1598,
+     "test": 5542
+    },
+    "DDoS": {
+     "train": 49795,
+     "val": 11051,
+     "test": 52338
+    },
+    "DoS": {
+     "train": 95156,
+     "val": 16490,
+     "test": 91498
+    },
+    "Heartbleed": {
+     "train": 4,
+     "val": 1,
+     "test": 4
+    },
+    "Infiltration": {
+     "train": 25,
+     "val": 2,
+     "test": 7
+    },
+    "Port Scan": {
+     "train": 11288,
+     "val": 3953,
+     "test": 65462
+    },
+    "Web Attack": {
+     "train": 835,
+     "val": 262,
+     "test": 921
+    }
+   },
+   {
+    "Benign": {
+     "train": 1193167,
+     "val": 217132,
+     "test": 796495
+    },
+    "Bot": {
+     "train": 686,
+     "val": 156,
+     "test": 973
+    },
+    "Brute Force": {
+     "train": 6700,
+     "val": 1796,
+     "test": 4877
+    },
+    "DDoS": {
+     "train": 56294,
+     "val": 10792,
+     "test": 46033
+    },
+    "DoS": {
+     "train": 108062,
+     "val": 19705,
+     "test": 79383
+    },
+    "Heartbleed": {
+     "train": 4,
+     "val": 1,
+     "test": 4
+    },
+    "Infiltration": {
+     "train": 26,
+     "val": 2,
+     "test": 7
+    },
+    "Port Scan": {
+     "train": 11288,
+     "val": 3953,
+     "test": 65462
+    },
+    "Web Attack": {
+     "train": 945,
+     "val": 261,
+     "test": 809
+    }
+   },
+   {
+    "Benign": {
+     "train": 1261863,
+     "val": 237354,
+     "test": 706605
+    },
+    "Bot": {
+     "train": 760,
+     "val": 199,
+     "test": 898
+    },
+    "Brute Force": {
+     "train": 7391,
+     "val": 1798,
+     "test": 4191
+    },
+    "DDoS": {
+     "train": 62459,
+     "val": 11073,
+     "test": 39567
+    },
+    "DoS": {
+     "train": 121080,
+     "val": 18890,
+     "test": 64892
+    },
+    "Heartbleed": {
+     "train": 5,
+     "val": 1,
+     "test": 3
+    },
+    "Infiltration": {
+     "train": 27,
+     "val": 1,
+     "test": 6
+    },
+    "Port Scan": {
+     "train": 11288,
+     "val": 3953,
+     "test": 65462
+    },
+    "Web Attack": {
+     "train": 1061,
+     "val": 294,
+     "test": 666
+    }
+   }
+  ],
+  "P5": [
+   {
+    "Benign": {
+     "train": 344702,
+     "val": 29712,
+     "test": 39908
+    },
+    "Bot": {
+     "train": 1304,
+     "val": 374,
+     "test": 288
+    }
+   },
+   {
+    "Benign": {
+     "train": 348715,
+     "val": 35895,
+     "test": 29712
+    },
+    "Bot": {
+     "train": 1220,
+     "val": 372,
+     "test": 374
+    }
+   },
+   {
+    "Benign": {
+     "train": 344970,
+     "val": 33457,
+     "test": 35895
+    },
+    "Bot": {
+     "train": 1246,
+     "val": 348,
+     "test": 372
+    }
+   },
+   {
+    "Benign": {
+     "train": 340199,
+     "val": 40666,
+     "test": 33457
+    },
+    "Bot": {
+     "train": 1038,
+     "val": 580,
+     "test": 348
+    }
+   },
+   {
+    "Benign": {
+     "train": 333748,
+     "val": 39908,
+     "test": 40666
+    },
+    "Bot": {
+     "train": 1098,
+     "val": 288,
+     "test": 580
+    }
+   }
+  ],
+  "P6": [
+   {
+    "Benign": {
+     "train": 1363916,
+     "val": 454601,
+     "test": 454580
+    },
+    "DoS": {
+     "train": 151592,
+     "val": 50534,
+     "test": 50535
+    },
+    "Port Scan": {
+     "train": 95302,
+     "val": 31800,
+     "test": 31828
+    },
+    "DDoS": {
+     "train": 76816,
+     "val": 25605,
+     "test": 25606
+    },
+    "Brute Force": {
+     "train": 8299,
+     "val": 2768,
+     "test": 2768
+    },
+    "Web Attack": {
+     "train": 1305,
+     "val": 437,
+     "test": 438
+    },
+    "Bot": {
+     "train": 1179,
+     "val": 397,
+     "test": 390
+    },
+    "Infiltration": {
+     "train": 21,
+     "val": 7,
+     "test": 8
+    },
+    "Heartbleed": {
+     "train": 6,
+     "val": 2,
+     "test": 3
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363946,
+     "val": 454550,
+     "test": 454601
+    },
+    "DoS": {
+     "train": 151594,
+     "val": 50533,
+     "test": 50534
+    },
+    "Port Scan": {
+     "train": 95273,
+     "val": 31857,
+     "test": 31800
+    },
+    "DDoS": {
+     "train": 76817,
+     "val": 25605,
+     "test": 25605
+    },
+    "Brute Force": {
+     "train": 8300,
+     "val": 2767,
+     "test": 2768
+    },
+    "Web Attack": {
+     "train": 1308,
+     "val": 435,
+     "test": 437
+    },
+    "Bot": {
+     "train": 1177,
+     "val": 392,
+     "test": 397
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363847,
+     "val": 454700,
+     "test": 454550
+    },
+    "DoS": {
+     "train": 151598,
+     "val": 50530,
+     "test": 50533
+    },
+    "Port Scan": {
+     "train": 95366,
+     "val": 31707,
+     "test": 31857
+    },
+    "DDoS": {
+     "train": 76817,
+     "val": 25605,
+     "test": 25605
+    },
+    "Brute Force": {
+     "train": 8302,
+     "val": 2766,
+     "test": 2767
+    },
+    "Web Attack": {
+     "train": 1310,
+     "val": 435,
+     "test": 435
+    },
+    "Bot": {
+     "train": 1181,
+     "val": 393,
+     "test": 392
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363731,
+     "val": 454666,
+     "test": 454700
+    },
+    "DoS": {
+     "train": 151602,
+     "val": 50529,
+     "test": 50530
+    },
+    "Port Scan": {
+     "train": 95485,
+     "val": 31738,
+     "test": 31707
+    },
+    "DDoS": {
+     "train": 76816,
+     "val": 25606,
+     "test": 25605
+    },
+    "Brute Force": {
+     "train": 8303,
+     "val": 2766,
+     "test": 2766
+    },
+    "Web Attack": {
+     "train": 1310,
+     "val": 435,
+     "test": 435
+    },
+    "Bot": {
+     "train": 1179,
+     "val": 394,
+     "test": 393
+    },
+    "Infiltration": {
+     "train": 22,
+     "val": 7,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 7,
+     "val": 2,
+     "test": 2
+    }
+   },
+   {
+    "Benign": {
+     "train": 1363851,
+     "val": 454580,
+     "test": 454666
+    },
+    "DoS": {
+     "train": 151597,
+     "val": 50535,
+     "test": 50529
+    },
+    "Port Scan": {
+     "train": 95364,
+     "val": 31828,
+     "test": 31738
+    },
+    "DDoS": {
+     "train": 76815,
+     "val": 25606,
+     "test": 25606
+    },
+    "Brute Force": {
+     "train": 8301,
+     "val": 2768,
+     "test": 2766
+    },
+    "Web Attack": {
+     "train": 1307,
+     "val": 438,
+     "test": 435
+    },
+    "Bot": {
+     "train": 1182,
+     "val": 390,
+     "test": 394
+    },
+    "Infiltration": {
+     "train": 21,
+     "val": 8,
+     "test": 7
+    },
+    "Heartbleed": {
+     "train": 6,
+     "val": 3,
+     "test": 2
+    }
+   }
+  ],
+  "P7": [
+   {
+    "Benign": {
+     "train": 1364189,
+     "val": 453775,
+     "test": 455133
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 394,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 8295,
+     "val": 2770,
+     "test": 2770
+    },
+    "DDoS": {
+     "train": 76669,
+     "val": 25667,
+     "test": 25691
+    },
+    "DoS": {
+     "train": 12926,
+     "val": 4400,
+     "test": 235335
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 16,
+     "val": 18,
+     "test": 2
+    },
+    "Port Scan": {
+     "train": 95344,
+     "val": 31800,
+     "test": 31786
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 435,
+     "test": 436
+    }
+   },
+   {
+    "Benign": {
+     "train": 1364189,
+     "val": 453775,
+     "test": 455133
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 394,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 8295,
+     "val": 2770,
+     "test": 2770
+    },
+    "DDoS": {
+     "train": 76669,
+     "val": 25667,
+     "test": 25691
+    },
+    "DoS": {
+     "train": 145405,
+     "val": 48501,
+     "test": 58755
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 16,
+     "val": 18,
+     "test": 2
+    },
+    "Port Scan": {
+     "train": 95344,
+     "val": 31800,
+     "test": 31786
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 435,
+     "test": 436
+    }
+   },
+   {
+    "Benign": {
+     "train": 1364189,
+     "val": 453775,
+     "test": 455133
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 394,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 8295,
+     "val": 2770,
+     "test": 2770
+    },
+    "DDoS": {
+     "train": 76669,
+     "val": 25667,
+     "test": 25691
+    },
+    "DoS": {
+     "train": 148324,
+     "val": 49452,
+     "test": 54885
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 16,
+     "val": 18,
+     "test": 2
+    },
+    "Port Scan": {
+     "train": 95344,
+     "val": 31800,
+     "test": 31786
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 435,
+     "test": 436
+    }
+   },
+   {
+    "Benign": {
+     "train": 1364189,
+     "val": 453775,
+     "test": 455133
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 394,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 8295,
+     "val": 2770,
+     "test": 2770
+    },
+    "DDoS": {
+     "train": 76669,
+     "val": 25667,
+     "test": 25691
+    },
+    "DoS": {
+     "train": 148244,
+     "val": 49303,
+     "test": 55114
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 16,
+     "val": 18,
+     "test": 2
+    },
+    "Port Scan": {
+     "train": 95344,
+     "val": 31800,
+     "test": 31786
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 435,
+     "test": 436
+    }
+   },
+   {
+    "Benign": {
+     "train": 1364189,
+     "val": 453775,
+     "test": 455133
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 394,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 3537,
+     "val": 1182,
+     "test": 9116
+    },
+    "DDoS": {
+     "train": 76669,
+     "val": 25667,
+     "test": 25691
+    },
+    "DoS": {
+     "train": 151633,
+     "val": 50552,
+     "test": 50476
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 16,
+     "val": 18,
+     "test": 2
+    },
+    "Port Scan": {
+     "train": 95344,
+     "val": 31800,
+     "test": 31786
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 435,
+     "test": 436
+    }
+   },
+   {
+    "Benign": {
+     "train": 1364189,
+     "val": 453775,
+     "test": 455133
+    },
+    "Bot": {
+     "train": 1180,
+     "val": 394,
+     "test": 392
+    },
+    "Brute Force": {
+     "train": 4758,
+     "val": 1588,
+     "test": 7489
+    },
+    "DDoS": {
+     "train": 76669,
+     "val": 25667,
+     "test": 25691
+    },
+    "DoS": {
+     "train": 151633,
+     "val": 50552,
+     "test": 50476
+    },
+    "Heartbleed": {
+     "train": 11,
+     "val": 0,
+     "test": 0
+    },
+    "Infiltration": {
+     "train": 16,
+     "val": 18,
+     "test": 2
+    },
+    "Port Scan": {
+     "train": 95344,
+     "val": 31800,
+     "test": 31786
+    },
+    "Web Attack": {
+     "train": 1309,
+     "val": 435,
+     "test": 436
+    }
+   }
+  ]
+ },
+ "independent_test_groups": {
+  "P1": {
+   "Benign": {
+    "min": 360996,
+    "max": 361406,
+    "sum": 1806120
+   },
+   "Bot": {
+    "min": 359,
+    "max": 371,
+    "sum": 1818
+   },
+   "Brute Force": {
+    "min": 2482,
+    "max": 2514,
+    "sum": 12510
+   },
+   "DDoS": {
+    "min": 19521,
+    "max": 19707,
+    "sum": 98019
+   },
+   "DoS": {
+    "min": 13808,
+    "max": 13834,
+    "sum": 69119
+   },
+   "Heartbleed": {
+    "min": 1,
+    "max": 1,
+    "sum": 5
+   },
+   "Infiltration": {
+    "min": 3,
+    "max": 5,
+    "sum": 18
+   },
+   "Port Scan": {
+    "min": 31770,
+    "max": 31779,
+    "sum": 158871
+   },
+   "Web Attack": {
+    "min": 427,
+    "max": 433,
+    "sum": 2151
+   }
+  },
+  "P2": {
+   "Benign": {
+    "min": 333208,
+    "max": 333877,
+    "sum": 1668212
+   },
+   "Bot": {
+    "min": 353,
+    "max": 370,
+    "sum": 1809
+   },
+   "Brute Force": {
+    "min": 1738,
+    "max": 1756,
+    "sum": 8734
+   },
+   "DDoS": {
+    "min": 19589,
+    "max": 19699,
+    "sum": 98199
+   },
+   "DoS": {
+    "min": 13393,
+    "max": 13428,
+    "sum": 67041
+   },
+   "Heartbleed": {
+    "min": 1,
+    "max": 1,
+    "sum": 5
+   },
+   "Infiltration": {
+    "min": 3,
+    "max": 5,
+    "sum": 19
+   },
+   "Port Scan": {
+    "min": 18157,
+    "max": 18162,
+    "sum": 90801
+   },
+   "Web Attack": {
+    "min": 422,
+    "max": 426,
+    "sum": 2117
+   }
+  },
+  "P3": {
+   "Benign": {
+    "min": 228696,
+    "max": 228827,
+    "sum": 1143748
+   },
+   "Bot": {
+    "min": 245,
+    "max": 246,
+    "sum": 1228
+   },
+   "Brute Force": {
+    "min": 1394,
+    "max": 1394,
+    "sum": 6970
+   },
+   "DDoS": {
+    "min": 9078,
+    "max": 9079,
+    "sum": 45392
+   },
+   "DoS": {
+    "min": 2823,
+    "max": 2824,
+    "sum": 14118
+   },
+   "Infiltration": {
+    "min": 1,
+    "max": 2,
+    "sum": 6
+   },
+   "Port Scan": {
+    "min": 31727,
+    "max": 31742,
+    "sum": 158676
+   },
+   "Web Attack": {
+    "min": 399,
+    "max": 401,
+    "sum": 2000
+   },
+   "Heartbleed": {
+    "min": 0,
+    "max": 1,
+    "sum": 1
+   }
+  },
+  "P4": {
+   "Benign": {
+    "min": 405239,
+    "max": 584282,
+    "sum": 2486544
+   },
+   "Bot": {
+    "min": 694,
+    "max": 848,
+    "sum": 3867
+   },
+   "Brute Force": {
+    "min": 2131,
+    "max": 3486,
+    "sum": 14045
+   },
+   "DDoS": {
+    "min": 21713,
+    "max": 30129,
+    "sum": 135052
+   },
+   "DoS": {
+    "min": 14113,
+    "max": 14116,
+    "sum": 70571
+   },
+   "Heartbleed": {
+    "min": 1,
+    "max": 1,
+    "sum": 5
+   },
+   "Infiltration": {
+    "min": 1,
+    "max": 1,
+    "sum": 5
+   },
+   "Port Scan": {
+    "min": 65402,
+    "max": 65402,
+    "sum": 327010
+   },
+   "Web Attack": {
+    "min": 615,
+    "max": 1063,
+    "sum": 4234
+   }
+  },
+  "P5": {
+   "Benign": {
+    "min": 17076,
+    "max": 21967,
+    "sum": 98803
+   },
+   "Bot": {
+    "min": 179,
+    "max": 360,
+    "sum": 1226
+   }
+  },
+  "P6": {
+   "Benign": {
+    "min": 379591,
+    "max": 379594,
+    "sum": 1897962
+   },
+   "Bot": {
+    "min": 288,
+    "max": 289,
+    "sum": 1441
+   },
+   "Brute Force": {
+    "min": 1561,
+    "max": 1916,
+    "sum": 9152
+   },
+   "DDoS": {
+    "min": 25602,
+    "max": 25604,
+    "sum": 128016
+   },
+   "DoS": {
+    "min": 38716,
+    "max": 38761,
+    "sum": 193748
+   },
+   "Heartbleed": {
+    "min": 2,
+    "max": 3,
+    "sum": 11
+   },
+   "Infiltration": {
+    "min": 7,
+    "max": 8,
+    "sum": 36
+   },
+   "Port Scan": {
+    "min": 391,
+    "max": 392,
+    "sum": 1958
+   },
+   "Web Attack": {
+    "min": 427,
+    "max": 430,
+    "sum": 2143
+   }
+  },
+  "P7": {
+   "Benign": {
+    "min": 228713,
+    "max": 228713,
+    "sum": 1372278
+   },
+   "Bot": {
+    "min": 245,
+    "max": 245,
+    "sum": 1470
+   },
+   "Brute Force": {
+    "min": 1394,
+    "max": 4587,
+    "sum": 13940
+   },
+   "DDoS": {
+    "min": 9078,
+    "max": 9078,
+    "sum": 54468
+   },
+   "DoS": {
+    "min": 2823,
+    "max": 14111,
+    "sum": 40680
+   },
+   "Infiltration": {
+    "min": 1,
+    "max": 1,
+    "sum": 6
+   },
+   "Port Scan": {
+    "min": 31732,
+    "max": 31732,
+    "sum": 190392
+   },
+   "Web Attack": {
+    "min": 401,
+    "max": 401,
+    "sum": 2406
+   }
+  }
+ },
+ "failed": []
+}

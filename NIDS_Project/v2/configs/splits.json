@@ -1,0 +1,124 @@
+{
+  "seed": 20261223,
+  "folds": 5,
+  "roles": "repeat r: test = fold r, validation = fold (r+1) mod 5, train = the other three. Folds do not overlap, so the five test parts cover every row once.",
+  "clock_hours_to_local": {
+    "O17L": 0,
+    "R17": -3
+  },
+  "P4": {
+    "test_starts_after_share": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "validation_share_of_earlier_part": 0.2,
+    "gap_minutes": 1,
+    "note": "Local capture time. Each window is one attack campaign plus the benign traffic beside it. Cut minutes come from R17 attack counts and are used unchanged for O17L. Time between windows is cut by clock time.",
+    "windows": {
+      "tuesday": [
+        [
+          "ftp patator",
+          "09:17",
+          "10:21"
+        ],
+        [
+          "ssh patator",
+          "14:09",
+          "15:12"
+        ]
+      ],
+      "wednesday": [
+        [
+          "dos slowloris",
+          "09:48",
+          "10:12"
+        ],
+        [
+          "dos slowhttptest",
+          "10:15",
+          "10:38"
+        ],
+        [
+          "dos hulk",
+          "10:43",
+          "11:08"
+        ],
+        [
+          "dos goldeneye",
+          "11:10",
+          "11:20"
+        ],
+        [
+          "heartbleed",
+          "15:12",
+          "15:33"
+        ]
+      ],
+      "thursday": [
+        [
+          "web attack brute force",
+          "09:15",
+          "10:01"
+        ],
+        [
+          "web attack xss",
+          "10:15",
+          "10:36"
+        ],
+        [
+          "web attack sql injection",
+          "10:40",
+          "10:43"
+        ],
+        [
+          "infiltration portscan",
+          "14:00",
+          "15:47"
+        ]
+      ],
+      "friday": [
+        [
+          "bot",
+          "09:34",
+          "13:00"
+        ],
+        [
+          "portscan",
+          "13:05",
+          "15:24"
+        ],
+        [
+          "ddos",
+          "15:56",
+          "16:17"
+        ]
+      ]
+    },
+    "also_allowed": {
+      "infiltration": "infiltration portscan"
+    }
+  },
+  "P5": {
+    "day": "friday",
+    "hosts": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9",
+      "192.168.10.14",
+      "192.168.10.15"
+    ]
+  },
+  "P7": {
+    "tools": [
+      "dos hulk",
+      "dos goldeneye",
+      "dos slowhttptest",
+      "dos slowloris",
+      "ftp patator",
+      "ssh patator"
+    ]
+  }
+}
