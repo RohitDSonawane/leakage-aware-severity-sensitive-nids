@@ -1,0 +1,3 @@
+/* Without scripts the recorder and the measured numbers cannot appear, so nothing pretends to load. */
+.recorder, .lead-go .btn, #slow, #slow-flow, #price .sheet, #price .dial, #verdicts, .fig { display: none; }
+[data-n]:empty::after { content: "(needs JavaScript)"; }

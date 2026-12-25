@@ -1,0 +1,1404 @@
+{
+ "demo": {
+  "home_2017": {
+   "macro_f1": 98.62528270713106,
+   "recall": {
+    "DoS": 99.99708335763869,
+    "DDoS": 99.97383294954993,
+    "Brute Force": 100.0,
+    "Web Attack": 95.23809523809523,
+    "Bot": 100.0,
+    "Port Scan": 99.94586283808657,
+    "Infiltration": 0.0,
+    "Heartbleed": null
+   },
+   "recall_avg": 99.19247906389508,
+   "false_alarms": 0.011275228323373548,
+   "flows": {
+    "Benign": 319284.0,
+    "DoS": 34286.0,
+    "DDoS": 19108.0,
+    "Brute Force": 1386.0,
+    "Web Attack": 21.0,
+    "Bot": 147.0,
+    "Port Scan": 46179.0,
+    "Infiltration": 1.0,
+    "Heartbleed": 0.0
+   },
+   "splits": 1,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 100.0,
+     "false_alarms": 1.05673945452951,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 100.0,
+      "Web Attack": 100.0,
+      "Bot": 100.0,
+      "Port Scan": 100.0,
+      "Infiltration": 100.0,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": {
+     "recall_avg": 99.20598829193645,
+     "false_alarms": 0.07266258252840731,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 100.0,
+      "Web Attack": 95.23809523809523,
+      "Bot": 100.0,
+      "Port Scan": 99.99783451352346,
+      "Infiltration": 0.0,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    }
+   },
+   "alarm_carried": {
+    "0.01": {
+     "recall_avg": 100.0,
+     "false_alarms": 1.05673945452951,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 100.0,
+      "Web Attack": 100.0,
+      "Bot": 100.0,
+      "Port Scan": 100.0,
+      "Infiltration": 100.0,
+      "Heartbleed": null
+     },
+     "level_set_on": "2017, the home network"
+    },
+    "0.001": {
+     "recall_avg": 99.20598829193645,
+     "false_alarms": 0.07266258252840731,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 100.0,
+      "Web Attack": 95.23809523809523,
+      "Bot": 100.0,
+      "Port Scan": 99.99783451352346,
+      "Infiltration": 0.0,
+      "Heartbleed": null
+     },
+     "level_set_on": "2017, the home network"
+    }
+   },
+   "source": "NIDS_Project/v2/results/phase6/final/r{0}.json, R17/GB"
+  },
+  "home_2018": {
+   "macro_f1": 14.79650781401444,
+   "recall": {
+    "DoS": 0.562288904093492,
+    "DDoS": 0.8100729339481985,
+    "Brute Force": 0.0,
+    "Web Attack": 0.0,
+    "Bot": 0.0,
+    "Port Scan": 84.20757677650751,
+    "Infiltration": 0.0,
+    "Heartbleed": null
+   },
+   "recall_avg": 14.263323102424867,
+   "false_alarms": 3.2882500000168022,
+   "flows": {
+    "Benign": 11930055.0,
+    "DoS": 368316.0,
+    "DDoS": 274872.0,
+    "Brute Force": 18847.0,
+    "Web Attack": 57.0,
+    "Bot": 28583.0,
+    "Port Scan": 17844.0,
+    "Infiltration": 39.0,
+    "Heartbleed": 0.0
+   },
+   "splits": 1,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 11.613411768023694,
+     "false_alarms": 1.007000000005208,
+     "recall": {
+      "DoS": 0.4751354814889551,
+      "DDoS": 0.0,
+      "Brute Force": 0.0,
+      "Web Attack": 0.0,
+      "Bot": 0.0,
+      "Port Scan": 69.20533512665321,
+      "Infiltration": 0.0,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": {
+     "recall_avg": 6.182283493984906,
+     "false_alarms": 0.10925000000056745,
+     "recall": {
+      "DoS": 0.0,
+      "DDoS": 0.0,
+      "Brute Force": 0.0,
+      "Web Attack": 0.0,
+      "Bot": 0.0,
+      "Port Scan": 37.093700963909434,
+      "Infiltration": 0.0,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    }
+   },
+   "alarm_carried": {
+    "0.01": {
+     "recall_avg": 69.63741623597923,
+     "false_alarms": 11.083000000048132,
+     "recall": {
+      "DoS": 14.67780301426581,
+      "DDoS": 21.054527198126767,
+      "Brute Force": 100.0,
+      "Web Attack": 84.21052631578947,
+      "Bot": 100.0,
+      "Port Scan": 97.88164088769335,
+      "Infiltration": 61.53846153846154,
+      "Heartbleed": null
+     },
+     "level_set_on": "2017, the home network"
+    },
+    "0.001": {
+     "recall_avg": 52.522425237441,
+     "false_alarms": 4.855750000025662,
+     "recall": {
+      "DoS": 1.5606847788319884,
+      "DDoS": 20.787661065890582,
+      "Brute Force": 99.76123520984773,
+      "Web Attack": 0.0,
+      "Bot": 99.99650141692614,
+      "Port Scan": 93.02846895314953,
+      "Infiltration": 10.256410256410255,
+      "Heartbleed": null
+     },
+     "level_set_on": "2017, the home network"
+    }
+   },
+   "source": "NIDS_Project/v2/results/phase6/final/r{0}.json, R17/GB"
+  },
+  "labels200_2018": {
+   "macro_f1": 78.87869373878573,
+   "recall": {
+    "DoS": 89.74711247949885,
+    "DDoS": 99.81139870557915,
+    "Brute Force": 100.0,
+    "Web Attack": 0.0,
+    "Bot": 99.17783297764406,
+    "Port Scan": 85.3284017036539,
+    "Infiltration": 0.0,
+    "Heartbleed": null
+   },
+   "recall_avg": 79.01079097772933,
+   "false_alarms": 0.15450000000078554,
+   "flows": {
+    "Benign": 11930055.0,
+    "DoS": 368316.0,
+    "DDoS": 274872.0,
+    "Brute Force": 18847.0,
+    "Web Attack": 57.0,
+    "Bot": 28583.0,
+    "Port Scan": 17844.0,
+    "Infiltration": 39.0,
+    "Heartbleed": 0.0
+   },
+   "splits": 1,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 86.34502182836083,
+     "false_alarms": 1.0457500000054045,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 99.81336767659134,
+      "Brute Force": 100.0,
+      "Web Attack": 24.561403508771928,
+      "Bot": 100.0,
+      "Port Scan": 93.69535978480161,
+      "Infiltration": 61.53846153846154,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": null
+   },
+   "source": "NIDS_Project/v2/results/phase6b/final/R17_R18_r{0}.json, GB/200/cluster"
+  },
+  "labels2000_2018": {
+   "macro_f1": 82.47964470156087,
+   "recall": {
+    "DoS": 99.97526561430944,
+    "DDoS": 99.81139870557915,
+    "Brute Force": 100.0,
+    "Web Attack": 0.0,
+    "Bot": 99.17783297764406,
+    "Port Scan": 83.19323021744005,
+    "Infiltration": 0.0,
+    "Heartbleed": null
+   },
+   "recall_avg": 80.35962125249544,
+   "false_alarms": 0.04725000000025419,
+   "flows": {
+    "Benign": 11930055.0,
+    "DoS": 368316.0,
+    "DDoS": 274872.0,
+    "Brute Force": 18847.0,
+    "Web Attack": 57.0,
+    "Bot": 28583.0,
+    "Port Scan": 17844.0,
+    "Infiltration": 39.0,
+    "Heartbleed": 0.0
+   },
+   "splits": 1,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 99.20501543270136,
+     "false_alarms": 1.0442500000053967,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 99.98799441194446,
+      "Brute Force": 100.0,
+      "Web Attack": 100.0,
+      "Bot": 100.0,
+      "Port Scan": 95.24209818426361,
+      "Infiltration": 61.53846153846154,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": null
+   },
+   "source": "NIDS_Project/v2/results/phase6b/final/R17_R18_r{0}.json, GB/2000/cluster"
+  }
+ },
+ "all5": {
+  "home_2017": {
+   "macro_f1": 98.79861040866004,
+   "recall": {
+    "DoS": 99.98426885116002,
+    "DDoS": 99.99369376944422,
+    "Brute Force": 99.97115245925285,
+    "Web Attack": 92.3076923076923,
+    "Bot": 100.0,
+    "Port Scan": 99.92072190717965,
+    "Infiltration": 63.888888888888886,
+    "Heartbleed": 0.0
+   },
+   "recall_avg": 98.69625488245485,
+   "false_alarms": 0.007462943974613448,
+   "flows": {
+    "Benign": 1594545.0,
+    "DoS": 171634.0,
+    "DDoS": 95144.0,
+    "Brute Force": 6933.0,
+    "Web Attack": 104.0,
+    "Bot": 736.0,
+    "Port Scan": 230833.0,
+    "Infiltration": 36.0,
+    "Heartbleed": 11.0
+   },
+   "splits": 5,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 99.99942238183736,
+     "false_alarms": 1.0250573047483764,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 100.0,
+      "Web Attack": 100.0,
+      "Bot": 100.0,
+      "Port Scan": 99.99653429102425,
+      "Infiltration": 97.22222222222221,
+      "Heartbleed": 100.0
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": {
+     "recall_avg": 99.67477274510776,
+     "false_alarms": 0.0958894230015459,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 99.98557622962643,
+      "Web Attack": 98.07692307692307,
+      "Bot": 100.0,
+      "Port Scan": 99.98613716409699,
+      "Infiltration": 86.11111111111111,
+      "Heartbleed": 90.9090909090909
+     },
+     "level_set_on": "the tested network"
+    }
+   },
+   "alarm_carried": {
+    "0.01": {
+     "recall_avg": 99.99942238183736,
+     "false_alarms": 1.0250573047483764,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 100.0,
+      "Web Attack": 100.0,
+      "Bot": 100.0,
+      "Port Scan": 99.99653429102425,
+      "Infiltration": 97.22222222222221,
+      "Heartbleed": 100.0
+     },
+     "level_set_on": "2017, the home network"
+    },
+    "0.001": {
+     "recall_avg": 99.67477274510776,
+     "false_alarms": 0.0958894230015459,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 100.0,
+      "Brute Force": 99.98557622962643,
+      "Web Attack": 98.07692307692307,
+      "Bot": 100.0,
+      "Port Scan": 99.98613716409699,
+      "Infiltration": 86.11111111111111,
+      "Heartbleed": 90.9090909090909
+     },
+     "level_set_on": "2017, the home network"
+    }
+   },
+   "source": "NIDS_Project/v2/results/phase6/final/r{0,1,2,3,4}.json, R17/GB"
+  },
+  "home_2018": {
+   "macro_f1": 28.34547313331865,
+   "recall": {
+    "DoS": 0.525893981605366,
+    "DDoS": 1.8973079173428589,
+    "Brute Force": 0.0,
+    "Web Attack": 0.35335689045936397,
+    "Bot": 79.71606691808762,
+    "Port Scan": 79.2534741647459,
+    "Infiltration": 0.6920415224913495,
+    "Heartbleed": null
+   },
+   "recall_avg": 26.95768331204018,
+   "false_alarms": 2.4857566076021307,
+   "flows": {
+    "Benign": 59659723.0,
+    "DoS": 1834210.0,
+    "DDoS": 1374148.0,
+    "Brute Force": 94197.0,
+    "Web Attack": 283.0,
+    "Bot": 142921.0,
+    "Port Scan": 89374.0,
+    "Infiltration": 289.0,
+    "Heartbleed": 0.0
+   },
+   "splits": 5,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 25.889316026335596,
+     "false_alarms": 0.9488058766880565,
+     "recall": {
+      "DoS": 0.4781350008997592,
+      "DDoS": 0.0,
+      "Brute Force": 0.0,
+      "Web Attack": 5.30035335689046,
+      "Bot": 79.71606691808762,
+      "Port Scan": 69.84134088213575,
+      "Infiltration": 0.6920415224913495,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": {
+     "recall_avg": 8.666348219975035,
+     "false_alarms": 0.08520136395870119,
+     "recall": {
+      "DoS": 0.0008723101498741331,
+      "DDoS": 0.0,
+      "Brute Force": 0.0,
+      "Web Attack": 0.0,
+      "Bot": 19.881612919025198,
+      "Port Scan": 32.11560409067514,
+      "Infiltration": 0.0,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    }
+   },
+   "alarm_carried": {
+    "0.01": {
+     "recall_avg": 70.3323822401349,
+     "false_alarms": 11.270201165691386,
+     "recall": {
+      "DoS": 12.818778493199023,
+      "DDoS": 20.991340152227597,
+      "Brute Force": 100.0,
+      "Web Attack": 89.39929328621908,
+      "Bot": 100.0,
+      "Port Scan": 98.78488150916374,
+      "Infiltration": 68.5121107266436,
+      "Heartbleed": null
+     },
+     "level_set_on": "2017, the home network"
+    },
+    "0.001": {
+     "recall_avg": 60.53597866741458,
+     "false_alarms": 7.175143894846695,
+     "recall": {
+      "DoS": 1.6104889175727815,
+      "DDoS": 20.84746961935938,
+      "Brute Force": 87.82339140312324,
+      "Web Attack": 58.657243816254415,
+      "Bot": 99.9993003127602,
+      "Port Scan": 94.27797793541745,
+      "Infiltration": 6.228373702422145,
+      "Heartbleed": null
+     },
+     "level_set_on": "2017, the home network"
+    }
+   },
+   "source": "NIDS_Project/v2/results/phase6/final/r{0,1,2,3,4}.json, R17/GB"
+  },
+  "labels200_2018": {
+   "macro_f1": 78.68708549847975,
+   "recall": {
+    "DoS": 89.36980790367167,
+    "DDoS": 99.78066270518158,
+    "Brute Force": 100.0,
+    "Web Attack": 0.0,
+    "Bot": 99.69073824000671,
+    "Port Scan": 80.9262201535122,
+    "Infiltration": 0.6920415224913495,
+    "Heartbleed": null
+   },
+   "recall_avg": 78.29457150039538,
+   "false_alarms": 0.14571804263149435,
+   "flows": {
+    "Benign": 59659723.0,
+    "DoS": 1834210.0,
+    "DDoS": 1374148.0,
+    "Brute Force": 94197.0,
+    "Web Attack": 283.0,
+    "Bot": 142921.0,
+    "Port Scan": 89374.0,
+    "Infiltration": 289.0,
+    "Heartbleed": 0.0
+   },
+   "splits": 5,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 94.24950784574143,
+     "false_alarms": 0.9964998727446421,
+     "recall": {
+      "DoS": 99.9975411893949,
+      "DDoS": 99.81610423331358,
+      "Brute Force": 100.0,
+      "Web Attack": 72.43816254416961,
+      "Bot": 100.0,
+      "Port Scan": 93.24523910757043,
+      "Infiltration": 22.837370242214533,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": null
+   },
+   "source": "NIDS_Project/v2/results/phase6b/final/R17_R18_r{0,1,2,3,4}.json, GB/200/cluster"
+  },
+  "labels2000_2018": {
+   "macro_f1": 82.25783728687027,
+   "recall": {
+    "DoS": 99.82816404201257,
+    "DDoS": 99.85037190135262,
+    "Brute Force": 99.90551716084376,
+    "Web Attack": 0.35335689045936397,
+    "Bot": 99.25273402788953,
+    "Port Scan": 81.48231029158369,
+    "Infiltration": 0.6920415224913495,
+    "Heartbleed": null
+   },
+   "recall_avg": 80.1120757190236,
+   "false_alarms": 0.051656000342966885,
+   "flows": {
+    "Benign": 59659723.0,
+    "DoS": 1834210.0,
+    "DDoS": 1374148.0,
+    "Brute Force": 94197.0,
+    "Web Attack": 283.0,
+    "Bot": 142921.0,
+    "Port Scan": 89374.0,
+    "Infiltration": 289.0,
+    "Heartbleed": 0.0
+   },
+   "splits": 5,
+   "alarm": {
+    "0.01": {
+     "recall_avg": 98.07224268286319,
+     "false_alarms": 0.9742896146363487,
+     "recall": {
+      "DoS": 100.0,
+      "DDoS": 99.89113254176377,
+      "Brute Force": 100.0,
+      "Web Attack": 92.93286219081273,
+      "Bot": 100.0,
+      "Port Scan": 95.60946136460268,
+      "Infiltration": 33.21799307958477,
+      "Heartbleed": null
+     },
+     "level_set_on": "the tested network"
+    },
+    "0.001": null
+   },
+   "source": "NIDS_Project/v2/results/phase6b/final/R17_R18_r{0,1,2,3,4}.json, GB/2000/cluster"
+  }
+ },
+ "story": {
+  "v1": {
+   "accuracy": 99.84634182464454,
+   "macro_f1": 89.84276477601439,
+   "test_flows": 378112,
+   "right": 377531,
+   "wrong": 581,
+   "classes": 15,
+   "critical_caught": 5,
+   "critical_total": 6,
+   "worst_class": {
+    "name": "Web Attack - XSS",
+    "caught": 40,
+    "total": 98,
+    "recall": 40.816326530612244
+   },
+   "model": "Random Forest, 23 features",
+   "source": "NIDS_Project/data/stage_d/D5_test_evaluation_report.json"
+  },
+  "bot_labels": {
+   "server_flows_original": {
+    "called_benign": 973,
+    "called_bot": 1962
+   },
+   "server_flows_repaired": {
+    "called_bot": 736,
+    "called_bot_attempted": 4067,
+    "called_benign": 0
+   },
+   "day": "Friday 7 July 2017",
+   "bot_f1": {
+    "LR": {
+     "original": 55.11000000000001,
+     "repaired": 94.14
+    },
+    "DT": {
+     "original": 74.21,
+     "repaired": 95.82000000000001
+    },
+    "RF": {
+     "original": 79.45,
+     "repaired": 100.0
+    },
+    "GB": {
+     "original": 79.67999999999999,
+     "repaired": 99.53
+    }
+   },
+   "unseen_pc": {
+    "original": {
+     "RF": {
+      "caught": 1072,
+      "total": 1962
+     },
+     "GB": {
+      "caught": 1106,
+      "total": 1962
+     }
+    },
+    "repaired": {
+     "RF": {
+      "caught": 734,
+      "total": 736
+     },
+     "GB": {
+      "caught": 736,
+      "total": 736
+     }
+    }
+   },
+   "source": "Presentation/src/side_data.json; NIDS_Project/v2/results/phase5/analysis.json",
+   "attempted": {
+    "counted_as_normal": 4067,
+    "counted_as_bot": 736,
+    "all": 4803,
+    "source": "NIDS_Project/v2/results/phase2/audit_R17.json, labels"
+   }
+  },
+  "repair": {
+   "models": [
+    {
+     "model": "LR",
+     "original": 90.4846,
+     "repaired": 97.169,
+     "difference": 6.68,
+     "ci95": [
+      5.23,
+      8.14
+     ],
+     "verdict": "supported"
+    },
+    {
+     "model": "DT",
+     "original": 95.2538,
+     "repaired": 96.21105,
+     "difference": 0.96,
+     "ci95": [
+      -1.85,
+      3.77
+     ],
+     "verdict": "inconclusive"
+    },
+    {
+     "model": "RF",
+     "original": 96.59868,
+     "repaired": 98.85323,
+     "difference": 2.25,
+     "ci95": [
+      1.12,
+      3.38
+     ],
+     "verdict": "supported"
+    },
+    {
+     "model": "GB",
+     "original": 96.68825,
+     "repaired": 98.79861,
+     "difference": 2.11,
+     "ci95": [
+      0.86,
+      3.36
+     ],
+     "verdict": "supported"
+    }
+   ],
+   "flows": {
+    "original_2017": {
+     "Benign": 2273097,
+     "DoS": 252661,
+     "DDoS": 128027,
+     "Brute Force": 13835,
+     "Web Attack": 2180,
+     "Bot": 1966,
+     "Port Scan": 158930,
+     "Infiltration": 36,
+     "Heartbleed": 11
+    },
+    "repaired_2017": {
+     "Benign": 1594545,
+     "DoS": 171634,
+     "DDoS": 95144,
+     "Brute Force": 6933,
+     "Web Attack": 104,
+     "Bot": 736,
+     "Port Scan": 230833,
+     "Infiltration": 36,
+     "Heartbleed": 11
+    },
+    "repaired_2018": {
+     "Benign": 59659723,
+     "DoS": 1834210,
+     "DDoS": 1374148,
+     "Brute Force": 94197,
+     "Web Attack": 283,
+     "Bot": 142921,
+     "Port Scan": 89374,
+     "Infiltration": 289,
+     "Heartbleed": 0
+    }
+   },
+   "without_bot": {
+    "LR": 1.29,
+    "DT": -2.49,
+    "RF": -0.79,
+    "GB": -0.84
+   },
+   "old_model_on_repaired": {
+    "LR": 19.41014,
+    "DT": 61.28,
+    "RF": 73.12344,
+    "GB": 79.09914
+   },
+   "splits_gb": {
+    "original": {
+     "random": 96.69404,
+     "whole_conversations": 96.68825,
+     "later_traffic": 92.05111
+    },
+    "repaired": {
+     "random": 99.07215,
+     "whole_conversations": 98.79861,
+     "later_traffic": 98.93727
+    }
+   },
+   "source": "NIDS_Project/v2/results/phase5/analysis.json; NIDS_Project/v2/results/phase6/analysis.json",
+   "supported": {
+    "models": 3,
+    "tested": 4,
+    "source": "NIDS_Project/v2/results/phase5/analysis.json, T1"
+   }
+  },
+  "transfer": {
+   "scores": {
+    "2017_on_2017": {
+     "LR": 97.169,
+     "DT": 96.21105,
+     "RF": 98.85323,
+     "GB": 98.79861
+    },
+    "2017_on_2018": {
+     "LR": 22.92763,
+     "DT": 35.51144,
+     "RF": 32.63406,
+     "GB": 28.34547
+    },
+    "2018_on_2018": {
+     "LR": 88.00524,
+     "DT": 90.22318,
+     "RF": 97.54184,
+     "GB": 95.85823
+    },
+    "2018_on_2017": {
+     "LR": 50.01358,
+     "DT": 41.02722,
+     "RF": 25.55143,
+     "GB": 52.74522
+    }
+   },
+   "loss": [
+    {
+     "tested_on": 2018,
+     "model": "LR",
+     "points": 65.1,
+     "ci95": [
+      54.6,
+      75.6
+     ],
+     "verdict": "supported"
+    },
+    {
+     "tested_on": 2017,
+     "model": "LR",
+     "points": 47.2,
+     "ci95": [
+      41.6,
+      52.7
+     ],
+     "verdict": "supported"
+    },
+    {
+     "tested_on": 2018,
+     "model": "DT",
+     "points": 54.7,
+     "ci95": [
+      51.3,
+      58.1
+     ],
+     "verdict": "supported"
+    },
+    {
+     "tested_on": 2017,
+     "model": "DT",
+     "points": 55.2,
+     "ci95": [
+      30.9,
+      79.5
+     ],
+     "verdict": "supported"
+    },
+    {
+     "tested_on": 2018,
+     "model": "RF",
+     "points": 64.9,
+     "ci95": [
+      36.0,
+      93.9
+     ],
+     "verdict": "supported"
+    },
+    {
+     "tested_on": 2017,
+     "model": "RF",
+     "points": 73.3,
+     "ci95": [
+      60.9,
+      85.7
+     ],
+     "verdict": "supported"
+    },
+    {
+     "tested_on": 2018,
+     "model": "GB",
+     "points": 67.5,
+     "ci95": [
+      55.1,
+      79.9
+     ],
+     "verdict": "supported"
+    },
+    {
+     "tested_on": 2017,
+     "model": "GB",
+     "points": 46.1,
+     "ci95": [
+      23.7,
+      68.4
+     ],
+     "verdict": "supported"
+    }
+   ],
+   "gb_each_split": {
+    "2017": [
+     98.63,
+     98.45,
+     99.51,
+     98.49,
+     98.87
+    ],
+    "2018": [
+     14.799999999999999,
+     29.099999999999998,
+     31.490000000000002,
+     29.18,
+     32.440000000000005
+    ]
+   },
+   "typical_flow": {
+    "DoS Hulk": {
+     "reply_bytes_2017": 11595.0,
+     "reply_bytes_2018": 935.0
+    }
+   },
+   "slowed_5x_at_home": {
+    "RF": {
+     "normal_speed": 98.85323,
+     "slowed": 97.23454
+    },
+    "GB": {
+     "normal_speed": 98.79861,
+     "slowed": 95.735
+    }
+   },
+   "source": "NIDS_Project/v2/results/phase6/analysis.json; Presentation/src/side_data.json",
+   "size_swap": {
+    "model": "GB",
+    "demo": {
+     "hulk_2018": 0.0,
+     "hulk_2018_with_2017_reply_sizes": 86.1,
+     "hulk_2018_with_2017_times": 0.0,
+     "model_without_reply_sizes": {
+      "hulk_2017": 100.0,
+      "hulk_2018": 0.0,
+      "normal_2018_flagged": 3.4
+     }
+    },
+    "each_split_run": [
+     {
+      "hulk_2018": 0.0,
+      "hulk_2018_with_2017_reply_sizes": 86.1,
+      "hulk_2018_with_2017_times": 0.0,
+      "model_without_reply_sizes": {
+       "hulk_2017": 100.0,
+       "hulk_2018": 0.0,
+       "normal_2018_flagged": 3.4
+      }
+     },
+     {
+      "hulk_2018": 0.0,
+      "hulk_2018_with_2017_reply_sizes": 40.9,
+      "hulk_2018_with_2017_times": 0.0,
+      "model_without_reply_sizes": {
+       "hulk_2017": 100.0,
+       "hulk_2018": 0.0,
+       "normal_2018_flagged": 2.9
+      }
+     },
+     {
+      "hulk_2018": 0.0,
+      "hulk_2018_with_2017_reply_sizes": 52.1,
+      "hulk_2018_with_2017_times": 0.0,
+      "model_without_reply_sizes": {
+       "hulk_2017": 100.0,
+       "hulk_2018": 0.0,
+       "normal_2018_flagged": 3.1
+      }
+     }
+    ],
+    "splits_run": [
+     0,
+     1,
+     2
+    ],
+    "all5": null,
+    "note": "% of 5,000 DoS Hulk flows flagged, validation rows; only splits 0, 1 and 2 were run",
+    "source": "Presentation/src/side_swap.json"
+   },
+   "without_size_features": {
+    "model": "GB",
+    "tested_on": 2017,
+    "demo": {
+     "all_features": 98.62528270713106,
+     "without_sizes": 98.45030543557145
+    },
+    "all5": {
+     "all_features": 98.79861040866004,
+     "without_sizes": 98.6729929843215
+    },
+    "on_2018": null,
+    "note": "macro-F1 at home. The 2018 score without any size feature was never measured",
+    "source": "NIDS_Project/v2/results/phase5/final/R17_P3_r0.json; NIDS_Project/v2/results/phase5/analysis.json"
+   }
+  },
+  "tools_unseen": {
+   "tools": [
+    {
+     "tool": "dos hulk",
+     "flows": 158468,
+     "gb_normal": 44.1,
+     "gb_at_1pct": 100.0,
+     "rf_normal": 24.4,
+     "rf_at_1pct": 100.0
+    },
+    {
+     "tool": "dos goldeneye",
+     "flows": 7567,
+     "gb_normal": 77.4,
+     "gb_at_1pct": 99.9,
+     "rf_normal": 67.0,
+     "rf_at_1pct": 99.7
+    },
+    {
+     "tool": "dos slowhttptest",
+     "flows": 1740,
+     "gb_normal": 93.9,
+     "gb_at_1pct": 100.0,
+     "rf_normal": 79.7,
+     "rf_at_1pct": 100.0
+    },
+    {
+     "tool": "dos slowloris",
+     "flows": 3859,
+     "gb_normal": 54.9,
+     "gb_at_1pct": 100.0,
+     "rf_normal": 46.1,
+     "rf_at_1pct": 100.0
+    },
+    {
+     "tool": "ftp patator",
+     "flows": 3972,
+     "gb_normal": 0.3,
+     "gb_at_1pct": 100.0,
+     "rf_normal": 0.0,
+     "rf_at_1pct": 100.0
+    },
+    {
+     "tool": "ssh patator",
+     "flows": 2961,
+     "gb_normal": 0.0,
+     "gb_at_1pct": 0.3,
+     "rf_normal": 0.0,
+     "rf_at_1pct": 99.7
+    }
+   ],
+   "source": "NIDS_Project/v2/results/phase5/analysis.json"
+  },
+  "labels_curve": {
+   "labels": [
+    0,
+    200,
+    2000,
+    10000
+   ],
+   "random": {
+    "RF": [
+     32.63406,
+     69.55195,
+     85.74009,
+     91.73153
+    ],
+    "GB": [
+     28.34547,
+     68.71115,
+     80.06725,
+     88.40104
+    ]
+   },
+   "without_old_data": {
+    "RF": [
+     null,
+     57.78182,
+     77.08606,
+     87.95063
+    ],
+    "GB": [
+     null,
+     52.62957,
+     74.64159,
+     86.25167
+    ]
+   },
+   "smart": {
+    "RF": [
+     32.63406,
+     78.58652577894748,
+     85.67847605625573,
+     null
+    ],
+    "GB": [
+     28.34547,
+     78.68708549847975,
+     82.25783728687027,
+     null
+    ]
+   },
+   "smart_against_random": [
+    {
+     "model": "RF",
+     "labels": 200,
+     "points": 12.8,
+     "ci95": [
+      -18.8,
+      44.4
+     ]
+    },
+    {
+     "model": "RF",
+     "labels": 2000,
+     "points": 1.6,
+     "ci95": [
+      -4.9,
+      8.2
+     ]
+    },
+    {
+     "model": "GB",
+     "labels": 200,
+     "points": 9.8,
+     "ci95": [
+      -13.6,
+      33.2
+     ]
+    },
+    {
+     "model": "GB",
+     "labels": 2000,
+     "points": 2.3,
+     "ci95": [
+      -0.4,
+      5.1
+     ]
+    }
+   ],
+   "trained_on_2018": {
+    "RF": 97.54184,
+    "GB": 95.85823
+   },
+   "source": "NIDS_Project/v2/results/phase6/analysis.json; NIDS_Project/v2/results/phase6b/analysis.json"
+  },
+  "alarm_cost": {
+   "attack_rates": [
+    1e-05,
+    0.0001,
+    0.001,
+    0.01
+   ],
+   "flows_per_day": 10000000,
+   "unit": "cost per million flows; one false alarm costs 1",
+   "settings": {
+    "normal": {
+     "false_alarms": 0.007462943974613448,
+     "recall_avg": 98.69625488245485,
+     "cost": [
+      115.5,
+      483.1,
+      4159.8,
+      40925.9
+     ],
+     "alerts_per_day": [
+      845,
+      1733,
+      10615,
+      99435
+     ],
+     "real_share": [
+      11.68026253309925,
+      56.945108384241614,
+      92.97658114913672,
+      99.25697107458569
+     ]
+    },
+    "0.001": {
+     "false_alarms": 0.0958894230015459,
+     "recall_avg": 99.67477274510776,
+     "cost": [
+      969.1,
+      1061.0,
+      1979.8,
+      11168.1
+     ],
+     "alerts_per_day": [
+      9689,
+      10585,
+      19547,
+      109168
+     ],
+     "real_share": [
+      1.0287924323796522,
+      9.416845027911425,
+      50.992805237729165,
+      91.30416601865772
+     ]
+    },
+    "0.01": {
+     "false_alarms": 1.0250573047483764,
+     "recall_avg": 99.99942238183736,
+     "cost": [
+      10250.5,
+      10249.6,
+      10240.5,
+      10149.9
+     ],
+     "alerts_per_day": [
+      102605,
+      103495,
+      112403,
+      201480
+     ],
+     "real_share": [
+      0.0974608547803513,
+      0.9662202451526707,
+      8.896495095851243,
+      49.632407661860036
+     ]
+    }
+   },
+   "no_detector": [
+    7431.4,
+    74313.5,
+    743135.3,
+    7431352.5
+   ],
+   "miss_cost": {
+    "Benign": 0.0,
+    "DoS": 316.22776601683796,
+    "DDoS": 316.22776601683796,
+    "Brute Force": 316.22776601683796,
+    "Web Attack": 316.22776601683796,
+    "Bot": 3162.2776601683795,
+    "Port Scan": 31.622776601683796,
+    "Infiltration": 31622.776601683796,
+    "Heartbleed": 3162.2776601683795
+   },
+   "status": "PROVISIONAL: bands for Brute Force, Bot and Heartbleed are not approved by the guide",
+   "source": "NIDS_Project/v2/results/phase7/analysis.json; NIDS_Project/v2/configs/severity.json",
+   "cheapest": [
+    "normal",
+    "normal",
+    "0.001",
+    "0.01"
+   ]
+  },
+  "verdicts": [
+   {
+    "id": "T1",
+    "question": "Does repairing the data change the score?",
+    "verdict": "supported",
+    "counts": {
+     "supported": 3,
+     "negligible": 0,
+     "inconclusive": 1
+    },
+    "comparisons": 4,
+    "effect_min": 0.9572523323350457,
+    "effect_max": 6.684406324013381,
+    "unit": "points",
+    "margin": 0.5,
+    "source": "NIDS_Project/v2/results/phase5/analysis.json"
+   },
+   {
+    "id": "T2a",
+    "question": "Does a random split make scores too high?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 1,
+     "inconclusive": 7
+    },
+    "comparisons": 8,
+    "effect_min": -0.15267756612726835,
+    "effect_max": 1.3981088655535934,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase5/analysis.json"
+   },
+   {
+    "id": "T2b",
+    "question": "Is that effect larger on the original data?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 0,
+     "inconclusive": 4
+    },
+    "comparisons": 4,
+    "effect_min": -1.1311691335002094,
+    "effect_max": -0.2134087208996438,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase5/analysis.json"
+   },
+   {
+    "id": "T2c",
+    "question": "Do other ways of splitting change the score?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 1,
+     "negligible": 2,
+     "inconclusive": 21
+    },
+    "comparisons": 24,
+    "effect_min": -0.7332513285347564,
+    "effect_max": 8.30571969780297,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase5/analysis.json"
+   },
+   {
+    "id": "T3",
+    "question": "Does repair change which features are chosen?",
+    "verdict": "supported",
+    "counts": {
+     "supported": 6,
+     "negligible": 0,
+     "inconclusive": 3
+    },
+    "comparisons": 9,
+    "effect_min": 0.03932858562889527,
+    "effect_max": 0.651693404634581,
+    "unit": "overlap of two feature lists, 0 to 1",
+    "margin": 0.1,
+    "source": "NIDS_Project/v2/results/phase4/analysis.json"
+   },
+   {
+    "id": "T4",
+    "question": "Does the genetic algorithm beat Information Gain on unseen data?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 0,
+     "inconclusive": 2
+    },
+    "comparisons": 2,
+    "effect_min": 0.6206,
+    "effect_max": 1.869599999999998,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase4/analysis.json"
+   },
+   {
+    "id": "T5",
+    "question": "Does repair change how well tricks for rare attacks work?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 0,
+     "inconclusive": 12
+    },
+    "comparisons": 12,
+    "effect_min": -1.0121093547768911,
+    "effect_max": 6.6804300296286705,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase5/analysis.json"
+   },
+   {
+    "id": "T6",
+    "question": "Does the price of mistakes change which model is best?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 0,
+     "inconclusive": 1
+    },
+    "comparisons": 1,
+    "effect_min": 30.833333333333336,
+    "effect_max": 30.833333333333336,
+    "unit": "% of model pairs that change order",
+    "margin": 10,
+    "source": "NIDS_Project/v2/results/phase7/analysis.json"
+   },
+   {
+    "id": "T7a",
+    "question": "Is performance lost on another network?",
+    "verdict": "supported",
+    "counts": {
+     "supported": 8,
+     "negligible": 0,
+     "inconclusive": 0
+    },
+    "comparisons": 8,
+    "effect_min": 46.05339048439882,
+    "effect_max": 73.301805550818,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase6/analysis.json"
+   },
+   {
+    "id": "T7b",
+    "question": "Does repaired training data travel better?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 0,
+     "inconclusive": 4
+    },
+    "comparisons": 4,
+    "effect_min": 2.769092585699756,
+    "effect_max": 18.508058365436547,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase6/analysis.json"
+   },
+   {
+    "id": "T7c",
+    "question": "Does removing port and window features help?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 0,
+     "inconclusive": 4
+    },
+    "comparisons": 4,
+    "effect_min": -23.586813171937482,
+    "effect_max": -2.380601017837203,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase6/analysis.json"
+   },
+   {
+    "id": "T7d",
+    "question": "Do old data help beside a few new labels?",
+    "verdict": "inconclusive",
+    "counts": {
+     "supported": 0,
+     "negligible": 0,
+     "inconclusive": 9
+    },
+    "comparisons": 9,
+    "effect_min": 0.23787561206326524,
+    "effect_max": 20.95214654963095,
+    "unit": "points",
+    "margin": 1,
+    "source": "NIDS_Project/v2/results/phase6/analysis.json"
+   }
+  ]
+ }
+}

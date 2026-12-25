@@ -1,0 +1,145 @@
+{
+ "candidates": 50000,
+ "picked": {
+  "labels200": [
+   189,
+   3,
+   5,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "labels2000": [
+   1899,
+   52,
+   37,
+   3,
+   0,
+   3,
+   4,
+   0,
+   0
+  ]
+ },
+ "missing": {
+  "labels200": [
+   "Web Attack",
+   "Infiltration",
+   "Heartbleed"
+  ],
+  "labels2000": [
+   "Web Attack",
+   "Infiltration",
+   "Heartbleed"
+  ]
+ },
+ "quiz": [
+  {
+   "facts": {
+    "Port": 22,
+    "Duration (s)": 0.388,
+    "Packets sent": 22,
+    "Packets received": 23,
+    "Bytes sent": 1960,
+    "Bytes received": 2665,
+    "Packets per second": 116.0
+   },
+   "group_size": 145,
+   "family": 3
+  },
+  {
+   "facts": {
+    "Port": 3389,
+    "Duration (s)": 3.474,
+    "Packets sent": 10,
+    "Packets received": 7,
+    "Bytes sent": 1144,
+    "Bytes received": 1581,
+    "Packets per second": 4.893
+   },
+   "group_size": 300,
+   "family": 0
+  },
+  {
+   "facts": {
+    "Port": 443,
+    "Duration (s)": 4.777,
+    "Packets sent": 7,
+    "Packets received": 7,
+    "Bytes sent": 1742,
+    "Bytes received": 3385,
+    "Packets per second": 2.931
+   },
+   "group_size": 43,
+   "family": 0
+  },
+  {
+   "facts": {
+    "Port": 80,
+    "Duration (s)": 0.003275,
+    "Packets sent": 5,
+    "Packets received": 5,
+    "Bytes sent": 291,
+    "Bytes received": 935,
+    "Packets per second": 3053.0
+   },
+   "group_size": 200,
+   "family": 2
+  },
+  {
+   "facts": {
+    "Port": 80,
+    "Duration (s)": 0.1461,
+    "Packets sent": 5,
+    "Packets received": 5,
+    "Bytes sent": 344,
+    "Bytes received": 935,
+    "Packets per second": 68.45
+   },
+   "group_size": 558,
+   "family": 1
+  },
+  {
+   "facts": {
+    "Port": 135,
+    "Duration (s)": 21.02,
+    "Packets sent": 2,
+    "Packets received": 5,
+    "Bytes sent": 0,
+    "Bytes received": 0,
+    "Packets per second": 0.333
+   },
+   "group_size": 64,
+   "family": 6
+  },
+  {
+   "facts": {
+    "Port": 443,
+    "Duration (s)": 0.01318,
+    "Packets sent": 4,
+    "Packets received": 1,
+    "Bytes sent": 77,
+    "Bytes received": 0,
+    "Packets per second": 379.4
+   },
+   "group_size": 89,
+   "family": 0
+  },
+  {
+   "facts": {
+    "Port": 80,
+    "Duration (s)": 60.01,
+    "Packets sent": 6,
+    "Packets received": 5,
+    "Bytes sent": 97,
+    "Bytes received": 231,
+    "Packets per second": 0.1833
+   },
+   "group_size": 296,
+   "family": 0
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>How we got here: the research behind the detector</title>
+<meta name="description" content="What our first intrusion detector got wrong, what we rebuilt, and which of our twelve questions we could answer.">
+<meta property="og:title" content="How we got here: the research behind the detector">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f9f9f7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/recorder.css">
+<link rel="stylesheet" href="css/sections.css">
+<noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+<script type="module" src="js/ui/research.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+
+<header class="top">
+  <a class="mark" href="./">
+    <svg viewBox="0 0 36 20" aria-hidden="true"><path class="a" d="M1 6h8l2-4 3 8 3-8 2 4h16"/><path class="b" d="M1 16h34"/></svg>
+    Intrusion detector, a research project
+  </a>
+  <button class="menu btn compact" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="./#recorder">Demo</a></li>
+      <li><a href="./#run">Try it yourself</a></li>
+      <li><a href="./#limits">What it cannot do</a></li>
+      <li><a href="research.html" aria-current="page">Research</a></li>
+      <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/tree/main/NIDS_Project/v2">Code</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="noscript">This page needs JavaScript for its charts and measured numbers.</p></noscript>
+  <section class="part first" aria-labelledby="title">
+    <h1 id="title">How we got here</h1>
+    <p class="intro">The <a href="./">demo</a> shows the result. This page tells how we reached it, and what we could not find out.</p>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>Our first detector was right <span data-n="story/v1/accuracy" data-f="p2"></span> of the time</h3>
+        <p>That sounds finished. But most traffic is normal, so a detector can be right almost always and still do badly on rare attacks.</p>
+        <p>One kind of web attack, a script hidden in a page, shows it. The first detector named <span data-n="story/v1/worst_class/caught" data-f="i"></span> of <span data-n="story/v1/worst_class/total" data-f="i"></span> correctly. It took most of the others for a different web attack, so an alarm would still have come.</p>
+        <p>Since then we use a stricter score. It averages over the kinds of traffic, so a rare attack counts as much as a common one. Researchers call it macro-F1. All scores below are of this kind.</p>
+      </div>
+      <figure class="fig" id="fig-missed"><figcaption>Every stroke is one such attack. Tall and red: named correctly.</figcaption></figure>
+    </div>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>We checked our own work and found seven problems</h3>
+        <p>We froze the first version and built a second one. Each problem got its own experiment. The detector in the demo is from the second version.</p>
+      </div>
+      <div class="sheet">
+        <table class="problems">
+          <thead><tr><th scope="col">What was wrong</th><th scope="col">Why it matters</th><th scope="col">What we did</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">We cleaned the data but did not repair it</th><td>Wrong records and wrong answers stay in</td><td>Ran the main experiments on original and repaired data</td></tr>
+            <tr><th scope="row">Nearly identical flows were used for training and for testing</th><td>The test can reward memory</td><td>Tried seven ways of dividing the data</td></tr>
+            <tr><th scope="row">We chose the measurements and judged that choice on the same data</th><td>The choice looked better than it was</td><td>Judged it on unseen data, against random choices</td></tr>
+            <tr><th scope="row">We tested once, with a handful of rare attacks</th><td>Skill and luck look the same</td><td>Five test rounds, with ranges of uncertainty</td></tr>
+            <tr><th scope="row">The simplest model got badly prepared data</th><td>The comparison was not fair</td><td>Prepared its data properly</td></tr>
+            <tr><th scope="row">The cost of mistakes was one guess, for one model</th><td>It could not show whether cost changes the choice</td><td>Ranges of prices, four models</td></tr>
+            <tr><th scope="row">We tested on one network only</th><td>It says nothing about the next one</td><td>Added a second network, in both directions</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>The dataset contradicted itself</h3>
+        <p>Infected computers called the attackers' server all day. The original files call this an attack until lunchtime and normal traffic after it. No detector can get both right.</p>
+        <p>The repaired files mark <span data-n="story/bot_labels/attempted/counted_as_normal" data-f="i"></span> of <span data-n="story/bot_labels/attempted/all" data-f="i"></span> such calls as "attempted", because the attack got no result. We count those as normal, as the authors of the repair advise.</p>
+        <p>With repaired data, the score of <span data-n="derived/repaired/better" data-f="w"></span> of our <span data-n="derived/repaired/models" data-f="w"></span> models rose clearly. The one in the demo went from <span data-n="story/repair/models/3/original"></span> to <span data-n="story/repair/models/3/repaired"></span>. Leave infected computers out and most of the gain is gone. The right answers got better. We cannot say the detector did.</p>
+      </div>
+      <figure class="fig" id="fig-labels"><figcaption>Connections from infected computers to the attackers' own server on Friday 7 July 2017, as marked in the original files.</figcaption></figure>
+    </div>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>On the new network, every model collapsed</h3>
+        <p>We tried four kinds of model. All of them lost most of their score. In the other direction, from the new network to the home network, they lost between <span data-n="derived/loss_on_2017/min" data-f="i"></span> and <span data-n="derived/loss_on_2017/max" data-f="i"></span> points.</p>
+        <p>The best score at home did not tell us which model would do best away. The demo uses gradient boosting, the dark line. The circles beside it are its five test rounds. The demo plays the lowest one, at <span data-n="demo/home_2018/macro_f1"></span>. Together they score <span data-n="all5/home_2018/macro_f1"></span>.</p>
+        <p>The demo shows one reason: <a href="./#why">the size of a web page</a>.</p>
+      </div>
+      <figure class="fig" id="fig-collapse"><figcaption>Score of four models trained on the home network.</figcaption></figure>
+    </div>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>A few examples bring most of it back</h3>
+        <p>With 200 examples from the new network, each with the right answer, the score returns to <span data-n="all5/labels200_2018/macro_f1"></span>. With 2,000 it reaches <span data-n="all5/labels2000_2018/macro_f1"></span>.</p>
+        <p>It seems to matter which flows are chosen. One flow from each group of look-alikes scored higher on average than flows picked at random. But the ranges of uncertainty all include zero, so this is promising, not proven.</p>
+        <p>We had already seen the results on the new network when we designed this step. A firm claim needs a third network.</p>
+      </div>
+      <figure class="fig" id="fig-curve"><figcaption>Score on the new network over all five test rounds. The steps between the numbers of examples are not to scale.</figcaption></figure>
+    </div>
+
+    <div class="cols" id="questions">
+      <div class="prose">
+        <h3>We planned <span data-n="derived/questions/all" data-f="w"></span> questions and could answer <span data-n="derived/questions/answered" data-f="w"></span></h3>
+        <p>"Cannot say" means that our data cannot decide. It does not mean no.</p>
+        <p>One surprise: we expected that dividing the data at random makes scores look too good. Our data could not show that.</p>
+        <p class="small">The rule for each comparison was fixed before its test. For the price question, the error counts were already known. A row says yes if more than half its comparisons do.</p>
+      </div>
+      <div class="sheet">
+        <table id="verdicts">
+          <thead><tr><th scope="col">Question</th><th scope="col">Answer</th><th scope="col" class="n">Comparisons that say yes</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cols" id="reports">
+      <div class="prose">
+        <h3>The full reports</h3>
+        <p>Every number on this site comes from a saved result. The reports explain how each was measured. They are written for readers who know the field.</p>
+      </div>
+      <div class="sheet">
+        <ul class="reports">
+          <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/blob/main/NIDS_Project/v2/reports/Phase2_Data_Audit.md">Data audit</a><span>What was wrong in the datasets</span></li>
+          <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/blob/main/NIDS_Project/v2/reports/Phase3_Splits_Report.md">Dividing the data</a><span>Seven ways to separate training from testing</span></li>
+          <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/blob/main/NIDS_Project/v2/reports/Phase4_Feature_Selection_Report.md">Choosing measurements</a><span>Which measurements of a flow matter</span></li>
+          <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/blob/main/NIDS_Project/v2/reports/Phase5_Main_Experiment_Report.md">Main experiment</a><span>Four models, original against repaired data</span></li>
+          <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/blob/main/NIDS_Project/v2/reports/Phase6_Cross_Dataset_Report.md">The new network</a><span>Why the scores collapse</span></li>
+          <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/blob/main/NIDS_Project/v2/reports/Phase6B_Adaptation_Report.md">Teaching it again</a><span>What a few examples bring back</span></li>
+          <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/blob/main/NIDS_Project/v2/reports/Phase7_Severity_Report.md">Cost of mistakes</a><span>When a false alarm costs more than a miss</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="end" id="about">
+  <div class="who">
+    <h2>About this project</h2>
+    <p>Research by a team at Pimpri Chinchwad College of Engineering, Pune. Our survey paper has been submitted to a journal and is not published yet.</p>
+    <div class="go">
+      <a class="btn main" href="./">Watch the demo</a>
+      <a class="btn" href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/tree/main/NIDS_Project/v2">Read the code</a>
+    </div>
+  </div>
+  <div class="credits small">
+    <p>Home network: <a href="https://www.unb.ca/cic/datasets/ids-2017.html">CICIDS2017</a>, by the Canadian Institute for Cybersecurity. New network: <a href="https://registry.opendata.aws/cse-cic-ids2018">CSE-CIC-IDS2018</a>, by the same institute and the Communications Security Establishment (CSE). We used the <a href="https://intrusion-detection.distrinet-research.be/CNS2022/Dataset_Download.html">repaired versions</a> by Engelen, Rimmer, Joosen and Liu et al.</p>
+    <p>Dataset paper: Sharafaldin, Lashkari and Ghorbani, "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization", ICISSP 2018.</p>
+    <p>Type: <a href="fonts/OFL-Archivo.txt">Archivo</a> and <a href="fonts/OFL-IBMPlexMono.txt">IBM Plex Mono</a>, under the SIL Open Font License.</p>
+    <p>No cookies, no trackers, no requests to other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

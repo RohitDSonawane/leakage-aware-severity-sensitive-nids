@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>An intrusion detector, moved to a new network</title>
+<meta name="description" content="Watch a trained network intrusion detector work, fail on a new network and recover, in your own browser. A research project.">
+<meta property="og:title" content="We built an intrusion detector. Then we moved it.">
+<meta property="og:description" content="Recorded traffic, real detection, running in your browser.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f9f9f7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/recorder.css">
+<link rel="stylesheet" href="css/sections.css">
+<noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+<link rel="modulepreload" href="js/ui/alerts.js">
+<link rel="modulepreload" href="js/ui/bind.js">
+<link rel="modulepreload" href="js/ui/charts.js">
+<link rel="modulepreload" href="js/ui/dom.js">
+<link rel="modulepreload" href="js/ui/figure.js">
+<link rel="modulepreload" href="js/ui/header.js">
+<link rel="modulepreload" href="js/ui/format.js">
+<link rel="modulepreload" href="js/ui/lab.js">
+<link rel="modulepreload" href="js/ui/quiz.js">
+<link rel="modulepreload" href="js/ui/recorder.js">
+<link rel="modulepreload" href="js/ui/run.js">
+<link rel="modulepreload" href="js/ui/scenes.js">
+<link rel="modulepreload" href="js/ui/strip.js">
+<link rel="modulepreload" href="js/engine/index.js">
+<link rel="modulepreload" href="js/engine/files.js">
+<link rel="modulepreload" href="js/engine/model.js">
+<link rel="modulepreload" href="js/engine/reel.js">
+<link rel="modulepreload" href="js/engine/detector.js">
+<link rel="modulepreload" href="js/engine/grouping.js">
+<link rel="modulepreload" href="js/engine/player.js">
+<link rel="modulepreload" href="js/engine/whatif.js">
+<link rel="preload" href="data/manifest.json" as="fetch" crossorigin>
+<link rel="preload" href="data/results.json" as="fetch" crossorigin>
+<link rel="preload" href="data/setup.json" as="fetch" crossorigin>
+<script type="module" src="js/ui/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#recorder">Skip to the recorder</a>
+
+<header class="top">
+  <a class="mark" href="#top">
+    <svg viewBox="0 0 36 20" aria-hidden="true"><path class="a" d="M1 6h8l2-4 3 8 3-8 2 4h16"/><path class="b" d="M1 16h34"/></svg>
+    Intrusion detector, a research project
+  </a>
+  <button class="menu btn compact" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="#recorder">Demo</a></li>
+      <li><a href="#run">Try it yourself</a></li>
+      <li><a href="#limits">What it cannot do</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/tree/main/NIDS_Project/v2">Code</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <noscript><p class="noscript">This page needs JavaScript for the recorder and the measured numbers. In short: at home the detector scores 99%, and on a second network it misses most attacks.</p></noscript>
+  <section class="lead" id="top" aria-labelledby="headline">
+    <h1 id="headline"><span>We built a detector that scores <b class="num" data-n="all5/home_2017/macro_f1" data-f="p0">99%</b>.</span> <span>Then we moved it.</span></h1>
+    <div>
+      <p>An intrusion detector watches the traffic between computers and raises an alarm when something looks like an attack. The one below is running now, in your browser, on recorded traffic. It judges one connection at a time. We call that a flow.</p>
+      <div class="lead-go"><button class="btn main" id="move" type="button">Move it to a new network</button></div>
+    </div>
+  </section>
+
+  <section class="recorder" id="recorder" tabindex="-1" aria-label="The recorder">
+    <div class="rec-head">
+      <nav class="steps" aria-label="Guided visit">
+        <button type="button" data-scene="works" aria-current="step">It works</button>
+        <button type="button" data-scene="breaks">It breaks</button>
+        <button type="button" data-scene="why">Why</button>
+        <button type="button" data-scene="teach">You teach it</button>
+        <button type="button" data-scene="recover">It recovers</button>
+        <button type="button" data-scene="explore">Explore</button>
+      </nav>
+      <p>Recorded traffic, real detection, running in your browser</p>
+    </div>
+
+    <div class="strip">
+      <canvas role="img" aria-label="Chart recorder with two pens"></canvas>
+      <p class="waiting" id="waiting" role="status" hidden>Waiting for more of the recording</p>
+      <div class="cover"><div><p role="status">Loading the detector and the recording of its home network</p><div class="bar" aria-hidden="true"><i></i></div></div></div>
+    </div>
+
+    <div class="reading">
+      <p class="say" id="say" aria-hidden="true">The pens start as soon as the recording has arrived.</p>
+      <p class="sr-only" id="spoken" aria-live="polite"></p>
+      <div class="play" role="group" aria-label="Playback">
+        <button class="btn compact" id="play" type="button" disabled>Play</button>
+        <button class="btn compact" id="again" type="button" disabled>Restart</button>
+        <button class="btn compact" id="to-end" type="button" disabled>Skip to the end</button>
+      </div>
+    </div>
+
+    <div class="settings" role="group" aria-label="Recorder settings">
+      <label for="network">Network <select id="network">
+        <option value="net2017">Home network (2017)</option>
+        <option value="net2018">New network (2018)</option>
+      </select></label>
+      <label for="pace">Speed <select id="pace">
+        <option value="slow">Slow</option>
+        <option value="normal" selected>Medium</option>
+        <option value="fast">Fast</option>
+      </select></label>
+      <label for="model" class="long">Detector <select id="model">
+        <option value="home">Trained at home</option>
+        <option value="labels200">Taught with 200 examples</option>
+        <option value="labels2000">Taught with 2,000 examples</option>
+      </select></label>
+      <label for="level" class="long">Alarm level <select id="level">
+        <option value="normal">Standard</option>
+        <option value="0.001">Aimed at 0.1% false alarms</option>
+        <option value="0.01">Aimed at 1% false alarms</option>
+      </select></label>
+    </div>
+
+    <div class="bench">
+      <div class="guide">
+        <div id="guide-text">
+          <h2>At home, it works</h2>
+          <p>The dark line shows attacks that happened. The red line shows the ones the detector noticed.</p>
+        </div>
+        <div id="kinds-box">
+          <table class="kinds" id="kinds">
+            <caption>Attack flows by kind, so far</caption>
+            <thead><tr><th scope="col">Kind</th><th scope="col" class="n">Passed</th><th scope="col" class="n">Noticed</th><th aria-hidden="true"></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="quiz" id="quiz" hidden></div>
+
+      <div class="reasons" id="reasons" hidden>
+        <figure class="fig" id="fig-replies"><figcaption>What the attacked web server typically sent back in one flow of the same attack tool, drawn to scale.</figcaption></figure>
+        <figure class="fig" id="fig-swap"><figcaption>Share of this tool's attacks on the new network that the detector notices. We changed only the reply sizes. Three test rounds were tried.</figcaption></figure>
+      </div>
+
+      <div class="alerts" id="alerts">
+        <h3>What the detector would tell you</h3>
+        <p class="small" id="alert-total"></p>
+        <div class="alert-box">
+        <div class="alert-head" aria-hidden="true"><span>Seriousness</span><span>Probably</span><span>From, to</span><span class="n">Flows</span><span>In truth</span></div>
+        <ol id="alert-list" hidden></ol>
+        <p class="empty" id="alert-empty">No alarm yet.</p>
+        </div>
+        <p class="small">Alarms with the same source, target and type, close together in time, become one alert. The most serious come first, then the most suspicious. "In truth" is the right answer from the dataset. A detector at work would not have it. How serious password guessing, bots and Heartbleed are is still our own proposal. Select an alert for more.</p>
+      </div>
+    </div>
+
+    <div class="under">
+      <p class="small">This is a sample of the recordings, cut down for the web. The biggest attacks were cut most, so the counts here differ from the complete test. Scores always come from the complete test. Quiet stretches play faster, but the detector judges every flow.</p>
+      <details id="under" hidden>
+        <summary>What exactly is running on your device?</summary>
+        <p>The trained model itself: <span id="trees"></span> small decision trees in a compressed file of <span id="model-size"></span>. Each flow is described by <span id="measurements"></span> measurements, such as its length and its number of bytes. Every flow runs through all of them at the moment it reaches the pen, and their scores are added up. No answer is stored in advance. The model never sees an address. Outside computers appear here under made-up names.</p>
+        <p>Your device can judge <span id="device-speed">many</span> flows per second. No traffic of yours is read, and nothing you do here is sent anywhere.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="part" id="run" aria-labelledby="run-title">
+    <h2 id="run-title">Try it yourself</h2>
+    <p class="intro">Two experiments with the detector on its home network.</p>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>What if the attacker slows down?</h3>
+        <p>Stretch a recorded attack in time and ask the detector again. It answers here, on your device.</p>
+        <div id="slow">
+          <label class="pick" for="slow-kind">Attack <select id="slow-kind"></select></label>
+          <label class="dial" for="slower"><span>Speed of the attack: <b class="num" id="slower-now"></b></span>
+            <input type="range" id="slower" min="0" max="6" step="1" value="0"><span class="ends"><span>as recorded</span><span>very slow</span></span></label>
+          <p id="slow-say" role="status"></p>
+        </div>
+      </div>
+      <div>
+        <figure class="fig" id="fig-slow"><figcaption>Share of these attack flows still noticed. This changes the recorded numbers of up to 200 real flows. It does not send slower traffic over a real network. In the complete test, attacks slowed five times lowered the score from <span data-n="story/transfer/slowed_5x_at_home/GB/normal_speed"></span> to <span data-n="story/transfer/slowed_5x_at_home/GB/slowed"></span>.</figcaption></figure>
+        <table id="slow-flow">
+          <caption>One of these flows</caption>
+          <thead><tr><th scope="col">Measurement</th><th scope="col" class="n">As recorded</th><th scope="col" class="n">Slowed</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cols" id="price">
+      <div class="prose">
+        <h3>How easily should it raise an alarm?</h3>
+        <p>A detector that raises alarms easily misses fewer attacks but is wrong more often. Which is cheaper depends on something it cannot know: how common attacks are.</p>
+        <label class="dial" for="rate"><span>Attacks in the traffic: <b class="num" id="rate-now"></b> flows</span>
+          <input type="range" id="rate" min="0" max="3" step="1" value="0"><span class="ends"><span>rare</span><span>common</span></span></label>
+        <p id="cost-say" role="status"></p>
+      </div>
+      <div class="sheet">
+        <table id="cost">
+          <caption class="sr-only">Cost of four choices at the chosen attack rate</caption>
+          <thead><tr><th scope="col">Alarm level</th><th scope="col" class="n">Attacks noticed</th><th scope="col" class="n">Alarms a day</th><th scope="col" class="n">Of those, real attacks</th><th scope="col" class="n price">Cost per million flows</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="small">Measured over all five test rounds, for a network with <span data-n="story/alarm_cost/flows_per_day" data-f="i"></span> flows a day and all kinds of attack equally common. A cost of 1 is the work of checking one false alarm. A missed attack costs more, depending on its kind. The price ranges for port scans, floods and web attacks come from our submitted survey paper. Those for password guessing and bots are still our own proposal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="part limits" id="limits" aria-labelledby="limits-title">
+    <h2 id="limits-title">What it cannot do</h2>
+    <p class="intro">The detector cannot:</p>
+    <dl>
+      <div><dt>Reliably notice tools it never studied</dt><dd>We left one password guessing tool out of its training. It then noticed <span data-n="story/tools_unseen/tools/4/gb_normal"></span> of that tool's attacks. With another tool left out, it noticed <span data-n="story/tools_unseen/tools/5/gb_normal" data-f="p1z"></span>. It did better with flood tools it had not studied.</dd></div>
+      <div><dt>Learn an attack nobody showed it</dt><dd>Neither set of examples contained a web attack. After 200 examples it noticed <span data-n="demo/labels200_2018/recall/Web Attack"></span> of the <span data-n="demo/labels200_2018/flows/Web Attack" data-f="i"></span> web attack flows in the test round you watched.</dd></div>
+      <div><dt>Say much about the rarest attacks</dt><dd>The home network's recording holds <span data-n="story/repair/flows/repaired_2017/Infiltration" data-f="i"></span> flows of break-ins and <span data-n="story/repair/flows/repaired_2017/Heartbleed" data-f="i"></span> of Heartbleed. That is too few to measure, so they do not count in the score. On the new network it noticed <span data-n="all5/labels2000_2018/recall/Infiltration"></span> of break-in flows, even after 2,000 examples.</dd></div>
+      <div><dt>Work with a different measuring tool</dt><dd>Flows are measured by a program. A detector trained on the output of the old program drops from <span data-n="story/repair/models/3/original"></span> to <span data-n="story/repair/old_model_on_repaired/GB"></span> on the output of the repaired one, for the same week of traffic.</dd></div>
+      <div><dt>Prove itself in a real company</dt><dd>Both networks are test networks, built by the same research institute with similar tools. A truly foreign network could be harder.</dd></div>
+      <div><dt>Stop an attack</dt><dd>It judges a flow only when the flow has ended. It reports and never blocks.</dd></div>
+    </dl>
+    <p class="small">These numbers are for the standard alarm level. A level that allows 1% false alarms notices more: <span data-n="story/tools_unseen/tools/4/gb_at_1pct" data-f="p0"></span> of the first password tool's attacks, but only <span data-n="story/tools_unseen/tools/5/gb_at_1pct"></span> of the second one's.</p>
+  </section>
+</main>
+
+<footer class="end" id="about">
+  <div class="who">
+    <h2>About this project</h2>
+    <p>Research by a team at Pimpri Chinchwad College of Engineering, Pune. Our survey paper has been submitted to a journal and is not published yet.</p>
+    <div class="go">
+      <a class="btn main" href="research.html">Read how we got here</a>
+      <a class="btn" href="https://github.com/RohitDSonawane/leakage-aware-severity-sensitive-nids/tree/main/NIDS_Project/v2">Read the code</a>
+    </div>
+  </div>
+  <div class="credits small">
+    <p>Home network: <a href="https://www.unb.ca/cic/datasets/ids-2017.html">CICIDS2017</a>, by the Canadian Institute for Cybersecurity. New network: <a href="https://registry.opendata.aws/cse-cic-ids2018">CSE-CIC-IDS2018</a>, by the same institute and the Communications Security Establishment (CSE). We used the <a href="https://intrusion-detection.distrinet-research.be/CNS2022/Dataset_Download.html">repaired versions</a> by Engelen, Rimmer, Joosen and Liu et al.</p>
+    <p>Dataset paper: Sharafaldin, Lashkari and Ghorbani, "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization", ICISSP 2018.</p>
+    <p>Type: <a href="fonts/OFL-Archivo.txt">Archivo</a> and <a href="fonts/OFL-IBMPlexMono.txt">IBM Plex Mono</a>, under the SIL Open Font License.</p>
+    <p>No cookies, no trackers, no requests to other sites.</p>
+  </div>
+</footer>
+</body>
+</html>

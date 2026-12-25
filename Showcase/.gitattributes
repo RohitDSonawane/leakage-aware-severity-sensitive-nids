@@ -1,0 +1,2 @@
+# Keep every byte as written: the site checks the checksums of its data files
+* -text

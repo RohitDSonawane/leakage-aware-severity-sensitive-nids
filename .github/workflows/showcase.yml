@@ -1,0 +1,30 @@
+# Publishes Showcase/site to GitHub Pages.
+# It runs only when someone starts it by hand (Actions > Publish showcase > Run workflow), never on a push.
+name: Publish showcase
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: Showcase/site
+      - id: deploy
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,348 @@
+{
+ "built": "2026-12-25",
+ "split": 0,
+ "families": [
+  "Benign",
+  "DoS",
+  "DDoS",
+  "Brute Force",
+  "Web Attack",
+  "Bot",
+  "Port Scan",
+  "Infiltration",
+  "Heartbleed"
+ ],
+ "features": [
+  "Dst Port",
+  "Protocol",
+  "Flow Duration",
+  "Total Fwd Packet",
+  "Total Bwd packets",
+  "Total Length of Fwd Packet",
+  "Total Length of Bwd Packet",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Mean",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  "Bwd Packet Length Min",
+  "Bwd Packet Length Mean",
+  "Bwd Packet Length Std",
+  "Flow Bytes/s",
+  "Flow Packets/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Total",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Total",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Fwd PSH Flags",
+  "Bwd PSH Flags",
+  "Fwd URG Flags",
+  "Bwd URG Flags",
+  "Fwd Header Length",
+  "Bwd Header Length",
+  "Fwd Packets/s",
+  "Bwd Packets/s",
+  "Packet Length Min",
+  "Packet Length Max",
+  "Packet Length Mean",
+  "Packet Length Std",
+  "Packet Length Variance",
+  "FIN Flag Count",
+  "SYN Flag Count",
+  "RST Flag Count",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "URG Flag Count",
+  "CWR Flag Count",
+  "ECE Flag Count",
+  "Down/Up Ratio",
+  "Average Packet Size",
+  "Fwd Segment Size Avg",
+  "Bwd Segment Size Avg",
+  "Fwd Bytes/Bulk Avg",
+  "Fwd Packet/Bulk Avg",
+  "Fwd Bulk Rate Avg",
+  "Bwd Bytes/Bulk Avg",
+  "Bwd Packet/Bulk Avg",
+  "Bwd Bulk Rate Avg",
+  "Subflow Fwd Packets",
+  "Subflow Fwd Bytes",
+  "Subflow Bwd Packets",
+  "Subflow Bwd Bytes",
+  "FWD Init Win Bytes",
+  "Bwd Init Win Bytes",
+  "Fwd Act Data Pkts",
+  "Fwd Seg Size Min",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min"
+ ],
+ "sure": 0.8,
+ "gap_seconds": 60,
+ "seriousness": [
+  0,
+  2,
+  2,
+  2,
+  2,
+  3,
+  1,
+  4,
+  3
+ ],
+ "models": {
+  "home": {
+   "trained_on": "200,000 flows of the 2017 training part",
+   "labels": 0
+  },
+  "labels200": {
+   "trained_on": "200,000 flows of the 2017 training part and 200 labelled flows of the 2018 training part",
+   "labels": 200
+  },
+  "labels2000": {
+   "trained_on": "200,000 flows of the 2017 training part and 2,000 labelled flows of the 2018 training part",
+   "labels": 2000
+  }
+ },
+ "files": {
+  "models/home.bin.gz": {
+   "sha256": "1a9abd04735337ab294ddee89e108bda96c228ed9d988640810aeeed7ff0e7aa",
+   "bytes": 170001
+  },
+  "models/home.json": {
+   "sha256": "966fff471655e7ef01985c133363bac81ca0dfb80942bdde806f0f02da16065a",
+   "bytes": 5308
+  },
+  "models/labels200.bin.gz": {
+   "sha256": "ae75c6ef76f66eefeec00e5fbf91573e3d7faec1e8a031faccae7af729c80635",
+   "bytes": 183636
+  },
+  "models/labels200.json": {
+   "sha256": "5ce607d33ead4c11a31b30bd39d2f52ddc3dec972df95234e55755c16cb9412d",
+   "bytes": 5282
+  },
+  "models/labels2000.bin.gz": {
+   "sha256": "b5d9aaf8497f4c55573375d14f3a266f91be27f2777f0015b8f9ee382913f8b7",
+   "bytes": 184014
+  },
+  "models/labels2000.json": {
+   "sha256": "ac286e41ba0ba428b4106b2774670374c5f1e105e367e9a7873ff2e153386033",
+   "bytes": 5282
+  },
+  "reels/net2017.0.bin.gz": {
+   "sha256": "0128a0c16df832b1251fe0996d6514476c2a2707aa8f542cd2f82df8bc2a9beb",
+   "bytes": 105661
+  },
+  "reels/net2017.1.bin.gz": {
+   "sha256": "bce5d1fc68269b17da336f5a1f128979bbc32d608913dd627e21a1ce3eac35d6",
+   "bytes": 102977
+  },
+  "reels/net2017.10.bin.gz": {
+   "sha256": "d3a8dab9fcec8424b601c73662333dd20413c14576a40dfaa605947e2dc383e6",
+   "bytes": 55636
+  },
+  "reels/net2017.11.bin.gz": {
+   "sha256": "789815f9daf43cc0ef37befc8b45e29c0ae17e9225fc8d0f30aa67b960264612",
+   "bytes": 29469
+  },
+  "reels/net2017.12.bin.gz": {
+   "sha256": "f871ad6f7bdb5c23a11c88eef782a3631529cd78eca9e7d562844382897838c5",
+   "bytes": 96768
+  },
+  "reels/net2017.13.bin.gz": {
+   "sha256": "8b37e49f4c1237b93672ba88c68d194cb47301896f63e616e287c7a2ac195120",
+   "bytes": 96595
+  },
+  "reels/net2017.14.bin.gz": {
+   "sha256": "6ea04f87f865cf8b7356479b71498bf64cbdc3062458d79c22740f162b436c0a",
+   "bytes": 12848
+  },
+  "reels/net2017.15.bin.gz": {
+   "sha256": "1bbabefe088934690eecc1e1d0bc5296ab7656eb748c840feb8cd109ba55822b",
+   "bytes": 58987
+  },
+  "reels/net2017.16.bin.gz": {
+   "sha256": "da59cd56671785c263c8c0a5f5907fe24f5a76c67333b791912a72a09c30d6fb",
+   "bytes": 86067
+  },
+  "reels/net2017.17.bin.gz": {
+   "sha256": "fcaadfc5d39f52116b54fbba62012fc4b186b2d14ed94720fcaa19db2c216c2c",
+   "bytes": 52090
+  },
+  "reels/net2017.2.bin.gz": {
+   "sha256": "215459e86e091f1a5a37634655d1a18ca8ffa2d711d972cda515ef9a4a1645d9",
+   "bytes": 97522
+  },
+  "reels/net2017.3.bin.gz": {
+   "sha256": "41cd92b0fb3e455409fcc2fd461afc53dfe3b0feda7319eec757cea39502f66d",
+   "bytes": 99584
+  },
+  "reels/net2017.4.bin.gz": {
+   "sha256": "babaa40773e64209f34fec3d80358fe1bfecbe79c553ea0ac89d355ca8ec7d62",
+   "bytes": 97358
+  },
+  "reels/net2017.5.bin.gz": {
+   "sha256": "033b813c228195989f530f62480356b52d5b2096be0bc298fe72914403c1fd40",
+   "bytes": 99846
+  },
+  "reels/net2017.6.bin.gz": {
+   "sha256": "50be576ea10e3842abdce662dfa8a4cf0fa2d0ede8a993cb0a8dd1ffdcfdd10b",
+   "bytes": 98385
+  },
+  "reels/net2017.7.bin.gz": {
+   "sha256": "b3beadeba0a6a55ea2c36b7635793654f8caeddfd400acb763227637bb532501",
+   "bytes": 107505
+  },
+  "reels/net2017.8.bin.gz": {
+   "sha256": "266be534ef32dcad2a583be279d4af27f1a9657203c0f5ea16522b3d1df0f3d1",
+   "bytes": 97284
+  },
+  "reels/net2017.9.bin.gz": {
+   "sha256": "a3c25e08df2af7b0186dbe73370356071d1c91aad1a9ce271ef88f2274f88a80",
+   "bytes": 100352
+  },
+  "reels/net2017.json": {
+   "sha256": "968abfb64a4ad60626a36aeb72605e79455c4e074e04da2eb6397a140dd5808a",
+   "bytes": 775212
+  },
+  "reels/net2018.0.bin.gz": {
+   "sha256": "3a27de699a1a88d743563df8c2089590c426b4b6d887d36b3a8e19f9437683fe",
+   "bytes": 98430
+  },
+  "reels/net2018.1.bin.gz": {
+   "sha256": "4b37abf151cc021f0aff166528354af5431ecc30a7ff9d57044ad8a713eb341f",
+   "bytes": 80947
+  },
+  "reels/net2018.10.bin.gz": {
+   "sha256": "6b25f17de8057d6fd9806c22463c03070cf7a5f83c0f87113dc517fc05ce8ca1",
+   "bytes": 77379
+  },
+  "reels/net2018.11.bin.gz": {
+   "sha256": "6e9c0b720c3fb05dc8a6c4528d2464a144078aef86fe8e03528f22a34a07d5f6",
+   "bytes": 100443
+  },
+  "reels/net2018.12.bin.gz": {
+   "sha256": "82393a4ddfb947cb8abbbf420737ab7443fc1d41a6e672ad36dbed429ef8213e",
+   "bytes": 104116
+  },
+  "reels/net2018.13.bin.gz": {
+   "sha256": "a3c17035c7aa0e2df9cbeba73ffecb3ff1b7fe266665e9fe6c5218b3dec04aea",
+   "bytes": 72038
+  },
+  "reels/net2018.14.bin.gz": {
+   "sha256": "18ac50edb7f4659b90c5c2eacc1419ddf697ca00a766bf0de36a4a2ed681966a",
+   "bytes": 88904
+  },
+  "reels/net2018.15.bin.gz": {
+   "sha256": "f6d5285dafcd864f3b9cfe4d896444d929157e621e70b2dc8cd8049bda2fc90d",
+   "bytes": 106133
+  },
+  "reels/net2018.16.bin.gz": {
+   "sha256": "342a2be86b685091be40467be2ded9e823e0eb628bec7a84ebaabf8208294d0c",
+   "bytes": 103265
+  },
+  "reels/net2018.17.bin.gz": {
+   "sha256": "e8d6bf7aa5814bb96ca529595bcf9b98fcd3572b42cbf4b6425366e9782d4aa5",
+   "bytes": 104839
+  },
+  "reels/net2018.18.bin.gz": {
+   "sha256": "5a298fab32bbcda7c5f917c037e6df3c1075382e52216d8cb2d8e2a335c9998e",
+   "bytes": 74745
+  },
+  "reels/net2018.19.bin.gz": {
+   "sha256": "31d3e3e2e52723d45f235d59b0e095cf93c9ea911c8e7f108fcfd8873f29a0b6",
+   "bytes": 67738
+  },
+  "reels/net2018.2.bin.gz": {
+   "sha256": "618e8b6e6d0476f10852e3767c7d1e4f68dde3e6f0a228e97cffc363b079c6c0",
+   "bytes": 89564
+  },
+  "reels/net2018.20.bin.gz": {
+   "sha256": "531fb35086ec55ebb20e86ccc66e842a2d2ed6384649033d062c26d24666e501",
+   "bytes": 62981
+  },
+  "reels/net2018.21.bin.gz": {
+   "sha256": "6ed24d0282f20ab026f8b1f2704e844daf7a423f25acdfcffce53209ca62d720",
+   "bytes": 65126
+  },
+  "reels/net2018.22.bin.gz": {
+   "sha256": "31f042916db0a8f4d160d8fd00eb6cc3de05a4e48b81ad808b521c08b120eaa5",
+   "bytes": 77343
+  },
+  "reels/net2018.23.bin.gz": {
+   "sha256": "2a3fa3afe25aff01b1d21af4c4cabac257c47774cf0f500a2ceef80eb7a0f590",
+   "bytes": 59353
+  },
+  "reels/net2018.24.bin.gz": {
+   "sha256": "436a7f067ca25f98bc3269629b213fabf80e9e9f620742e90dc73cf49055f208",
+   "bytes": 92795
+  },
+  "reels/net2018.25.bin.gz": {
+   "sha256": "8337f71176a012336dce4d0279f77e6820cc2341e891bbfae47058c267383aa9",
+   "bytes": 86886
+  },
+  "reels/net2018.26.bin.gz": {
+   "sha256": "fdb8232e3861d8e3d063a04f6e5f8e9abd042ead6c753f33077f742c6ede500e",
+   "bytes": 87281
+  },
+  "reels/net2018.27.bin.gz": {
+   "sha256": "5a32d9751d220dab0fddf243607dd40aaf79a971de042c0057ac916662ab4f25",
+   "bytes": 10599
+  },
+  "reels/net2018.3.bin.gz": {
+   "sha256": "40b204d173995f6e6b903133088778d0715b7b6ce79c7c49b67ddd15fd21b402",
+   "bytes": 111089
+  },
+  "reels/net2018.4.bin.gz": {
+   "sha256": "5389dc2dbf0a52bed605eee1a717ab5e0e77e4647ddbf6127f85eb067c105a63",
+   "bytes": 102535
+  },
+  "reels/net2018.5.bin.gz": {
+   "sha256": "44e3443d711de964e3e6c2a6d04609e9921815c2c2999643ad3c9f3cc9febe91",
+   "bytes": 103434
+  },
+  "reels/net2018.6.bin.gz": {
+   "sha256": "c3004347e13bbbfad5977aa9fdce89803e7dfe8eca03391762e7d35b89d21e01",
+   "bytes": 101196
+  },
+  "reels/net2018.7.bin.gz": {
+   "sha256": "ac74b3795f1d8379bebbabb08ef6d9e74e7e4029387ec0621fc63fb290f38fee",
+   "bytes": 81942
+  },
+  "reels/net2018.8.bin.gz": {
+   "sha256": "2061119bfca85ebdf842e4e15cdf7409267dc8b8083a5e44481f1665d8b46229",
+   "bytes": 95723
+  },
+  "reels/net2018.9.bin.gz": {
+   "sha256": "f148a44a14035bd11bbbdc87854596f6d6c2182a4495b458c7a0833c1771b402",
+   "bytes": 85959
+  },
+  "reels/net2018.json": {
+   "sha256": "6b70fcee8557dc23b4df1a954e458b2f252000f0cc5b8440c58e293e60ced1e7",
+   "bytes": 1441762
+  },
+  "results.json": {
+   "sha256": "9c40b40521840c78730ab589c6bb3eee0914349fdaf09df76cae9fbfc4f64e99",
+   "bytes": 31707
+  },
+  "setup.json": {
+   "sha256": "f1a4b1cc4c2db102199373692b27278463453878ab55b7af151bc7af74b89561",
+   "bytes": 2317
+  }
+ }
+}

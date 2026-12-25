@@ -1,0 +1,118 @@
+.part { padding: clamp(72px, 8vw, 112px) var(--edge) 0; }
+.recorder { border-bottom: 1px solid var(--rule-strong); }
+.intro { margin-top: 16px; font-size: 20px; line-height: 1.5; color: var(--ink-2); }
+
+/* Words on the left, evidence on the right, both from the same line */
+.cols { display: grid; grid-template-columns: var(--cols); gap: 32px var(--gap); align-items: start; margin-top: clamp(40px, 4.5vw, 64px); padding-top: clamp(32px, 3.4vw, 48px); border-top: 1px solid var(--rule-strong); }
+.cols > div { min-width: 0; }
+.prose > * + *, #slow > * + * { margin-top: 16px; }
+
+/* Try it yourself */
+.dial, .dial span { display: block; }
+.dial b { font-weight: 600; }
+.dial .ends { display: flex; justify-content: space-between; font-size: 14px; color: var(--ink-3); }
+.pick { display: flex; align-items: center; gap: 12px; }
+#slow-say { font-weight: 500; min-height: 3.2em; }
+#fig-slow { min-height: 380px; }
+#slow-flow { min-height: 200px; margin-top: 32px; }
+#cost-say { min-height: 6.4em; }
+#cost th, #cost td { padding-top: 14px; padding-bottom: 14px; }
+#cost thead th { vertical-align: bottom; padding-top: 0; padding-bottom: 8px; border-color: var(--rule-strong); }
+#cost tbody th { color: var(--ink); font-size: 15px; width: 28%; }
+#cost .price { width: 24%; }
+#cost .price i { display: block; height: 8px; margin-top: 6px; background: var(--quiet); transform-origin: left; transition: transform 300ms var(--ease); }
+#cost .best th { font-weight: 600; }
+#cost .best td.n { font-weight: 500; }
+#cost .best .price i { background: var(--ink); }
+.sheet > .small { margin-top: 20px; }
+
+/* Charts */
+.fig figcaption { margin-top: 16px; font-size: 14px; line-height: 1.5; color: var(--ink-2); max-width: 48em; }
+.fig details { margin-top: 4px; font-size: 14px; }
+.fig table { max-width: 560px; }
+.stage { overflow: hidden; min-height: 80px; }
+.scroll { overflow-x: auto; }
+.fig svg { font-family: var(--sans); }
+.fig text { fill: var(--ink-2); font-size: 14px; }
+.fig text.axis { font: 400 12px var(--mono); fill: var(--ink-3); }
+.fig text.strong { fill: var(--ink); font-weight: 500; font-size: 15px; }
+.fig .grid { stroke: var(--grid-major); }
+.fig .found { stroke: var(--red); stroke-width: 2.5; }
+.fig .lost { stroke: var(--ink); stroke-width: 1.5; }
+.fig .bar-ink { fill: var(--ink); }
+.fig .bar-red { fill: var(--red); }
+.fig .bar-red.soft { fill-opacity: 0.45; }
+.fig .base { stroke: var(--ink); }
+.fig .bar-open { fill: none; stroke: var(--ink); }
+.fig .lead, .fig .rest, .fig .dash { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.fig .rest { stroke: var(--quiet); stroke-width: 2; }
+.fig .dash { stroke-width: 2; stroke-dasharray: 2 6; }
+.fig .limit { stroke: var(--ink-3); stroke-dasharray: 6 4; }
+.fig .dot { fill: var(--ink); }
+.fig .split { fill: var(--sheet); stroke: var(--ink); stroke-width: 1.5; }
+.fig .split.now { fill: var(--ink); }
+.fig .cursor { stroke: var(--ink); stroke-width: 14; stroke-opacity: 0.1; }
+.fig .red-line { fill: none; stroke: var(--red); stroke-width: 2.5; stroke-linejoin: round; }
+.fig .red-dot { fill: var(--red); }
+
+/* Research */
+.first { padding-top: clamp(40px, 5vw, 72px); }
+.problems tbody th { color: var(--ink); font-weight: 500; font-size: 15px; width: 38%; }
+.problems th, .problems td { padding-top: 12px; padding-bottom: 12px; }
+.problems td { color: var(--ink-2); }
+#verdicts tbody th { color: var(--ink); font-size: 15px; }
+#verdicts th .small { display: block; }
+#verdicts td { white-space: nowrap; }
+#verdicts thead .n { width: 130px; }
+#verdicts .yes { font-weight: 600; }
+.reports li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: 0 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: 16px; }
+.reports span { color: var(--ink-2); font-size: 15px; }
+
+.limits dl { margin-top: clamp(32px, 4vw, 48px); border-top: 1px solid var(--rule-strong); }
+.limits dl > div { display: grid; grid-template-columns: var(--cols); gap: 4px var(--gap); padding: 20px 0; border-bottom: 1px solid var(--rule); }
+.limits dt { font-size: 20px; line-height: 1.35; font-weight: 500; font-stretch: 92%; }
+.limits dd { max-width: 40em; color: var(--ink-2); }
+.limits > .small { margin-top: 20px; }
+
+.end {
+  display: grid; grid-template-columns: var(--cols); gap: 48px var(--gap); align-items: start;
+  margin-top: clamp(80px, 9vw, 112px); padding: clamp(48px, 6vw, 80px) var(--edge); background: var(--sheet); border-top: 1px solid var(--rule-strong);
+}
+.who p { margin-top: 20px; }
+.who .go { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.credits { padding-top: 12px; }
+.credits p { max-width: 48em; }
+.credits p + p { margin-top: 8px; }
+.noscript { padding: 16px var(--edge); max-width: none; background: var(--raised); }
+
+@media (max-width: 1080px) {
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  #cost-say, #slow-say { min-height: 0; }
+}
+@media (max-width: 760px) {
+  .intro { font-size: 18px; }
+  .limits dl > div, .end { grid-template-columns: minmax(0, 1fr); }
+  .end { gap: 32px; }
+  .who .go .btn { flex: 1 1 100%; }
+  .reports li { grid-template-columns: minmax(0, 1fr); }
+
+  /* Wide tables become short blocks instead of scrolling sideways. */
+  #cost, #cost tbody, .problems, .problems tbody, #verdicts, #verdicts tbody { display: block; }
+  #cost thead, .problems thead, #verdicts thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #cost tr { display: block; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  #cost tr > * { display: block; width: auto !important; padding: 0 !important; border: 0; }
+  #cost td.n { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin-top: 4px; }
+  #cost td.n::before { content: attr(data-label); font: 400 14px/1.4 var(--sans); color: var(--ink-2); }
+  #cost .price i { flex: 1 0 100%; }
+  .problems tr { display: block; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .problems tr > * { display: block; width: auto !important; padding: 0 !important; border: 0; }
+  .problems tbody th { margin-bottom: 4px; }
+  .problems td:last-child { color: var(--ink); margin-top: 4px; }
+  #verdicts tr { display: grid; grid-template-columns: auto 1fr; gap: 2px 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  #verdicts tr > * { padding: 0; border: 0; }
+  #verdicts tbody th { grid-column: 1 / -1; font-size: 16px; }
+  #verdicts td.n::after { content: " say yes"; font-family: var(--sans); }
+
+  summary, .fig summary { min-height: 40px; padding: 10px 0; }
+  .credits a, .reports a { display: inline-block; padding: 9px 0; }
+}
