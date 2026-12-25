@@ -1,0 +1,418 @@
+{
+ "rule": "PSI above 0.25 means a feature has shifted; a warning needs 10 shifted features (our own choice, not tuned)",
+ "scored_on": "validation parts",
+ "checks": [
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2017",
+   "traffic": "normal flows only",
+   "flows": 318339,
+   "shifted": 0,
+   "of": 78,
+   "warning": false,
+   "largest": [
+    [
+     "Total Fwd Packet",
+     0.0
+    ],
+    [
+     "Fwd Packets/s",
+     0.0
+    ],
+    [
+     "Bwd IAT Total",
+     0.0
+    ],
+    [
+     "Flow Packets/s",
+     0.0
+    ],
+    [
+     "Fwd IAT Max",
+     0.0
+    ]
+   ]
+  },
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2017",
+   "traffic": "all flows, unlabelled",
+   "flows": 419504,
+   "shifted": 2,
+   "of": 78,
+   "warning": false,
+   "largest": [
+    [
+     "Dst Port",
+     0.34
+    ],
+    [
+     "RST Flag Count",
+     0.27
+    ],
+    [
+     "Fwd Packet Length Max",
+     0.18
+    ],
+    [
+     "Subflow Bwd Bytes",
+     0.18
+    ],
+    [
+     "Bwd Packet Length Mean",
+     0.18
+    ]
+   ]
+  },
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2017",
+   "traffic": "20 random windows of 5,000 unlabelled flows",
+   "shifted_each": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "of": 78,
+   "warnings": 0
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2017",
+   "traffic": "normal flows only",
+   "flows": 318339,
+   "shifted": 51,
+   "of": 78,
+   "warning": true,
+   "largest": [
+    [
+     "ECE Flag Count",
+     2.03
+    ],
+    [
+     "CWR Flag Count",
+     1.93
+    ],
+    [
+     "Flow IAT Min",
+     1.39
+    ],
+    [
+     "Dst Port",
+     1.25
+    ],
+    [
+     "Fwd IAT Mean",
+     1.21
+    ]
+   ]
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2017",
+   "traffic": "all flows, unlabelled",
+   "flows": 419504,
+   "shifted": 50,
+   "of": 78,
+   "warning": true,
+   "largest": [
+    [
+     "ECE Flag Count",
+     2.06
+    ],
+    [
+     "CWR Flag Count",
+     2.0
+    ],
+    [
+     "Flow IAT Min",
+     1.26
+    ],
+    [
+     "Packet Length Max",
+     1.19
+    ],
+    [
+     "Bwd IAT Min",
+     1.12
+    ]
+   ]
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2017",
+   "traffic": "20 random windows of 5,000 unlabelled flows",
+   "shifted_each": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "of": 78,
+   "warnings": 20
+  },
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2017",
+   "traffic": "all flows in time order, windows of 5,000",
+   "windows": 83,
+   "warnings": 26,
+   "windows_almost_without_attacks": 43,
+   "warnings_in_those": 0,
+   "shifted_median": 0.0,
+   "shifted_max": 68,
+   "of": 78
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2017",
+   "traffic": "all flows in time order, windows of 5,000",
+   "windows": 83,
+   "warnings": 83,
+   "windows_almost_without_attacks": 43,
+   "warnings_in_those": 43,
+   "shifted_median": 54.0,
+   "shifted_max": 70,
+   "of": 78
+  },
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2018",
+   "traffic": "normal flows only",
+   "flows": 400000,
+   "shifted": 43,
+   "of": 78,
+   "warning": true,
+   "largest": [
+    [
+     "Fwd IAT Mean",
+     2.84
+    ],
+    [
+     "Fwd IAT Max",
+     2.77
+    ],
+    [
+     "Fwd IAT Total",
+     2.74
+    ],
+    [
+     "Bwd IAT Min",
+     2.66
+    ],
+    [
+     "Bwd IAT Mean",
+     2.0
+    ]
+   ]
+  },
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2018",
+   "traffic": "all flows, unlabelled",
+   "flows": 592236,
+   "shifted": 47,
+   "of": 78,
+   "warning": true,
+   "largest": [
+    [
+     "Fwd IAT Mean",
+     2.82
+    ],
+    [
+     "Fwd IAT Max",
+     2.77
+    ],
+    [
+     "Fwd IAT Total",
+     2.74
+    ],
+    [
+     "Bwd IAT Min",
+     2.69
+    ],
+    [
+     "ECE Flag Count",
+     2.02
+    ]
+   ]
+  },
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2018",
+   "traffic": "20 random windows of 5,000 unlabelled flows",
+   "shifted_each": [
+    49,
+    47,
+    48,
+    50,
+    46,
+    49,
+    47,
+    46,
+    49,
+    50,
+    45,
+    47,
+    46,
+    49,
+    47,
+    46,
+    48,
+    49,
+    47,
+    49
+   ],
+   "of": 78,
+   "warnings": 20
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2018",
+   "traffic": "normal flows only",
+   "flows": 400000,
+   "shifted": 0,
+   "of": 78,
+   "warning": false,
+   "largest": [
+    [
+     "FWD Init Win Bytes",
+     0.05
+    ],
+    [
+     "Bwd Init Win Bytes",
+     0.03
+    ],
+    [
+     "Bwd Packet Length Max",
+     0.03
+    ],
+    [
+     "Packet Length Max",
+     0.03
+    ],
+    [
+     "ACK Flag Count",
+     0.03
+    ]
+   ]
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2018",
+   "traffic": "all flows, unlabelled",
+   "flows": 592236,
+   "shifted": 0,
+   "of": 78,
+   "warning": false,
+   "largest": [
+    [
+     "Bwd Packet Length Mean",
+     0.0
+    ],
+    [
+     "Bwd Segment Size Avg",
+     0.0
+    ],
+    [
+     "Subflow Bwd Bytes",
+     0.0
+    ],
+    [
+     "Packet Length Mean",
+     0.0
+    ],
+    [
+     "Average Packet Size",
+     0.0
+    ]
+   ]
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2018",
+   "traffic": "20 random windows of 5,000 unlabelled flows",
+   "shifted_each": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "of": 78,
+   "warnings": 0
+  },
+  {
+   "reference": "2017 training part, normal flows (home model)",
+   "network": "net2018",
+   "traffic": "all flows in time order, windows of 5,000",
+   "windows": 118,
+   "warnings": 118,
+   "windows_almost_without_attacks": 54,
+   "warnings_in_those": 54,
+   "shifted_median": 51.5,
+   "shifted_max": 67,
+   "of": 78
+  },
+  {
+   "reference": "50,000 local 2018 flows, unlabelled (after set-up)",
+   "network": "net2018",
+   "traffic": "all flows in time order, windows of 5,000",
+   "windows": 118,
+   "warnings": 26,
+   "windows_almost_without_attacks": 54,
+   "warnings_in_those": 0,
+   "shifted_median": 0.0,
+   "shifted_max": 67,
+   "of": 78
+  }
+ ]
+}

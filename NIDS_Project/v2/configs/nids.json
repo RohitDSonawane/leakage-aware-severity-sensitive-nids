@@ -1,0 +1,20 @@
+{
+  "status": "seriousness of Brute Force, Bot and Heartbleed is PROVISIONAL (not approved by the guide)",
+  "split": 0,
+  "flow_tool": "CICFlowMeter, improved, CNS-2022 release",
+  "networks": {"net2017": "R17", "net2018": "R18"},
+  "models": {"home": 0, "labels200": 200, "labels2000": 2000},
+  "candidates": 50000,
+  "false_alarm_levels": ["0.01", "0.001"],
+  "level_tie": 1e-12,
+  "sure": 0.8,
+  "gap_seconds": 60,
+  "seriousness": [0, 2, 2, 2, 2, 3, 1, 4, 3],
+  "rules": {"ports_per_minute": 20, "logins_per_minute": 20, "login_ports": [21, 22]},
+  "drift": {"bins": 10, "epsilon": 1e-4, "shifted_above": 0.25, "warn_at_features": 10},
+  "batch": 1000,
+  "queue_batches": 8,
+  "server": {"host": "127.0.0.1", "port": 8017},
+  "sample": {"seed": 20261227, "benign_per_day": {"net2017": 2000, "net2018": 1500}, "attack_per_family_per_day": 1500},
+  "quiz": {"seed": 20261227, "flows": 8}
+}

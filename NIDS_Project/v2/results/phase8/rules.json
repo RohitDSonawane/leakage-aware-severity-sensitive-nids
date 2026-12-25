@@ -1,0 +1,224 @@
+{
+ "traffic": "complete 2018 traffic, 63,195,145 flows",
+ "limits": {
+  "ports_per_minute": 20,
+  "logins_per_minute": 20,
+  "login_ports": [
+   21,
+   22
+  ]
+ },
+ "limits_changed_after_seeing_this": false,
+ "unit": "one source, one target, one clock minute of the flow's end, as in the 2017 trial of the design",
+ "flows": 63195145,
+ "total": {
+  "many ports": {
+   "attack_minutes": 298,
+   "caught": 39,
+   "normal_minutes": 22256433,
+   "flagged": 12,
+   "other_attack_minutes": 5104,
+   "other_attack_flagged": 0
+  },
+  "many logins": {
+   "attack_minutes": 92,
+   "caught": 92,
+   "normal_minutes": 34315,
+   "flagged": 167,
+   "other_attack_minutes": 54,
+   "other_attack_flagged": 38
+  }
+ },
+ "days": {
+  "2018-02-14": {
+   "flows": 5898350,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2066107,
+    "flagged": 0,
+    "other_attack_minutes": 92,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 92,
+    "caught": 92,
+    "normal_minutes": 3181,
+    "flagged": 98,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  },
+  "2018-02-15": {
+   "flows": 5410102,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 1934037,
+    "flagged": 0,
+    "other_attack_minutes": 63,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 3179,
+    "flagged": 0,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  },
+  "2018-02-16": {
+   "flows": 7390266,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2080275,
+    "flagged": 1,
+    "other_attack_minutes": 14,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2414,
+    "flagged": 54,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  },
+  "2018-02-20": {
+   "flows": 6054702,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2345847,
+    "flagged": 1,
+    "other_attack_minutes": 702,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2131,
+    "flagged": 1,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  },
+  "2018-02-21": {
+   "flows": 6962593,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2352470,
+    "flagged": 0,
+    "other_attack_minutes": 755,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 3438,
+    "flagged": 0,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  },
+  "2018-02-22": {
+   "flows": 6071153,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2169734,
+    "flagged": 0,
+    "other_attack_minutes": 112,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 3605,
+    "flagged": 12,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  },
+  "2018-02-23": {
+   "flows": 5976481,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2097056,
+    "flagged": 1,
+    "other_attack_minutes": 138,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 4984,
+    "flagged": 1,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  },
+  "2018-02-28": {
+   "flows": 6568726,
+   "many ports": {
+    "attack_minutes": 173,
+    "caught": 22,
+    "normal_minutes": 2319778,
+    "flagged": 0,
+    "other_attack_minutes": 62,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 3173,
+    "flagged": 0,
+    "other_attack_minutes": 30,
+    "other_attack_flagged": 21
+   }
+  },
+  "2018-03-01": {
+   "flows": 6551401,
+   "many ports": {
+    "attack_minutes": 125,
+    "caught": 17,
+    "normal_minutes": 2521519,
+    "flagged": 8,
+    "other_attack_minutes": 192,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 4030,
+    "flagged": 0,
+    "other_attack_minutes": 24,
+    "other_attack_flagged": 17
+   }
+  },
+  "2018-03-02": {
+   "flows": 6311371,
+   "many ports": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 2369610,
+    "flagged": 1,
+    "other_attack_minutes": 2974,
+    "other_attack_flagged": 0
+   },
+   "many logins": {
+    "attack_minutes": 0,
+    "caught": 0,
+    "normal_minutes": 4180,
+    "flagged": 1,
+    "other_attack_minutes": 0,
+    "other_attack_flagged": 0
+   }
+  }
+ }
+}

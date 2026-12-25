@@ -1,0 +1,33 @@
+{
+ "frozen_at": "2026-12-25T13:08:21",
+ "sha256": {
+  "src/nids/acceptance.py": "608aa268175b07fef9a1d42874eabb31f656791f67ecc9d57065228089d31906",
+  "src/nids/base.py": "c56e43b371423122d1c6ab2a237044bd936d0e139c1df6ad4ea0093f2be71582",
+  "src/nids/build_model.py": "5d9bc01622a9278e15106b83cc6b158b9e66425fd6fa0e746e8680bdf0301e02",
+  "src/nids/check_input.py": "5e58b93a0ec91cac5a1ca9790886e494776ba246528f26568a1d2d1ac0bc6040",
+  "src/nids/detector.py": "dc49656d53fca46e3197923b6317ae0b09e5f18941941679daaaf7f4ef481815",
+  "src/nids/drift.py": "b618126fae993c3e7c10d62c7ef7f9b872e2ee8805035be83f165764b3552927",
+  "src/nids/export_site.py": "a36c5d873ab4e817dc511e535b035ae4f904e692484443d4d3fce7c768b02848",
+  "src/nids/group.py": "edd8a83b756436a84d68ba008cf6571ffcf8da855b9bd45ca757dd00a360c4e5",
+  "src/nids/replay.py": "c2552af866862b13a2725bbce70c7ca468c678a91da539ad0e3cb853fc8ea67a",
+  "src/nids/results_json.py": "9056663fb12778daf2e4f310da0f222fe64881cb57044079efe8bea70912cb21",
+  "src/nids/rules.py": "f09863a5d0cad2614735281eb2aacccad3057722e5959565cb019522b3f2a582",
+  "src/nids/server.py": "0c182b7906b3c948ca5b22e4c3748ff32362b6cf4973c74727b86b1bf53d191c",
+  "src/nids/setup_site.py": "220e32494f55cba2ecee220d322eacdf3482eaf2b8c46f983e6fb3e4c0d7ed25",
+  "src/nids/store.py": "3e1e93d8d399a1ee0e45af1bee0dd90462eabbe3b5d355f7fca03dad0a23c1a4",
+  "configs/nids.json": "972fec6bcfe824f48676d1ab49077f10c2b5b95aa0508f4fa30a4beda7165707",
+  "tests/test_nids.py": "2def9bad2d5d1aefb577abe3ae0b7737ff91c789f7c0ccdf8e1b5f2cfb6cc795",
+  "results/phase8/models.json": "e7b27071ffa0d22026148e389ecb5ca50d8e4725390865f38bf3e5b39c947dce",
+  "data/nids/models/home.joblib": "3cdbed22cf95e1955250ee99699bd7d0f01cd83db8c54b159c9a6c90198229b5",
+  "data/nids/models/labels200.joblib": "79ba0b4524f878ce1b054ad45ef52b3470baf02e8b7cd8ca1719d5cb46c117d8",
+  "data/nids/models/labels2000.joblib": "c34abca8dc42a6252847813ac4b84b3f0afd6fef0b1d15e1188ee07fbfd4b610",
+  "data/nids/picks.npz": "b0ecb0619e9f3c67463a9a4579cf75cbbb722d0f26c92203db623dd92a5c80d5",
+  "data/nids/drift_2018.npz": "0d27e9f1613f4a48ce5dce9ad484393cf6eefa08706141264c2d8793a18cade2",
+  "data/nids/drift_home.npz": "d497bd61cc5cd82bf81ddd4dd3d83bd8e57bd3ddf7031e9f469134267288e72d",
+  "data/splits/R17_index.parquet": "b4ec5e2ebd80a29d9298be76842307021eeadc08e93f05d2647d62335afe030a",
+  "data/splits/R17_splits.parquet": "e5e6152a87cfd3a6fdbb74e38a0b9bfcf4ffa922d25c73ad46f2bdc47f7363f1",
+  "data/splits/R18_pool.parquet": "518c29a9c5ce0f5df0aae86de49527859b2c5caa47f340667b24c503901765d3",
+  "data/matrix/R17.npy": "801922aefcec44b98fa2b73289dbe8a1789ae4cd552c6099d4ba12a395910165",
+  "data/matrix/R18.npy": "84da95e186b90e2d91ac57b7deec91792bde0a46bc561360c9c3c35b07043010"
+ }
+}

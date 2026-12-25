@@ -17,6 +17,8 @@ Many studies split the data row by row, or do not say how they split it, so a re
 
 This project started from that question. We built a **five-stage pipeline** that removes repeated rows, compares feature-selection methods, and reports severity alongside the usual metrics. It is a baseline on the original release of the dataset: it does not repair the release's known extraction and labelling errors, and it does not control conversation-level leakage. See [Limitations](#-limitations).
 
+This page describes that pipeline, version 1. [Version 2](NIDS_Project/v2/README.md) repeats the work on repaired data, with stricter splits and a second network.
+
 ---
 
 ## ✦ What We Found
@@ -144,10 +146,14 @@ The weights are our own ordinal judgement and have not been validated by practit
 
 ## ✦ Limitations
 
+These apply to version 1, the pipeline described above:
+
 - Results are for the **original** CICIDS2017 release, whose known extraction and labelling errors are not repaired.
 - The split does not control conversation-level or temporal leakage.
 - Several classes are too small for firm conclusions. The test partition has 1 Heartbleed, 3 SQL Injection and 5 Infiltration flows.
-- No other dataset was tested, so nothing here shows how the model would perform on a different network.
+- Version 1 was tested on CICIDS2017 only, so its scores do not show how a model would perform on a different network.
+
+Version 2 did test a second network, using repaired releases of CICIDS2017 and CSE-CIC-IDS2018. All four models scored 46 to 73 points of macro-F1 lower when trained on the other network than when trained on the network they were tested on. On 2018 traffic, for example, Gradient Boosting scored 95.9% when trained on 2018 data and 28.3% when trained on 2017 data. See the [cross-dataset report](NIDS_Project/v2/reports/Phase6_Cross_Dataset_Report.md).
 
 ---
 

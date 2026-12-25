@@ -1,0 +1,178 @@
+{
+ "note": "The run played its full 30 minutes, then its own loop ended with an error: a rounding remainder of the time left started a seventh part with no flows, and the storage check fails on an empty part. No flow was involved. replay.py is frozen and was not changed. This file was put together from the run's log (soak_run.txt) and checked against its database; the burst was run separately with the same code.",
+ "asked_minutes": 30,
+ "flows_per_second_asked": 1500,
+ "parts": [
+  {
+   "network": "net2017",
+   "sent": 419504,
+   "received": 419504,
+   "scored": 419504,
+   "set_aside": 0,
+   "alarms": 101159,
+   "reasons": {
+    "text": 0,
+    "empty": 0,
+    "infinite": 0
+   },
+   "seconds": 280.0,
+   "flows_per_second": 1498,
+   "largest_delay_s": 2.403,
+   "entries": 189,
+   "rule_hits": 66
+  },
+  {
+   "network": "net2018",
+   "sent": 592236,
+   "received": 592236,
+   "scored": 592236,
+   "set_aside": 0,
+   "alarms": 31683,
+   "reasons": {
+    "text": 0,
+    "empty": 0,
+    "infinite": 0
+   },
+   "seconds": 395.16,
+   "flows_per_second": 1499,
+   "largest_delay_s": 5.967,
+   "entries": 11316,
+   "rule_hits": 133
+  },
+  {
+   "network": "net2017",
+   "sent": 419504,
+   "received": 419504,
+   "scored": 419504,
+   "set_aside": 0,
+   "alarms": 101159,
+   "reasons": {
+    "text": 0,
+    "empty": 0,
+    "infinite": 0
+   },
+   "seconds": 279.84,
+   "flows_per_second": 1499,
+   "largest_delay_s": 3.496,
+   "entries": 189,
+   "rule_hits": 66
+  },
+  {
+   "network": "net2018",
+   "sent": 592236,
+   "received": 592236,
+   "scored": 592236,
+   "set_aside": 0,
+   "alarms": 31683,
+   "reasons": {
+    "text": 0,
+    "empty": 0,
+    "infinite": 0
+   },
+   "seconds": 395.05,
+   "flows_per_second": 1499,
+   "largest_delay_s": 2.413,
+   "entries": 11316,
+   "rule_hits": 133
+  },
+  {
+   "network": "net2017",
+   "sent": 419504,
+   "received": 419504,
+   "scored": 419504,
+   "set_aside": 0,
+   "alarms": 101159,
+   "reasons": {
+    "text": 0,
+    "empty": 0,
+    "infinite": 0
+   },
+   "seconds": 280.25,
+   "flows_per_second": 1497,
+   "largest_delay_s": 3.691,
+   "entries": 189,
+   "rule_hits": 66
+  },
+  {
+   "network": "net2018",
+   "sent": 257016,
+   "received": 257016,
+   "scored": 257016,
+   "set_aside": 0,
+   "alarms": 9590,
+   "reasons": {
+    "text": 0,
+    "empty": 0,
+    "infinite": 0
+   },
+   "seconds": 171.71,
+   "flows_per_second": 1497,
+   "largest_delay_s": 2.288,
+   "entries": 4115,
+   "rule_hits": 94
+  }
+ ],
+ "minutes": 30.03,
+ "flows": 2700000,
+ "lost": 0,
+ "largest_delay_s": 5.967,
+ "burst": {
+  "flows": 8541,
+  "busiest_second": 1092,
+  "note": "timing from all 2017 flows, content from the validation part. The window may start at any moment; between full clock marks the busiest 10 seconds hold 8,522",
+  "received": 8541,
+  "scored": 8541,
+  "set_aside": 0,
+  "alarms": 2,
+  "reasons": {
+   "text": 0,
+   "empty": 0,
+   "infinite": 0
+  },
+  "seconds": 10.3,
+  "flows_per_second": 829,
+  "largest_delay_s": 1.313,
+  "entries": 2,
+  "rule_hits": 0
+ },
+ "burst_repeats": {
+  "note": "five diagnostic repeats after the official burst; all are listed",
+  "runs": [
+   {
+    "largest_delay_s": 0.718,
+    "scored": 8541,
+    "seconds": 10.34,
+    "worst_at_second": 9.07,
+    "delay_at_end": 0.34
+   },
+   {
+    "largest_delay_s": 1.466,
+    "scored": 8541,
+    "seconds": 10.27,
+    "worst_at_second": 5.81,
+    "delay_at_end": 0.27
+   },
+   {
+    "largest_delay_s": 1.021,
+    "scored": 8541,
+    "seconds": 10.87,
+    "worst_at_second": 2.65,
+    "delay_at_end": 0.88
+   },
+   {
+    "largest_delay_s": 1.575,
+    "scored": 8541,
+    "seconds": 11.38,
+    "worst_at_second": 11.3,
+    "delay_at_end": 1.38
+   },
+   {
+    "largest_delay_s": 0.845,
+    "scored": 8541,
+    "seconds": 10.43,
+    "worst_at_second": 3.54,
+    "delay_at_end": 0.43
+   }
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "run_at": "2026-12-25T13:56:15",
+ "tests": {
+  "1": {
+   "test": "The three models reproduce the saved Phase 6 and 6B confusion matrices exactly",
+   "passed": true,
+   "details": [
+    {
+     "model": "home",
+     "network": "R17",
+     "flows": 420412,
+     "confusion_identical": true,
+     "alarms_identical": true,
+     "largest_cell_difference": 0.0
+    },
+    {
+     "model": "home",
+     "network": "R18",
+     "flows": 592185,
+     "confusion_identical": true,
+     "alarms_identical": true,
+     "largest_cell_difference": 0.0
+    },
+    {
+     "model": "labels200",
+     "network": "R18",
+     "flows": 592185,
+     "confusion_identical": true,
+     "alarms_identical": true,
+     "largest_cell_difference": 0.0
+    },
+    {
+     "model": "labels2000",
+     "network": "R18",
+     "flows": 592185,
+     "confusion_identical": true,
+     "alarms_identical": true,
+     "largest_cell_difference": 0.0
+    }
+   ]
+  },
+  "3": {
+   "test": "Live and batch scoring in Python are identical",
+   "passed": true,
+   "details": [
+    {
+     "model": "home",
+     "network": "net2017",
+     "flows": 420412,
+     "identical": true,
+     "different_decisions": 0
+    },
+    {
+     "model": "home",
+     "network": "net2018",
+     "flows": 592185,
+     "identical": true,
+     "different_decisions": 0
+    },
+    {
+     "model": "labels200",
+     "network": "net2018",
+     "flows": 592185,
+     "identical": true,
+     "different_decisions": 0
+    },
+    {
+     "model": "labels2000",
+     "network": "net2018",
+     "flows": 592185,
+     "identical": true,
+     "different_decisions": 0
+    }
+   ]
+  },
+  "5": {
+   "test": "A 30-minute replay loses no flow; the busiest 10 seconds (8,522 flows) keep up",
+   "passed": false,
+   "keeping up means": "no flow waited more than a second",
+   "details": {
+    "minutes": 30.03,
+    "flows": 2700000,
+    "lost": 0,
+    "flows_per_second_asked": 1500,
+    "largest_delay_s": 5.967,
+    "burst": {
+     "flows": 8541,
+     "busiest_second": 1092,
+     "note": "timing from all 2017 flows, content from the validation part. The window may start at any moment; between full clock marks the busiest 10 seconds hold 8,522",
+     "received": 8541,
+     "scored": 8541,
+     "set_aside": 0,
+     "alarms": 2,
+     "reasons": {
+      "text": 0,
+      "empty": 0,
+      "infinite": 0
+     },
+     "seconds": 10.3,
+     "flows_per_second": 829,
+     "largest_delay_s": 1.313,
+     "entries": 2,
+     "rule_hits": 0
+    }
+   }
+  },
+  "6": {
+   "test": "Damaged input, a wrong checksum and a wrong flow tool are handled or refused",
+   "passed": true,
+   "details": {
+    "ran": 8,
+    "outcome": "OK",
+    "failed": [],
+    "skipped": 0,
+    "passed": true
+   }
+  },
+  "7": {
+   "test": "All 45 earlier tests pass and earlier frozen files are unchanged",
+   "passed": false,
+   "passed_except_known_mismatch": true,
+   "details": {
+    "earlier_tests": [
+     {
+      "ran": 4,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_adapt.py"
+     },
+     {
+      "ran": 9,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_experiments.py"
+     },
+     {
+      "ran": 5,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_ingest.py"
+     },
+     {
+      "ran": 6,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_selection.py"
+     },
+     {
+      "ran": 5,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_severity.py"
+     },
+     {
+      "ran": 5,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_splits.py"
+     },
+     {
+      "ran": 5,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_stats.py"
+     },
+     {
+      "ran": 6,
+      "outcome": "OK",
+      "failed": [],
+      "skipped": 0,
+      "passed": true,
+      "file": "test_transfer.py"
+     }
+    ],
+    "phase8_tests": {
+     "ran": 27,
+     "outcome": "OK",
+     "failed": [],
+     "skipped": 0,
+     "passed": true
+    },
+    "frozen": {
+     "checked": 106,
+     "changed": [
+      "phase6b: src/transfer/analyse6b.py"
+     ],
+     "known": {
+      "phase6b: src/transfer/analyse6b.py": "import lines swapped after the final run; disclosed in Phase6B_Adaptation_Report.md"
+     },
+     "passed": true
+    }
+   }
+  }
+ },
+ "not_here": "2, 4, 8, 9 and 10 concern the website"
+}

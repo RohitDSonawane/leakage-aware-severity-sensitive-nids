@@ -1,0 +1,45 @@
+part 0 1 min, 89,396 flows, delay 0.44 s
+part 0 2 min, 179,590 flows, delay 0.35 s
+part 0 3 min, 269,605 flows, delay 0.38 s
+part 0 4 min, 359,599 flows, delay 0.43 s
+
+ {'network': 'net2017', 'sent': 419504, 'received': 419504, 'scored': 419504, 'set_aside': 0, 'alarms': 101159, 'reasons': {'text': 0, 'empty': 0, 'infinite': 0}, 'seconds': 280.0, 'flows_per_second': 1498, 'largest_delay_s': np.float64(2.403), 'entries': 189, 'rule_hits': 66}
+part 1 1 min, 84,406 flows, delay 3.85 s
+part 1 2 min, 179,628 flows, delay 0.32 s
+part 1 3 min, 268,941 flows, delay 1.15 s
+part 1 4 min, 359,295 flows, delay 0.64 s
+part 1 5 min, 448,877 flows, delay 0.95 s
+part 1 6 min, 538,817 flows, delay 1.05 s
+
+ {'network': 'net2018', 'sent': 592236, 'received': 592236, 'scored': 592236, 'set_aside': 0, 'alarms': 31683, 'reasons': {'text': 0, 'empty': 0, 'infinite': 0}, 'seconds': 395.16, 'flows_per_second': 1499, 'largest_delay_s': np.float64(5.967), 'entries': 11316, 'rule_hits': 133}
+part 2 1 min, 89,233 flows, delay 0.58 s
+part 2 2 min, 179,715 flows, delay 0.26 s
+part 2 3 min, 268,539 flows, delay 1.22 s
+part 2 4 min, 359,919 flows, delay 0.30 s
+
+ {'network': 'net2017', 'sent': 419504, 'received': 419504, 'scored': 419504, 'set_aside': 0, 'alarms': 101159, 'reasons': {'text': 0, 'empty': 0, 'infinite': 0}, 'seconds': 279.84, 'flows_per_second': 1499, 'largest_delay_s': np.float64(3.496), 'entries': 189, 'rule_hits': 66}
+part 3 1 min, 89,563 flows, delay 0.35 s
+part 3 2 min, 179,374 flows, delay 0.49 s
+part 3 3 min, 269,824 flows, delay 0.17 s
+part 3 4 min, 359,277 flows, delay 0.60 s
+part 3 5 min, 449,034 flows, delay 0.74 s
+part 3 6 min, 539,703 flows, delay 0.32 s
+
+ {'network': 'net2018', 'sent': 592236, 'received': 592236, 'scored': 592236, 'set_aside': 0, 'alarms': 31683, 'reasons': {'text': 0, 'empty': 0, 'infinite': 0}, 'seconds': 395.05, 'flows_per_second': 1499, 'largest_delay_s': np.float64(2.413), 'entries': 11316, 'rule_hits': 133}
+part 4 1 min, 89,491 flows, delay 0.39 s
+part 4 2 min, 178,303 flows, delay 1.26 s
+part 4 3 min, 269,600 flows, delay 0.38 s
+part 4 4 min, 359,624 flows, delay 0.37 s
+
+ {'network': 'net2017', 'sent': 419504, 'received': 419504, 'scored': 419504, 'set_aside': 0, 'alarms': 101159, 'reasons': {'text': 0, 'empty': 0, 'infinite': 0}, 'seconds': 280.25, 'flows_per_second': 1497, 'largest_delay_s': np.float64(3.691), 'entries': 189, 'rule_hits': 66}
+part 5 1 min, 88,810 flows, delay 0.93 s
+part 5 2 min, 179,470 flows, delay 0.52 s
+
+ {'network': 'net2018', 'sent': 257016, 'received': 257016, 'scored': 257016, 'set_aside': 0, 'alarms': 9590, 'reasons': {'text': 0, 'empty': 0, 'infinite': 0}, 'seconds': 171.71, 'flows_per_second': 1497, 'largest_delay_s': np.float64(2.288), 'entries': 4115, 'rule_hits': 94}
+Traceback (most recent call last):
+  File "D:\ENGR\NIDS\NIDS_Project\v2\src\nids\replay.py", line 202, in <module>
+    soak(*map(float, sys.argv[2:]))
+  File "D:\ENGR\NIDS\NIDS_Project\v2\src\nids\replay.py", line 164, in soak
+    assert st.counts(f"{k}") == (r["received"], r["scored"], r["set_aside"]) and len(st.alerts(f"{k}")) == r["entries"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

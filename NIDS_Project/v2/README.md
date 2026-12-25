@@ -48,6 +48,7 @@ Each file starts with a short note on what it does and how to run it.
 | 6 Second network | `src/transfer` | `build18`, `index18`, `pool`, `run6`, `analyse6` |
 | 6B Adapting | `src/transfer` | `run6b`, `choose6b`, `final6b`, `analyse6b` |
 | 7 Cost of mistakes | `src/severity` | `analyse7` |
+| 8 Working system | `src/nids` | `build_model`, `export_site`, `package_site`, `server`; the website is in `../../Showcase` |
 
 Every opening of a test part is written to `test_openings.log` in the results folder of that phase. Finished results are frozen; please do not run `final` or `final6b` again just to look around.
 
